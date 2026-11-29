@@ -3,6 +3,8 @@ message: "If you use this software, please cite the manuscript below."
 title: "perturb-impute: gene panels and transcriptome-wide imputation for CRISPR perturbation screens"
 type: software
 license: MIT
+version: "0.1.0"
+date-released: "2026-11-29"
 repository-code: "https://github.com/huulocmedvnu/perturb-impute"
 authors:
   - family-names: Tran
@@ -19,5 +21,11 @@ preferred-citation:
       given-names: Thai Huu Loc
     - family-names: Nguyen
       given-names: Thi Van
+    - family-names: Le
+      given-names: Thanh Van
+    - family-names: Nguyen
+      given-names: Cong Khanh
+    - family-names: Duong-Tran
+      given-names: Duy
   year: 2026
   notes: "Manuscript submitted"
