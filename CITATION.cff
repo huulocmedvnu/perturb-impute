@@ -3,8 +3,8 @@ message: "If you use this software, please cite the manuscript below."
 title: "perturb-impute: gene panels and prediction of transcriptome-wide perturbation responses"
 type: software
 license: MIT
-version: "0.2.0"
-date-released: "2026-12-08"
+version: "0.3.0"
+date-released: "2026-12-09"
 repository-code: "https://github.com/huulocmedvnu/perturb-impute"
 authors:
   - family-names: Tran

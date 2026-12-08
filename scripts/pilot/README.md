@@ -68,6 +68,13 @@ and XeLaTeX for the PDFs, GNU xargs (`-P`).
      (`$OUT/dump/`, `DUMP=` of `pgen improve`) and the downstream analyses (`pgen downstream`):
      CORUM complexes, PAGE gene set enrichment (Hallmark, GO biological process), the 500 most
      variable genes and pre-specified pathways in the patient cohorts (`$OUT/downstream/`).
+   - `extend`: further screens (K562 unfolded protein response, iPSC-derived neurons with
+     CRISPRi and CRISPRa, melanoma knockouts, two KOLF2.1J sublibraries), panels and the design
+     with 10 splits and calibration sets of 100, or 50 for small screens (`$OUT/design_ext/`).
+   - `findings`: profiles of 19 screens in 10 splits (`$OUT/dumpF/`) and the pre-specified
+     published findings of `source_data/pilot_design/findings/findings.tsv` scored on genes
+     outside the panel against 2,000 random gene sets (`pgen findings`, `$OUT/findings/`),
+     with the downstream analyses of the further screens (`$OUT/downstream_ext/`).
      Gene set libraries are read from `../../source_data/pilot_design/genesets/` (Enrichr).
    - `report`: copies the read shares (`$OUT/share/`) and cohort tables (`$OUT/cohorts/`)
      next to the results, then runs `report.sh` into `$REPORT` (default `report/`).

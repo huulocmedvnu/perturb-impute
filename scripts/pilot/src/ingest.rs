@@ -43,12 +43,13 @@ pub fn run(f: &str, mode: &str, split: &str, strat: &str, single: bool, universe
     if csr { let r: Vec<(f64, f64, Vec<(u32, f32)>)> = (0..nobs).into_par_iter().map(|i| { let (mut l0, mut l) = (0.0, 0.0); let mut v = vec![]; for k in ptr[i] as usize..ptr[i + 1] as usize { let x = th(dat[k], i, idx[k] as usize); l0 += dat[k] as f64; l += x as f64; let g = gmap[idx[k] as usize]; if g != usize::MAX && x > 0. { v.push((g as u32, x)); } } (l0, l, v) }).collect();
         for (i, (l0, l, v)) in r.into_iter().enumerate() { lib0[i] = l0; lib[i] = l; rows[i] = v; } }
     else { for j in 0..nv { for k in ptr[j] as usize..ptr[j + 1] as usize { let i = idx[k] as usize; let x = th(dat[k], i, j); lib0[i] += dat[k] as f64; lib[i] += x as f64; if gmap[j] != usize::MAX && x > 0. { rows[i].push((gmap[j] as u32, x)); } } } }
-    let pert: Vec<String> = strings(&o, &pcol)?.into_iter().map(|p| if p == ctl { "control".into() } else { p }).collect();
+    // mode "adamson": guide labels GENE_pDSnnn, non-targeting guides marked "(mod)", "*" for cells without a single guide
+    let pert: Vec<String> = strings(&o, &pcol)?.into_iter().map(|p| if p == ctl || (mode == "adamson" && p.contains("(mod)")) { "control".into() } else if mode == "adamson" && p == "*" { "nan".into() } else { p }).collect();
     let nperts: Option<Vec<f64>> = if single { o.dataset("nperts").ok().and_then(|d| d.read_1d::<f64>().ok()).map(|v| v.to_vec()) } else { None };
     let lev: Vec<String> = if split.is_empty() { vec!["".into(); nobs] } else { strings(&o, split)? };
     let st: Vec<String> = if strat.is_empty() { vec!["".into(); nobs] } else { strings(&o, strat)? };
     let dose: Vec<String> = if mode == "drug" { strings(&o, "dose_value")? } else { vec![] };
-    let label: Vec<String> = (0..nobs).map(|i| { let p = &pert[i]; if p == "control" { return p.clone(); } match mode { "gseg" => strip_digits(p, 'g'), "melanoma" => strip_digits(p, '_'), "drug" => format!("{p}|{}", dose[i]), _ => p.clone() } }).collect();
+    let label: Vec<String> = (0..nobs).map(|i| { let p = &pert[i]; if p == "control" { return p.clone(); } match mode { "gseg" => strip_digits(p, 'g'), "melanoma" => strip_digits(p, '_'), "drug" => format!("{p}|{}", dose[i]), "adamson" => p.split("_p").next().unwrap().to_string(), _ => p.clone() } }).collect();
     let mut levels: Vec<String> = lev.iter().cloned().collect::<HashSet<_>>().into_iter().collect(); levels.sort();
     for l in levels { if l == "nan" { continue; }
         let mut by: HashMap<&str, Vec<usize>> = HashMap::new();

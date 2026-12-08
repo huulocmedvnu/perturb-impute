@@ -360,5 +360,88 @@ if os.path.isdir(DS):
         if lp:
             num[f"ds_luoma_sign_agree_{k}"] = round(100 * st.mean(lp))
             num[f"ds_luoma_path_corr_{k}"] = round(st.mean([v for (sc, kk, _), v in pa["corr"].items() if sc == "luoma" and kk == k]), 2)
+# further test datasets: the design at the largest calibration set of the dataset (100, or 50 when fewer
+# perturbations are available outside the test targets) against each comparator at the same size
+EXT = ["K562_UPR", "melanoma_KO_Control", "melanoma_KO_IFN", "melanoma_KO_Coculture", "neuron_CRISPRi", "neuron_CRISPRa", "KOLF_chrom", "KOLF_metab"]
+if os.path.isdir(f"{RES}/design_ext"):
+    DE = load(f"{RES}/design_ext")
+    ext = [s for s in EXT if s in DE]
+    et = {}
+    with open(f"{OUT}/screens_ext.tsv", "w") as h:
+        w = csv.writer(h, delimiter="\t")
+        w.writerow(["screen", "n_calibration", "test_responders", "method", "atlas_only", "knn", "sparse", "softimpute", "random"])
+        for sc in ext:
+            R = DE[sc]
+            n = max((k[0] for k in R if k[1:] == METHOD), default=0)
+            if n == 0:
+                continue
+            g = lambda k: mean(R[k], "ratio") if R.get(k) else float("nan")
+            et[sc] = {"n": n, "resp": mean(R[(n, *METHOD)], "n_resp"), "method": g((n, *METHOD)), "atlas_only": g((0, "none", "atlas_nopilot")),
+                      "knn": g((0, "none", "knn_atlas")), "sparse": g((0, "none", "sparse_atlas")),
+                      "softimpute": g((n, "panel_strength", "softimpute")), "random": g((n, "random", "multi"))}
+            w.writerow([sc, n, round(et[sc]["resp"], 1)] + [f"{et[sc][c]:.3f}" for c in ("method", "atlas_only", "knn", "sparse", "softimpute", "random")])
+    num["ext_n"] = len(et)
+    num["ext_n100"] = sum(v["n"] == 100 for v in et.values())
+    for c in ("method", "atlas_only", "knn", "sparse", "softimpute", "random"):
+        v = [et[sc][c] for sc in et if et[sc][c] == et[sc][c]]
+        num[f"ext_median_{c}"] = round(st.median(v), 2) if v else float("nan")
+        num[f"ext_min_{c}"], num[f"ext_max_{c}"] = (round(min(v), 2), round(max(v), 2)) if v else (float("nan"), float("nan"))
+    for c in ("atlas_only", "knn", "sparse", "softimpute", "random"):
+        ok = [sc for sc in et if et[sc][c] == et[sc][c]]
+        wn = sum(et[sc]["method"] > et[sc][c] for sc in ok)
+        num[f"ext_wins_vs_{c}"], num[f"ext_ncmp_{c}"] = wn, len(ok)
+        num[f"ext_signp_vs_{c}"] = texp(sign_p(wn, len(ok))) if ok else "NA"
+    for sc in et:
+        for c in ("method", "atlas_only", "knn", "sparse", "softimpute", "random"):
+            num[f"{sc}_ext_{c}"] = f"{et[sc][c]:.2f}"
+        num[f"{sc}_ext_n"] = et[sc]["n"]
+        num[f"{sc}_ext_resp"] = f"{et[sc]['resp']:.0f}"
+    # all test datasets together: the 13 at 100 calibration perturbations and the further datasets at their largest size
+    allr = [tab[sc]["method_100"] - tab[sc]["atlas_only"] for sc in screens] + [et[sc]["method"] - et[sc]["atlas_only"] for sc in et]
+    num["all_n"] = len(allr)
+    num["all_wins_vs_atlas_only"] = sum(d > 0 for d in allr)
+    num["all_signp_vs_atlas_only"] = texp(sign_p(num["all_wins_vs_atlas_only"], len(allr)))
+
+# pre-specified published findings: a finding is present in the measured data when the held-out replicate B has the
+# expected direction and differs from random gene sets (P < 0.05); it is reproduced by a profile when that profile does too
+if os.path.exists(f"{RES}/findings/summary.tsv"):
+    fr = list(csv.DictReader(open(f"{RES}/findings/summary.tsv"), delimiter="\t"))
+    sign = {r["id"]: float(r["sign"]) for r in csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "source_data", "pilot_design", "findings", "findings.tsv")), delimiter="\t")} if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "source_data", "pilot_design", "findings", "findings.tsv")) else {}
+    F = {(r["finding"], r["dataset"], r["kind"]): r for r in fr}
+    pairs = sorted({(r["finding"], r["dataset"]) for r in fr})
+    def ok(f, d, k):
+        r = F.get((f, d, k))
+        if r is None:
+            return None
+        return fl(r["median_score"]) * sign.get(f, 1.) > 0 and fl(r["null_p"]) < 0.05
+    present = [(f, d) for f, d in pairs if ok(f, d, "repB")]
+    num["find_n_pairs"] = len(pairs)
+    num["find_n_findings"] = len({f for f, _ in pairs})
+    num["find_n_datasets"] = len({d for _, d in pairs})
+    num["find_n_present"] = len(present)
+    for k in ("method", "ref", "mc", "repA"):
+        num[f"find_reproduced_{k}"] = sum(bool(ok(f, d, k)) for f, d in present)
+        num[f"find_tested_{k}"] = sum(ok(f, d, k) is not None for f, d in present)
+        num[f"find_absent_called_{k}"] = sum(bool(ok(f, d, k)) for f, d in pairs if (f, d) not in present)
+    num["find_n_absent"] = len(pairs) - len(present)
+    for f, d in pairs:
+        for k in ("method", "ref", "mc", "repA", "repB"):
+            if (f, d, k) in F:
+                num[f"find_{f}_{d}_{k}"] = f"{fl(F[(f, d, k)]['median_score']):.1f}"
+    # magnitude: median score of the method closer to replicate B than that of the reference covariance alone
+    gap = lambda f, d, k: abs(fl(F[(f, d, k)]["median_score"]) - fl(F[(f, d, "repB")]["median_score"]))
+    cl = sum(gap(f, d, "method") < gap(f, d, "ref") for f, d in present)
+    num["find_closer_method_vs_ref"] = cl
+    num["find_closer_signp"] = texp(sign_p(cl, len(present))) if present else "NA"
+    with open(f"{OUT}/findings.tsv", "w") as h:
+        w = csv.writer(h, delimiter="\t")
+        w.writerow(["finding", "dataset", "n_perts", "n_genes", "present_in_replicate_B"] + [f"{k}_{v}" for k in ("repB", "repA", "method", "ref", "mc") for v in ("median_score", "null_p", "corr_repB")])
+        for f, d in pairs:
+            r0 = F.get((f, d, "repB"))
+            row = [f, d, r0["n_perts"], r0["n_genes"], int((f, d) in present)]
+            for k in ("repB", "repA", "method", "ref", "mc"):
+                r = F.get((f, d, k))
+                row += [r["median_score"], r["null_p"], r["corr_repB"]] if r else ["", "", ""]
+            w.writerow(row)
 json.dump(num, open(f"{OUT}/numbers.json", "w"), indent=1, sort_keys=True)
 print(f"{len(screens)} screens, {len(num)} numbers -> {OUT}")

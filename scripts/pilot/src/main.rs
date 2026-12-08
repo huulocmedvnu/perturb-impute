@@ -1,4 +1,4 @@
-mod baseline; mod downstream; mod eval; mod improve; mod nonlin; mod patient; mod panel; mod ingest; mod stream; mod tcell;
+mod baseline; mod downstream; mod eval; mod findings; mod improve; mod nonlin; mod patient; mod panel; mod ingest; mod stream; mod tcell;
 use anyhow::Result;
 fn main() -> Result<()> {
     let a: Vec<String> = std::env::args().collect(); let th: usize = std::env::var("RAYON_NUM_THREADS").ok().and_then(|x| x.parse().ok()).unwrap_or(48); let par = faer::Par::rayon(th);
@@ -25,6 +25,8 @@ fn main() -> Result<()> {
         }
         // downstream DUMPDIR GENESETDIR OUTDIR screen ...  (complexes, gene set enrichment, regulators, patient pathways)
         "downstream" => downstream::run(&a[2], &a[3], &a[4], &a[5..]),
+        // findings FINDINGS.tsv GENESETDIR DUMPDIR OUTDIR  (pre-specified published findings on the predicted profiles)
+        "findings" => findings::run(&a[2], &a[3], &a[4], &a[5]),
         // improve REFDIR OUT REPS MAXP name=prefix ... (screen-specific atlases are excluded by name)
         "improve" => {
             let r = &a[2]; let rg = eval::col0(&format!("{r}/gwps.genes.tsv"))?; let gp = eval::col0(&format!("{r}/gwps.meta.tsv"))?; let raw = std::fs::read(format!("{r}/gwps.all.f32"))?; let z: Vec<f32> = raw.chunks_exact(4).map(|b| f32::from_le_bytes([b[0], b[1], b[2], b[3]])).collect();

@@ -23,12 +23,19 @@ PY=${PYTHON:-python3}
 export RAYON_NUM_THREADS=${THREADS:-60}
 JOBS=${JOBS:-8}; JOB_THREADS=${JOB_THREADS:-10}; PANEL_THREADS=${PANEL_THREADS:-8}
 TIMEV=${TIMEV:-/usr/bin/time -v}
-STEPS=${STEPS:-"build data ingest panelsize panels design control patients shallow cost downstream report"}
+STEPS=${STEPS:-"build data ingest panelsize panels design control patients shallow cost downstream extend findings report"}
 COSTSCREENS="K562_CRISPRa drug_MCF7 drug_A549 drug_K562 KOLF_strong"
 NICE="nice -n 10"
 U=ref/gwps.genes.tsv
 REFSCREENS="RPE1=ref/m_rpe1 HepG2=ref/m_hepg2 Jurkat=ref/m_jurkat HCT116=ref/m_hct116 HEK293T=ref/m_hek293t"
 SCREENS="$REFSCREENS KOLF_strong=z2/KOLF_strong CD4T_Rest=z2/CD4T_Rest CD4T_Stim8hr=z2/CD4T_Stim8hr CD4T_Stim48hr=z2/CD4T_Stim48hr drug_MCF7=z2/drug_MCF7 drug_A549=z2/drug_A549 K562_CRISPRa=z2/K562_CRISPRa drug_K562=z2/drug_K562"
+# further test datasets: UPR screen in K562 (Adamson), melanoma knockout screen in three conditions (Frangieh),
+# CRISPRi and CRISPRa in iPSC-derived neurons (Tian), KOLF2.1J iPSC chromatin and metabolic sublibraries
+EXTSCREENS=${EXTSCREENS:-"K562_UPR=z2/K562_UPR melanoma_KO_Control=z2/melanoma_KO_Control melanoma_KO_IFN=z2/melanoma_KO_IFN melanoma_KO_Coculture=z2/melanoma_KO_Coculture neuron_CRISPRi=z2/neuron_CRISPRi neuron_CRISPRa=z2/neuron_CRISPRa KOLF_chrom=z2/KOLF_chrom KOLF_metab=z2/KOLF_metab"}
+# datasets with fewer than 100 perturbations outside the test targets: largest calibration set of 50
+SMALL=" K562_UPR neuron_CRISPRa KOLF_chrom KOLF_metab "
+# datasets of the pre-specified published findings (source_data/pilot_design/findings/findings.tsv)
+FINDSCREENS="RPE1=ref/m_rpe1 HepG2=ref/m_hepg2 Jurkat=ref/m_jurkat HCT116=ref/m_hct116 HEK293T=ref/m_hek293t KOLF_strong=z2/KOLF_strong CD4T_Stim48hr=z2/CD4T_Stim48hr drug_MCF7=z2/drug_MCF7 drug_A549=z2/drug_A549 K562_CRISPRa=z2/K562_CRISPRa drug_K562=z2/drug_K562 $EXTSCREENS"
 # panel sizes of the leave-one-reference-out curve
 PSBUDGETS=25,50,75,100,150,200,250,300,400,500,600,700,800,1000,1200,1500
 mkdir -p data z2 "$OUT"/panels "$OUT"/jobs logs
@@ -80,6 +87,12 @@ job(){
         env SHALLOW=$(shl $n) ONLY_SHALLOW=1 NOBASE=1 PANELDIR="$OUT"/panels $NICE $BIN improve ref "$OUT"/shallow 3 2500 $s ;;
       design_cost)
         env PANELDIR="$OUT"/panels_cost $NICE $BIN improve ref "$OUT"/design_cost 3 2500 $s ;;
+      design_ext)
+        env PANELDIR="$OUT"/panels EXTRA=1 $TIMEV $NICE $BIN improve ref "$OUT"/design_ext 3 2500 $s ;;
+      dumpf)
+        # ten splits, largest calibration set (100, or 50 in the small datasets), for the published findings
+        np=100; case "$SMALL" in *" $n "*) np=50;; esac
+        env PANELDIR="$OUT"/panels EXTRA=1 NPILOT=$np DUMP="$OUT"/dumpF $NICE $BIN improve ref "$OUT"/dumpF_tab 10 2500 $s ;;
       dump)
         # profiles of the test perturbations (replicates and predictions with 100 calibration perturbations) for the downstream analyses
         reps=3; case $n in luoma|feline) reps=10;; esac
@@ -93,7 +106,7 @@ job(){
   echo "${K:-}" > "$d"
 }
 export -f job shl
-export W OUT BIN NICE TIMEV JOB_THREADS PANEL_THREADS PSBUDGETS
+export W OUT BIN NICE TIMEV JOB_THREADS PANEL_THREADS PSBUDGETS SMALL
 
 # prun STEP SPEC...: job STEP:SPEC for every SPEC, JOBS at a time; exits the script if any job failed
 prun(){
@@ -126,6 +139,13 @@ if has data; then
   done
   # KOLF2.1J iPSC CRISPRi, genome-wide strong perturbations (Figshare+ 27261219)
   [ -f KOLF_strong.h5ad.done ] || { curl -sfL -C - --retry 20 -o KOLF_strong.h5ad https://ndownloader.figshare.com/files/64650852 && touch KOLF_strong.h5ad.done; }
+  # further test datasets (scPerturb): Adamson 2016 UPR screen, Frangieh 2021 melanoma, Tian 2021 neurons
+  for f in AdamsonWeissman2016_GSM2406681_10X010 FrangiehIzar2021_RNA TianKampmann2021_CRISPRi TianKampmann2021_CRISPRa; do
+    [ -f $f.done ] || { curl -sfL -C - --retry 20 --retry-all-errors -o $f.h5ad https://zenodo.org/api/records/13350497/files/$f.h5ad/content && touch $f.done; }
+  done
+  # KOLF2.1J iPSC CRISPRi, chromatin modifier and metabolic enzyme sublibraries (Figshare+ 27261219)
+  [ -f KOLF_chrom.h5ad.done ] || { curl -sfL -C - --retry 20 -o KOLF_chrom.h5ad https://ndownloader.figshare.com/files/64680606 && touch KOLF_chrom.h5ad.done; }
+  [ -f KOLF_metab.h5ad.done ] || { curl -sfL -C - --retry 20 -o KOLF_metab.h5ad https://ndownloader.figshare.com/files/64680708 && touch KOLF_metab.h5ad.done; }
   # primary CD4 T cells, genome-wide CRISPRi, pseudobulk by guide, donor and condition (Zhu et al.)
   [ -f tcell_pb.done ] || { curl -sfL -C - --retry 20 -o tcell_pb.h5ad https://genome-scale-tcell-perturb-seq.s3.amazonaws.com/marson2025_data/GWCD4i.pseudobulk_merged.h5ad && touch tcell_pb.done; }
   # FELINE trial, ribociclib and letrozole, GEO GSE158724
@@ -147,6 +167,13 @@ if has ingest; then
   [ -f z2/K562_CRISPRa.z.f32 ] || $NICE $BIN ingest data/NormanWeissman2019_filtered.h5ad plain "" "" 0 $U z2/K562_CRISPRa
   [ -f z2/drug_MCF7.z.f32 ] || $NICE $BIN ingest data/SrivatsanTrapnell2020_sciplex3.h5ad drug cell_line "" 0 $U z2/drug
   [ -f z2/KOLF_strong.z.f32 ] || env XKEY=layers/counts PCOL=gene_target CTL=NTC $NICE $BIN stream data/KOLF_strong.h5ad "" channel $U z2/KOLF_strong
+  [ -f z2/melanoma_KO_IFN.z.f32 ] || $NICE $BIN ingest data/FrangiehIzar2021_RNA.h5ad melanoma perturbation_2 "" 0 $U z2/melanoma_KO
+  [ -f z2/neuron_CRISPRi.z.f32 ] || $NICE $BIN ingest data/TianKampmann2021_CRISPRi.h5ad plain "" batch 1 $U z2/neuron_CRISPRi
+  [ -f z2/neuron_CRISPRa.z.f32 ] || $NICE $BIN ingest data/TianKampmann2021_CRISPRa.h5ad plain "" batch 1 $U z2/neuron_CRISPRa
+  [ -f z2/K562_UPR.z.f32 ] || $NICE $BIN ingest data/AdamsonWeissman2016_GSM2406681_10X010.h5ad adamson "" "" 0 $U z2/K562_UPR
+  for k in chrom metab; do
+    [ -f z2/KOLF_$k.z.f32 ] || env XKEY=layers/counts PCOL=gene_target CTL=NTC $NICE $BIN stream data/KOLF_$k.h5ad "" channel $U z2/KOLF_$k
+  done
   [ -f z2/CD4T_Rest.z.f32 ] || $NICE $BIN tcell data/tcell_pb.h5ad $U z2/CD4T
   [ -f z2/feline.z.f32 ] || zcat data/feline/GSE158724_10x.counts.txt.gz | $NICE $BIN patient ref/universe.txt S z2/feline 20
   [ -f data/luoma/meta.txt ] || zcat data/luoma/GSE200996_CD45.PBMC.single.cell.meta.data.txt.gz > data/luoma/meta.txt
@@ -227,6 +254,26 @@ if has downstream; then
     N=""; for s in $SCREENS feline=z2/feline luoma=z2/luoma; do N="$N ${s%%=*}"; done
     $NICE $BIN downstream "$OUT"/dump genesets "$OUT"/downstream $N > logs/downstream.log 2>&1
     markdone downstream
+  fi
+fi
+
+if has extend; then
+  # further test datasets: panels and the design with every comparator
+  need_k
+  prun panel $EXTSCREENS
+  stepdone design_ext || { prun design_ext $EXTSCREENS; markdone design_ext; }
+fi
+
+if has findings; then
+  # pre-specified published findings on the predicted profiles, ten splits; downstream analyses of the further datasets
+  need_k
+  mkdir -p genesets "$OUT"/dumpF "$OUT"/dumpF_tab
+  prun dumpf $FINDSCREENS
+  if ! stepdone findings; then
+    $NICE $BIN findings "${FINDSPEC:-$SRC/../../source_data/pilot_design/findings/findings.tsv}" genesets "$OUT"/dumpF "$OUT"/findings > logs/findings.log 2>&1
+    N=""; for s in $EXTSCREENS; do N="$N ${s%%=*}"; done
+    $NICE $BIN downstream "$OUT"/dumpF genesets "$OUT"/downstream_ext $N > logs/downstream_ext.log 2>&1
+    markdone findings
   fi
 fi
 
