@@ -1,0 +1,481 @@
+screen	rep	n_pilot	selection	model	base	lambda	alpha	rowweight	n_resp	pilot_resp	spec_r	ratio	p_vs_first	win_vs_first	calls	conf_opp	opp	all_calls	all_conf_opp	all_opp
+drug_MCF7	0	25	random	atlas_k562	K562	1	0.3	0	61	11	0.0316	0.2114	NaN	NaN						
+drug_MCF7	0	25	random	pilot_only	K562	0	0.1	0	61	11	0.0110	0.1025	NaN	NaN						
+drug_MCF7	0	25	random	k562_pilot	K562	0.9	0.3	0	61	11	0.0377	0.2601	NaN	NaN	330894	0.0664	0.3505	330894	0.0639	0.3359
+drug_MCF7	0	25	random	k562_pilot_rw	K562	0.9	0.3	1	61	11	0.0375	0.2625	9.71e-2	0.443						
+drug_MCF7	0	25	random	average_pilot	average	0.9	0.3	0	61	11	0.0578	0.4901	1.92e-9	0.852						
+drug_MCF7	0	25	random	multi	average	0.9	0.3	0	61	11	0.0578	0.4901	1.92e-9	0.852	380798	0.0707	0.3525	380798	0.0642	0.3386
+drug_MCF7	0	25	random	multi_rw	average	0.9	0.3	0	61	11	0.0578	0.4901	1.92e-9	0.852						
+drug_MCF7	0	25	random	multi_atlas_only	average	1	0.1	0	61	11	0.0485	0.4064	7.25e-2	0.672						
+drug_MCF7	0	25	k562_strength	atlas_k562	K562	1	0.3	0	61	11	0.0316	0.2114	3.25e-1	0.525						
+drug_MCF7	0	25	k562_strength	pilot_only	K562	0	0.1	0	61	11	0.0110	0.1025	2.92e-7	0.230						
+drug_MCF7	0	25	k562_strength	k562_pilot	K562	0.9	0.3	0	61	11	0.0377	0.2601	NaN	0.000	330894	0.0664	0.3505	330894	0.0639	0.3359
+drug_MCF7	0	25	k562_strength	k562_pilot_rw	K562	0.9	0.3	1	61	11	0.0375	0.2625	9.71e-2	0.443						
+drug_MCF7	0	25	k562_strength	average_pilot	average	0.9	0.3	0	61	11	0.0578	0.4901	1.92e-9	0.852						
+drug_MCF7	0	25	k562_strength	multi	average	0.9	0.3	0	61	11	0.0578	0.4901	1.92e-9	0.852	380798	0.0707	0.3525	380798	0.0642	0.3386
+drug_MCF7	0	25	k562_strength	multi_rw	average	0.9	0.3	0	61	11	0.0578	0.4901	1.92e-9	0.852						
+drug_MCF7	0	25	k562_strength	multi_atlas_only	average	1	0.1	0	61	11	0.0485	0.4064	7.25e-2	0.672						
+drug_MCF7	0	25	panel_strength	atlas_k562	K562	1	0.3	0	61	25	0.0316	0.2114	3.25e-1	0.525						
+drug_MCF7	0	25	panel_strength	pilot_only	K562	0	1	0	61	25	0.0100	0.0608	6.31e-5	0.246						
+drug_MCF7	0	25	panel_strength	k562_pilot	K562	0.3	0.3	0	61	25	0.0347	0.2533	4.59e-1	0.525	1392130	0.2299	0.4469	1392130	0.2327	0.4464
+drug_MCF7	0	25	panel_strength	k562_pilot_rw	K562	0.3	0.3	0	61	25	0.0347	0.2533	4.59e-1	0.525						
+drug_MCF7	0	25	panel_strength	average_pilot	average	0.5	0.3	0	61	25	0.0484	0.4187	4.51e-2	0.656						
+drug_MCF7	0	25	panel_strength	multi	average	0.5	0.3	0	61	25	0.0484	0.4187	4.51e-2	0.656	1390593	0.2178	0.4442	1390593	0.2197	0.4436
+drug_MCF7	0	25	panel_strength	multi_rw	average	0.5	0.3	0	61	25	0.0484	0.4187	4.51e-2	0.656						
+drug_MCF7	0	25	panel_strength	multi_atlas_only	average	1	0.1	0	61	25	0.0485	0.4064	7.25e-2	0.672						
+drug_MCF7	0	25	panel_diverse	atlas_k562	K562	1	0.3	0	61	25	0.0316	0.2114	3.25e-1	0.525						
+drug_MCF7	0	25	panel_diverse	pilot_only	K562	0	0.1	0	61	25	0.0327	0.2436	2.88e-1	0.410						
+drug_MCF7	0	25	panel_diverse	k562_pilot	K562	0.9	0.3	0	61	25	0.0473	0.3957	1.27e-2	0.672	772786	0.1206	0.4074	772786	0.1249	0.4057
+drug_MCF7	0	25	panel_diverse	k562_pilot_rw	K562	0.9	0.3	0	61	25	0.0473	0.3957	1.27e-2	0.672						
+drug_MCF7	0	25	panel_diverse	average_pilot	average	0.9	0.3	0	61	25	0.0714	0.5539	1.30e-5	0.770						
+drug_MCF7	0	25	panel_diverse	multi	average	0.9	0.3	0	61	25	0.0714	0.5539	1.30e-5	0.770	916558	0.1329	0.4137	916558	0.1359	0.4122
+drug_MCF7	0	25	panel_diverse	multi_rw	average	0.9	0.3	0	61	25	0.0714	0.5539	1.30e-5	0.770						
+drug_MCF7	0	25	panel_diverse	multi_atlas_only	average	1	0.1	0	61	25	0.0485	0.4064	7.25e-2	0.672						
+drug_MCF7	0	50	random	atlas_k562	K562	1	1	0	61	14	0.0305	0.2365	NaN	NaN						
+drug_MCF7	0	50	random	pilot_only	K562	0	0.1	0	61	14	0.0216	0.1734	NaN	NaN						
+drug_MCF7	0	50	random	k562_pilot	K562	0.7	0.3	0	61	14	0.0415	0.3180	NaN	NaN	430627	0.0680	0.3524	430627	0.0694	0.3448
+drug_MCF7	0	50	random	k562_pilot_rw	K562	0.9	1	1	61	14	0.0414	0.3050	2.53e-1	0.656						
+drug_MCF7	0	50	random	average_pilot	average	0.9	0.3	0	61	14	0.0592	0.4939	4.60e-7	0.803						
+drug_MCF7	0	50	random	multi	average	0.9	0.3	0	61	14	0.0592	0.4939	4.60e-7	0.803	467398	0.0742	0.3575	467398	0.0725	0.3501
+drug_MCF7	0	50	random	multi_rw	average	0.9	1	1	61	14	0.0533	0.5147	6.80e-4	0.689						
+drug_MCF7	0	50	random	multi_atlas_only	average	1	0.3	0	61	14	0.0481	0.3436	2.04e-1	0.639						
+drug_MCF7	0	50	k562_strength	atlas_k562	K562	1	1	0	61	14	0.0305	0.2365	1.79e-1	0.443						
+drug_MCF7	0	50	k562_strength	pilot_only	K562	0	0.1	0	61	14	0.0216	0.1734	8.75e-9	0.131						
+drug_MCF7	0	50	k562_strength	k562_pilot	K562	0.7	0.3	0	61	14	0.0415	0.3180	NaN	0.000	430627	0.0680	0.3524	430627	0.0694	0.3448
+drug_MCF7	0	50	k562_strength	k562_pilot_rw	K562	0.9	1	1	61	14	0.0414	0.3050	2.53e-1	0.656						
+drug_MCF7	0	50	k562_strength	average_pilot	average	0.9	0.3	0	61	14	0.0592	0.4939	4.60e-7	0.803						
+drug_MCF7	0	50	k562_strength	multi	average	0.9	0.3	0	61	14	0.0592	0.4939	4.60e-7	0.803	467398	0.0742	0.3575	467398	0.0725	0.3501
+drug_MCF7	0	50	k562_strength	multi_rw	average	0.9	1	1	61	14	0.0533	0.5147	6.80e-4	0.689						
+drug_MCF7	0	50	k562_strength	multi_atlas_only	average	1	0.3	0	61	14	0.0481	0.3436	2.04e-1	0.639						
+drug_MCF7	0	50	panel_strength	atlas_k562	K562	1	0.3	0	61	50	0.0316	0.2114	1.03e-1	0.426						
+drug_MCF7	0	50	panel_strength	pilot_only	K562	0	1	0	61	50	0.0525	0.3982	2.17e-1	0.492						
+drug_MCF7	0	50	panel_strength	k562_pilot	K562	0.3	0.3	0	61	50	0.0880	0.6406	3.38e-4	0.689	1410320	0.1900	0.4389	1410320	0.1919	0.4385
+drug_MCF7	0	50	panel_strength	k562_pilot_rw	K562	0.3	0.3	0	61	50	0.0880	0.6406	3.38e-4	0.689						
+drug_MCF7	0	50	panel_strength	average_pilot	average	0.5	0.3	0	61	50	0.1009	0.6949	2.11e-8	0.836						
+drug_MCF7	0	50	panel_strength	multi	average	0.5	0.3	0	61	50	0.1009	0.6949	2.11e-8	0.836	1419101	0.1868	0.4376	1419101	0.1887	0.4375
+drug_MCF7	0	50	panel_strength	multi_rw	average	0.5	0.3	0	61	50	0.1009	0.6949	2.11e-8	0.836						
+drug_MCF7	0	50	panel_strength	multi_atlas_only	average	1	0.1	0	61	50	0.0485	0.4064	1.89e-1	0.656						
+drug_MCF7	0	50	panel_diverse	atlas_k562	K562	1	1	0	61	49	0.0305	0.2365	1.79e-1	0.443						
+drug_MCF7	0	50	panel_diverse	pilot_only	K562	0	0.3	0	61	49	0.0622	0.5993	3.08e-3	0.574						
+drug_MCF7	0	50	panel_diverse	k562_pilot	K562	0.5	0.3	0	61	49	0.0890	0.6347	2.03e-8	0.820	1079959	0.1378	0.4195	1079959	0.1422	0.4182
+drug_MCF7	0	50	panel_diverse	k562_pilot_rw	K562	0.5	0.3	0	61	49	0.0890	0.6347	2.03e-8	0.820						
+drug_MCF7	0	50	panel_diverse	average_pilot	average	0.7	0.3	0	61	49	0.1024	0.6844	3.60e-10	0.902						
+drug_MCF7	0	50	panel_diverse	multi	average	0.7	0.3	0	61	49	0.1024	0.6844	3.60e-10	0.902	1153807	0.1426	0.4222	1153807	0.1467	0.4210
+drug_MCF7	0	50	panel_diverse	multi_rw	average	0.7	0.3	0	61	49	0.1024	0.6844	3.60e-10	0.902						
+drug_MCF7	0	50	panel_diverse	multi_atlas_only	average	1	0.1	0	61	49	0.0485	0.4064	1.89e-1	0.656						
+drug_MCF7	0	100	random	atlas_k562	K562	1	1	0	61	21	0.0305	0.2365	NaN	NaN						
+drug_MCF7	0	100	random	pilot_only	K562	0	3	0	61	21	0.0457	0.3310	NaN	NaN						
+drug_MCF7	0	100	random	k562_pilot	K562	0.7	1	0	61	21	0.0627	0.4547	NaN	NaN	414060	0.0571	0.3277	414060	0.0589	0.3206
+drug_MCF7	0	100	random	k562_pilot_rw	K562	0.7	3	1	61	21	0.0505	0.3848	1.96e-2	0.377						
+drug_MCF7	0	100	random	average_pilot	average	0.7	1	0	61	21	0.0759	0.5329	9.84e-8	0.754						
+drug_MCF7	0	100	random	multi	average	0.7	1	0	61	21	0.0759	0.5329	9.84e-8	0.754	438269	0.0594	0.3316	438269	0.0606	0.3250
+drug_MCF7	0	100	random	multi_rw	average	0.9	1	1	61	21	0.0636	0.5887	2.32e-2	0.705						
+drug_MCF7	0	100	random	multi_atlas_only	average	1	0.3	0	61	21	0.0481	0.3436	7.25e-1	0.557						
+drug_MCF7	0	100	k562_strength	atlas_k562	K562	1	1	0	61	21	0.0305	0.2365	2.49e-3	0.361						
+drug_MCF7	0	100	k562_strength	pilot_only	K562	0	3	0	61	21	0.0457	0.3310	3.96e-7	0.180						
+drug_MCF7	0	100	k562_strength	k562_pilot	K562	0.7	1	0	61	21	0.0627	0.4547	NaN	0.000	414060	0.0571	0.3277	414060	0.0589	0.3206
+drug_MCF7	0	100	k562_strength	k562_pilot_rw	K562	0.7	3	1	61	21	0.0505	0.3848	1.96e-2	0.377						
+drug_MCF7	0	100	k562_strength	average_pilot	average	0.7	1	0	61	21	0.0759	0.5329	9.84e-8	0.754						
+drug_MCF7	0	100	k562_strength	multi	average	0.7	1	0	61	21	0.0759	0.5329	9.84e-8	0.754	438269	0.0594	0.3316	438269	0.0606	0.3250
+drug_MCF7	0	100	k562_strength	multi_rw	average	0.9	1	1	61	21	0.0636	0.5887	2.32e-2	0.705						
+drug_MCF7	0	100	k562_strength	multi_atlas_only	average	1	0.3	0	61	21	0.0481	0.3436	7.25e-1	0.557						
+drug_MCF7	0	100	panel_strength	atlas_k562	K562	1	1	0	61	97	0.0305	0.2365	2.49e-3	0.361						
+drug_MCF7	0	100	panel_strength	pilot_only	K562	0	1	0	61	97	0.1192	0.8431	1.03e-5	0.754						
+drug_MCF7	0	100	panel_strength	k562_pilot	K562	0.3	1	0	61	97	0.1364	0.8510	3.46e-8	0.803	1301857	0.1542	0.4214	1301857	0.1579	0.4208
+drug_MCF7	0	100	panel_strength	k562_pilot_rw	K562	0.3	1	0	61	97	0.1364	0.8510	3.46e-8	0.803						
+drug_MCF7	0	100	panel_strength	average_pilot	average	0.5	0.3	0	61	97	0.1364	0.9329	4.53e-10	0.869						
+drug_MCF7	0	100	panel_strength	multi	average	0.5	0.3	0	61	97	0.1364	0.9329	4.53e-10	0.869	1362945	0.1598	0.4281	1362945	0.1628	0.4279
+drug_MCF7	0	100	panel_strength	multi_rw	average	0.5	0.3	0	61	97	0.1364	0.9329	4.53e-10	0.869						
+drug_MCF7	0	100	panel_strength	multi_atlas_only	average	1	0.1	0	61	97	0.0485	0.4064	6.56e-1	0.541						
+drug_MCF7	0	100	panel_diverse	atlas_k562	K562	1	1	0	61	86	0.0305	0.2365	2.49e-3	0.361						
+drug_MCF7	0	100	panel_diverse	pilot_only	K562	0	1	0	61	86	0.1121	0.7735	2.26e-5	0.721						
+drug_MCF7	0	100	panel_diverse	k562_pilot	K562	0.3	1	0	61	86	0.1271	0.8377	9.09e-8	0.803	1109819	0.1307	0.4088	1109819	0.1358	0.4081
+drug_MCF7	0	100	panel_diverse	k562_pilot_rw	K562	0.3	1	0	61	86	0.1271	0.8377	9.09e-8	0.803						
+drug_MCF7	0	100	panel_diverse	average_pilot	average	0.5	0.3	0	61	86	0.1380	0.8873	7.48e-10	0.820						
+drug_MCF7	0	100	panel_diverse	multi	average	0.5	0.3	0	61	86	0.1380	0.8873	7.48e-10	0.820	1144567	0.1330	0.4153	1144567	0.1373	0.4147
+drug_MCF7	0	100	panel_diverse	multi_rw	average	0.5	0.3	0	61	86	0.1380	0.8873	7.48e-10	0.820						
+drug_MCF7	0	100	panel_diverse	multi_atlas_only	average	1	0.3	0	61	86	0.0481	0.3436	7.25e-1	0.557						
+drug_MCF7	0	200	random	atlas_k562	K562	1	1	0	61	47	0.0305	0.2365	NaN	NaN						
+drug_MCF7	0	200	random	pilot_only	K562	0	3	0	61	47	0.0652	0.5426	NaN	NaN						
+drug_MCF7	0	200	random	k562_pilot	K562	0.3	3	0	61	47	0.0772	0.6543	NaN	NaN	413646	0.0515	0.3115	413646	0.0527	0.3049
+drug_MCF7	0	200	random	k562_pilot_rw	K562	0.5	3	1	61	47	0.0767	0.6891	5.27e-1	0.590						
+drug_MCF7	0	200	random	average_pilot	average	0.7	1	0	61	47	0.0874	0.7153	1.18e-5	0.754						
+drug_MCF7	0	200	random	multi	average	0.7	1	0	61	47	0.0874	0.7153	1.18e-5	0.754	419088	0.0526	0.3173	419088	0.0542	0.3108
+drug_MCF7	0	200	random	multi_rw	average	0.7	1	0	61	47	0.0874	0.7153	1.18e-5	0.754						
+drug_MCF7	0	200	random	multi_atlas_only	average	1	0.3	0	61	47	0.0481	0.3436	4.14e-2	0.377						
+drug_MCF7	0	200	k562_strength	atlas_k562	K562	1	1	0	61	47	0.0305	0.2365	1.33e-4	0.262						
+drug_MCF7	0	200	k562_strength	pilot_only	K562	0	3	0	61	47	0.0652	0.5426	7.36e-4	0.279						
+drug_MCF7	0	200	k562_strength	k562_pilot	K562	0.3	3	0	61	47	0.0772	0.6543	NaN	0.000	413646	0.0515	0.3115	413646	0.0527	0.3049
+drug_MCF7	0	200	k562_strength	k562_pilot_rw	K562	0.5	3	1	61	47	0.0767	0.6891	5.27e-1	0.590						
+drug_MCF7	0	200	k562_strength	average_pilot	average	0.7	1	0	61	47	0.0874	0.7153	1.18e-5	0.754						
+drug_MCF7	0	200	k562_strength	multi	average	0.7	1	0	61	47	0.0874	0.7153	1.18e-5	0.754	419088	0.0526	0.3173	419088	0.0542	0.3108
+drug_MCF7	0	200	k562_strength	multi_rw	average	0.7	1	0	61	47	0.0874	0.7153	1.18e-5	0.754						
+drug_MCF7	0	200	k562_strength	multi_atlas_only	average	1	0.3	0	61	47	0.0481	0.3436	4.14e-2	0.377						
+drug_MCF7	0	200	panel_strength	atlas_k562	K562	1	1	0	61	131	0.0305	0.2365	1.33e-4	0.262						
+drug_MCF7	0	200	panel_strength	pilot_only	K562	0	1	0	61	131	0.1285	1.0251	2.94e-8	0.852						
+drug_MCF7	0	200	panel_strength	k562_pilot	K562	0.3	1	0	61	131	0.1461	1.0589	4.13e-10	0.885	879230	0.0959	0.3806	879230	0.0984	0.3793
+drug_MCF7	0	200	panel_strength	k562_pilot_rw	K562	0.3	1	0	61	131	0.1461	1.0589	4.13e-10	0.885						
+drug_MCF7	0	200	panel_strength	average_pilot	average	0.3	1	0	61	131	0.1445	1.0772	1.63e-10	0.934						
+drug_MCF7	0	200	panel_strength	multi	average	0.3	1	0	61	131	0.1445	1.0772	1.63e-10	0.934	893246	0.0976	0.3824	893246	0.1003	0.3815
+drug_MCF7	0	200	panel_strength	multi_rw	average	0.3	1	0	61	131	0.1445	1.0772	1.63e-10	0.934						
+drug_MCF7	0	200	panel_strength	multi_atlas_only	average	1	0.3	0	61	131	0.0481	0.3436	4.14e-2	0.377						
+drug_MCF7	0	200	panel_diverse	atlas_k562	K562	1	1	0	61	108	0.0305	0.2365	1.33e-4	0.262						
+drug_MCF7	0	200	panel_diverse	pilot_only	K562	0	1	0	61	108	0.1214	0.8779	1.34e-5	0.689						
+drug_MCF7	0	200	panel_diverse	k562_pilot	K562	0.3	1	0	61	108	0.1356	0.9207	5.63e-8	0.803	880947	0.0955	0.3803	880947	0.0993	0.3786
+drug_MCF7	0	200	panel_diverse	k562_pilot_rw	K562	0.3	1	0	61	108	0.1356	0.9207	5.63e-8	0.803						
+drug_MCF7	0	200	panel_diverse	average_pilot	average	0.3	1	0	61	108	0.1411	0.9842	4.80e-9	0.869						
+drug_MCF7	0	200	panel_diverse	multi	average	0.3	1	0	61	108	0.1411	0.9842	4.80e-9	0.869	893861	0.0960	0.3819	893861	0.0996	0.3808
+drug_MCF7	0	200	panel_diverse	multi_rw	average	0.3	1	0	61	108	0.1411	0.9842	4.80e-9	0.869						
+drug_MCF7	0	200	panel_diverse	multi_atlas_only	average	1	0.3	0	61	108	0.0481	0.3436	4.14e-2	0.377						
+drug_MCF7	0	400	random	atlas_k562	K562	1	1	0	61	107	0.0305	0.2365	NaN	NaN						
+drug_MCF7	0	400	random	pilot_only	K562	0	3	0	61	107	0.1152	0.9092	NaN	NaN						
+drug_MCF7	0	400	random	k562_pilot	K562	0.1	3	0	61	107	0.1196	0.9444	NaN	NaN	505518	0.0533	0.3212	505518	0.0539	0.3161
+drug_MCF7	0	400	random	k562_pilot_rw	K562	0.1	3	0	61	107	0.1196	0.9444	NaN	0.000						
+drug_MCF7	0	400	random	average_pilot	average	0.1	3	0	61	107	0.1220	1.0102	1.70e-3	0.639						
+drug_MCF7	0	400	random	multi	average	0.1	3	0	61	107	0.1220	1.0102	1.70e-3	0.639	508369	0.0533	0.3215	508369	0.0539	0.3166
+drug_MCF7	0	400	random	multi_rw	average	0.1	3	0	61	107	0.1220	1.0102	1.70e-3	0.639						
+drug_MCF7	0	400	random	multi_atlas_only	average	1	0.3	0	61	107	0.0481	0.3436	3.46e-8	0.197						
+drug_MCF7	0	400	k562_strength	atlas_k562	K562	1	1	0	61	107	0.0305	0.2365	4.32e-10	0.066						
+drug_MCF7	0	400	k562_strength	pilot_only	K562	0	3	0	61	107	0.1152	0.9092	6.07e-3	0.311						
+drug_MCF7	0	400	k562_strength	k562_pilot	K562	0.1	3	0	61	107	0.1196	0.9444	NaN	0.000	505518	0.0533	0.3212	505518	0.0539	0.3161
+drug_MCF7	0	400	k562_strength	k562_pilot_rw	K562	0.1	3	0	61	107	0.1196	0.9444	NaN	0.000						
+drug_MCF7	0	400	k562_strength	average_pilot	average	0.1	3	0	61	107	0.1220	1.0102	1.70e-3	0.639						
+drug_MCF7	0	400	k562_strength	multi	average	0.1	3	0	61	107	0.1220	1.0102	1.70e-3	0.639	508369	0.0533	0.3215	508369	0.0539	0.3166
+drug_MCF7	0	400	k562_strength	multi_rw	average	0.1	3	0	61	107	0.1220	1.0102	1.70e-3	0.639						
+drug_MCF7	0	400	k562_strength	multi_atlas_only	average	1	0.3	0	61	107	0.0481	0.3436	3.46e-8	0.197						
+drug_MCF7	0	400	panel_strength	atlas_k562	K562	1	1	0	61	132	0.0305	0.2365	4.32e-10	0.066						
+drug_MCF7	0	400	panel_strength	pilot_only	K562	0	3	0	61	132	0.1408	1.0192	8.79e-5	0.689						
+drug_MCF7	0	400	panel_strength	k562_pilot	K562	0.1	3	0	61	132	0.1416	1.0582	1.11e-7	0.803	604635	0.0641	0.3367	604635	0.0643	0.3324
+drug_MCF7	0	400	panel_strength	k562_pilot_rw	K562	0.1	3	0	61	132	0.1416	1.0582	1.11e-7	0.803						
+drug_MCF7	0	400	panel_strength	average_pilot	average	0.1	3	0	61	132	0.1432	1.0873	5.46e-9	0.852						
+drug_MCF7	0	400	panel_strength	multi	average	0.1	3	0	61	132	0.1432	1.0873	5.46e-9	0.852	602747	0.0640	0.3364	602747	0.0642	0.3323
+drug_MCF7	0	400	panel_strength	multi_rw	average	0.1	3	0	61	132	0.1432	1.0873	5.46e-9	0.852						
+drug_MCF7	0	400	panel_strength	multi_atlas_only	average	1	0.3	0	61	132	0.0481	0.3436	3.46e-8	0.197						
+drug_MCF7	0	400	panel_diverse	atlas_k562	K562	1	1	0	61	128	0.0305	0.2365	4.32e-10	0.066						
+drug_MCF7	0	400	panel_diverse	pilot_only	K562	0	3	0	61	128	0.1370	1.0067	2.78e-1	0.574						
+drug_MCF7	0	400	panel_diverse	k562_pilot	K562	0.1	3	0	61	128	0.1369	1.0484	1.38e-2	0.672	617645	0.0662	0.3392	617645	0.0666	0.3351
+drug_MCF7	0	400	panel_diverse	k562_pilot_rw	K562	0.1	3	0	61	128	0.1369	1.0484	1.38e-2	0.672						
+drug_MCF7	0	400	panel_diverse	average_pilot	average	0.1	3	0	61	128	0.1428	1.0736	3.57e-4	0.656						
+drug_MCF7	0	400	panel_diverse	multi	average	0.1	3	0	61	128	0.1428	1.0736	3.57e-4	0.656	617436	0.0658	0.3394	617436	0.0663	0.3354
+drug_MCF7	0	400	panel_diverse	multi_rw	average	0.1	3	0	61	128	0.1428	1.0736	3.57e-4	0.656						
+drug_MCF7	0	400	panel_diverse	multi_atlas_only	average	1	0.3	0	61	128	0.0481	0.3436	3.46e-8	0.197						
+drug_MCF7	1	25	random	atlas_k562	K562	1	1	0	59	3	0.0486	0.3435	NaN	NaN						
+drug_MCF7	1	25	random	pilot_only	K562	0	3	0	59	3	0.0208	0.1577	NaN	NaN						
+drug_MCF7	1	25	random	k562_pilot	K562	0.9	1	0	59	3	0.0574	0.4357	NaN	NaN	310440	0.2318	0.3640	310440	0.2369	0.3545
+drug_MCF7	1	25	random	k562_pilot_rw	K562	0.9	1	1	59	3	0.0568	0.4059	1.30e-1	0.339						
+drug_MCF7	1	25	random	average_pilot	average	0.9	1	0	59	3	0.0814	0.5437	1.13e-8	0.864						
+drug_MCF7	1	25	random	multi	average	0.9	1	0	59	3	0.0814	0.5437	1.13e-8	0.864	346332	0.2187	0.3627	346332	0.2207	0.3520
+drug_MCF7	1	25	random	multi_rw	average	0.9	1	1	59	3	0.0792	0.5239	2.29e-7	0.797						
+drug_MCF7	1	25	random	multi_atlas_only	average	1	0.3	0	59	3	0.0689	0.5023	5.30e-5	0.746						
+drug_MCF7	1	25	k562_strength	atlas_k562	K562	1	1	0	59	3	0.0486	0.3435	7.43e-1	0.542						
+drug_MCF7	1	25	k562_strength	pilot_only	K562	0	3	0	59	3	0.0208	0.1577	4.60e-9	0.169						
+drug_MCF7	1	25	k562_strength	k562_pilot	K562	0.9	1	0	59	3	0.0574	0.4357	NaN	0.000	310440	0.2318	0.3640	310440	0.2369	0.3545
+drug_MCF7	1	25	k562_strength	k562_pilot_rw	K562	0.9	1	1	59	3	0.0568	0.4059	1.30e-1	0.339						
+drug_MCF7	1	25	k562_strength	average_pilot	average	0.9	1	0	59	3	0.0814	0.5437	1.13e-8	0.864						
+drug_MCF7	1	25	k562_strength	multi	average	0.9	1	0	59	3	0.0814	0.5437	1.13e-8	0.864	346332	0.2187	0.3627	346332	0.2207	0.3520
+drug_MCF7	1	25	k562_strength	multi_rw	average	0.9	1	1	59	3	0.0792	0.5239	2.29e-7	0.797						
+drug_MCF7	1	25	k562_strength	multi_atlas_only	average	1	0.3	0	59	3	0.0689	0.5023	5.30e-5	0.746						
+drug_MCF7	1	25	panel_strength	atlas_k562	K562	1	0.1	0	59	25	0.0371	0.2577	1.02e-2	0.424						
+drug_MCF7	1	25	panel_strength	pilot_only	K562	0	1	0	59	25	0.0101	0.0944	8.61e-4	0.220						
+drug_MCF7	1	25	panel_strength	k562_pilot	K562	0.3	0.3	0	59	25	0.0677	0.3270	1.44e-1	0.373	1388664	0.2332	0.4472	1388664	0.2350	0.4467
+drug_MCF7	1	25	panel_strength	k562_pilot_rw	K562	0.3	0.3	0	59	25	0.0677	0.3270	1.44e-1	0.373						
+drug_MCF7	1	25	panel_strength	average_pilot	average	0.5	0.3	0	59	25	0.0929	0.5366	1.07e-3	0.678						
+drug_MCF7	1	25	panel_strength	multi	average	0.5	0.3	0	59	25	0.0929	0.5366	1.07e-3	0.678	1391237	0.2162	0.4452	1391237	0.2179	0.4447
+drug_MCF7	1	25	panel_strength	multi_rw	average	0.5	0.3	0	59	25	0.0929	0.5366	1.07e-3	0.678						
+drug_MCF7	1	25	panel_strength	multi_atlas_only	average	1	0.1	0	59	25	0.0693	0.5011	1.28e-4	0.695						
+drug_MCF7	1	25	panel_diverse	atlas_k562	K562	1	0.3	0	59	25	0.0434	0.3046	4.57e-1	0.475						
+drug_MCF7	1	25	panel_diverse	pilot_only	K562	0	0.1	0	59	25	0.0574	0.3234	8.53e-1	0.458						
+drug_MCF7	1	25	panel_diverse	k562_pilot	K562	0.9	0.3	0	59	25	0.0878	0.4860	4.28e-3	0.644	673778	0.1176	0.4022	673778	0.1225	0.4000
+drug_MCF7	1	25	panel_diverse	k562_pilot_rw	K562	0.9	0.3	0	59	25	0.0878	0.4860	4.28e-3	0.644						
+drug_MCF7	1	25	panel_diverse	average_pilot	average	0.9	0.1	0	59	25	0.1088	0.6303	9.84e-7	0.780						
+drug_MCF7	1	25	panel_diverse	multi	average	0.9	0.1	0	59	25	0.1088	0.6303	9.84e-7	0.780	801091	0.1179	0.4112	801091	0.1183	0.4083
+drug_MCF7	1	25	panel_diverse	multi_rw	average	0.9	0.1	0	59	25	0.1088	0.6303	9.84e-7	0.780						
+drug_MCF7	1	25	panel_diverse	multi_atlas_only	average	1	0.1	0	59	25	0.0693	0.5011	1.28e-4	0.695						
+drug_MCF7	1	50	random	atlas_k562	K562	1	3	0	59	11	0.0450	0.3355	NaN	NaN						
+drug_MCF7	1	50	random	pilot_only	K562	0	3	0	59	11	0.0485	0.3363	NaN	NaN						
+drug_MCF7	1	50	random	k562_pilot	K562	0.7	1	0	59	11	0.0861	0.6030	NaN	NaN	532839	0.0899	0.3641	532839	0.0904	0.3558
+drug_MCF7	1	50	random	k562_pilot_rw	K562	0.7	1	0	59	11	0.0861	0.6030	NaN	0.000						
+drug_MCF7	1	50	random	average_pilot	average	0.9	1	0	59	11	0.1183	0.7296	1.73e-4	0.661						
+drug_MCF7	1	50	random	multi	average	0.9	1	0	59	11	0.1183	0.7296	1.73e-4	0.661	527097	0.0879	0.3647	527097	0.0889	0.3564
+drug_MCF7	1	50	random	multi_rw	average	0.9	1	0	59	11	0.1183	0.7296	1.73e-4	0.661						
+drug_MCF7	1	50	random	multi_atlas_only	average	1	1	0	59	11	0.0639	0.4887	3.44e-1	0.458						
+drug_MCF7	1	50	k562_strength	atlas_k562	K562	1	3	0	59	11	0.0450	0.3355	1.32e-4	0.322						
+drug_MCF7	1	50	k562_strength	pilot_only	K562	0	3	0	59	11	0.0485	0.3363	1.76e-8	0.136						
+drug_MCF7	1	50	k562_strength	k562_pilot	K562	0.7	1	0	59	11	0.0861	0.6030	NaN	0.000	532839	0.0899	0.3641	532839	0.0904	0.3558
+drug_MCF7	1	50	k562_strength	k562_pilot_rw	K562	0.7	1	0	59	11	0.0861	0.6030	NaN	0.000						
+drug_MCF7	1	50	k562_strength	average_pilot	average	0.9	1	0	59	11	0.1183	0.7296	1.73e-4	0.661						
+drug_MCF7	1	50	k562_strength	multi	average	0.9	1	0	59	11	0.1183	0.7296	1.73e-4	0.661	527097	0.0879	0.3647	527097	0.0889	0.3564
+drug_MCF7	1	50	k562_strength	multi_rw	average	0.9	1	0	59	11	0.1183	0.7296	1.73e-4	0.661						
+drug_MCF7	1	50	k562_strength	multi_atlas_only	average	1	1	0	59	11	0.0639	0.4887	3.44e-1	0.458						
+drug_MCF7	1	50	panel_strength	atlas_k562	K562	1	0.3	0	59	50	0.0434	0.3046	2.33e-5	0.288						
+drug_MCF7	1	50	panel_strength	pilot_only	K562	0	1	0	59	50	0.0511	0.3400	2.32e-1	0.390						
+drug_MCF7	1	50	panel_strength	k562_pilot	K562	0.3	0.3	0	59	50	0.0940	0.6505	3.83e-1	0.458	1403712	0.1939	0.4404	1403712	0.1954	0.4403
+drug_MCF7	1	50	panel_strength	k562_pilot_rw	K562	0.3	0.3	0	59	50	0.0940	0.6505	3.83e-1	0.458						
+drug_MCF7	1	50	panel_strength	average_pilot	average	0.3	0.3	0	59	50	0.1104	0.8325	1.52e-2	0.627						
+drug_MCF7	1	50	panel_strength	multi	average	0.3	0.3	0	59	50	0.1104	0.8325	1.52e-2	0.627	1406163	0.1855	0.4394	1406163	0.1863	0.4391
+drug_MCF7	1	50	panel_strength	multi_rw	average	0.3	0.3	0	59	50	0.1104	0.8325	1.52e-2	0.627						
+drug_MCF7	1	50	panel_strength	multi_atlas_only	average	1	0.1	0	59	50	0.0693	0.5011	5.19e-1	0.475						
+drug_MCF7	1	50	panel_diverse	atlas_k562	K562	1	0.3	0	59	48	0.0434	0.3046	2.33e-5	0.288						
+drug_MCF7	1	50	panel_diverse	pilot_only	K562	0	0.3	0	59	48	0.1088	0.6685	3.28e-1	0.542						
+drug_MCF7	1	50	panel_diverse	k562_pilot	K562	0.5	0.3	0	59	48	0.1155	0.7112	3.45e-3	0.593	1124207	0.1485	0.4220	1124207	0.1522	0.4210
+drug_MCF7	1	50	panel_diverse	k562_pilot_rw	K562	0.5	0.3	0	59	48	0.1155	0.7112	3.45e-3	0.593						
+drug_MCF7	1	50	panel_diverse	average_pilot	average	0.7	0.3	0	59	48	0.1270	0.8312	3.25e-5	0.712						
+drug_MCF7	1	50	panel_diverse	multi	average	0.7	0.3	0	59	48	0.1270	0.8312	3.25e-5	0.712	1202339	0.1507	0.4247	1202339	0.1533	0.4240
+drug_MCF7	1	50	panel_diverse	multi_rw	average	0.7	0.3	0	59	48	0.1270	0.8312	3.25e-5	0.712						
+drug_MCF7	1	50	panel_diverse	multi_atlas_only	average	1	0.1	0	59	48	0.0693	0.5011	5.19e-1	0.475						
+drug_MCF7	1	100	random	atlas_k562	K562	1	1	0	59	29	0.0486	0.3435	NaN	NaN						
+drug_MCF7	1	100	random	pilot_only	K562	0	3	0	59	29	0.0789	0.6018	NaN	NaN						
+drug_MCF7	1	100	random	k562_pilot	K562	0.7	1	0	59	29	0.1073	0.7978	NaN	NaN	534639	0.0701	0.3516	534639	0.0739	0.3451
+drug_MCF7	1	100	random	k562_pilot_rw	K562	0.7	1	0	59	29	0.1073	0.7978	NaN	0.000						
+drug_MCF7	1	100	random	average_pilot	average	0.7	1	0	59	29	0.1316	0.7816	5.50e-7	0.814						
+drug_MCF7	1	100	random	multi	average	0.7	1	0	59	29	0.1316	0.7816	5.50e-7	0.814	540280	0.0685	0.3511	540280	0.0685	0.3448
+drug_MCF7	1	100	random	multi_rw	average	0.7	1	0	59	29	0.1316	0.7816	5.50e-7	0.814						
+drug_MCF7	1	100	random	multi_atlas_only	average	1	0.3	0	59	29	0.0689	0.5023	5.17e-3	0.322						
+drug_MCF7	1	100	k562_strength	atlas_k562	K562	1	1	0	59	29	0.0486	0.3435	1.41e-8	0.136						
+drug_MCF7	1	100	k562_strength	pilot_only	K562	0	3	0	59	29	0.0789	0.6018	6.18e-7	0.271						
+drug_MCF7	1	100	k562_strength	k562_pilot	K562	0.7	1	0	59	29	0.1073	0.7978	NaN	0.000	534639	0.0701	0.3516	534639	0.0739	0.3451
+drug_MCF7	1	100	k562_strength	k562_pilot_rw	K562	0.7	1	0	59	29	0.1073	0.7978	NaN	0.000						
+drug_MCF7	1	100	k562_strength	average_pilot	average	0.7	1	0	59	29	0.1316	0.7816	5.50e-7	0.814						
+drug_MCF7	1	100	k562_strength	multi	average	0.7	1	0	59	29	0.1316	0.7816	5.50e-7	0.814	540280	0.0685	0.3511	540280	0.0685	0.3448
+drug_MCF7	1	100	k562_strength	multi_rw	average	0.7	1	0	59	29	0.1316	0.7816	5.50e-7	0.814						
+drug_MCF7	1	100	k562_strength	multi_atlas_only	average	1	0.3	0	59	29	0.0689	0.5023	5.17e-3	0.322						
+drug_MCF7	1	100	panel_strength	atlas_k562	K562	1	0.3	0	59	98	0.0434	0.3046	2.91e-9	0.119						
+drug_MCF7	1	100	panel_strength	pilot_only	K562	0	1	0	59	98	0.1573	1.0886	3.80e-3	0.678						
+drug_MCF7	1	100	panel_strength	k562_pilot	K562	0.3	1	0	59	98	0.1505	1.0759	3.14e-5	0.695	1307342	0.1601	0.4218	1307342	0.1636	0.4212
+drug_MCF7	1	100	panel_strength	k562_pilot_rw	K562	0.3	1	0	59	98	0.1505	1.0759	3.14e-5	0.695						
+drug_MCF7	1	100	panel_strength	average_pilot	average	0.5	0.3	0	59	98	0.1564	1.1130	2.58e-7	0.814						
+drug_MCF7	1	100	panel_strength	multi	average	0.5	0.3	0	59	98	0.1564	1.1130	2.58e-7	0.814	1318447	0.1577	0.4261	1318447	0.1598	0.4257
+drug_MCF7	1	100	panel_strength	multi_rw	average	0.5	0.3	0	59	98	0.1564	1.1130	2.58e-7	0.814						
+drug_MCF7	1	100	panel_strength	multi_atlas_only	average	1	0.1	0	59	98	0.0693	0.5011	3.62e-3	0.322						
+drug_MCF7	1	100	panel_diverse	atlas_k562	K562	1	1	0	59	83	0.0486	0.3435	1.41e-8	0.136						
+drug_MCF7	1	100	panel_diverse	pilot_only	K562	0	1	0	59	83	0.1402	1.0007	3.69e-2	0.644						
+drug_MCF7	1	100	panel_diverse	k562_pilot	K562	0.3	1	0	59	83	0.1438	1.0043	6.73e-4	0.695	1177423	0.1395	0.4125	1177423	0.1436	0.4118
+drug_MCF7	1	100	panel_diverse	k562_pilot_rw	K562	0.3	1	0	59	83	0.1438	1.0043	6.73e-4	0.695						
+drug_MCF7	1	100	panel_diverse	average_pilot	average	0.5	0.3	0	59	83	0.1487	0.9638	1.02e-6	0.847						
+drug_MCF7	1	100	panel_diverse	multi	average	0.5	0.3	0	59	83	0.1487	0.9638	1.02e-6	0.847	1223346	0.1408	0.4198	1223346	0.1452	0.4190
+drug_MCF7	1	100	panel_diverse	multi_rw	average	0.5	0.3	0	59	83	0.1487	0.9638	1.02e-6	0.847						
+drug_MCF7	1	100	panel_diverse	multi_atlas_only	average	1	0.1	0	59	83	0.0693	0.5011	3.62e-3	0.322						
+drug_MCF7	1	200	random	atlas_k562	K562	1	1	0	59	47	0.0486	0.3435	NaN	NaN						
+drug_MCF7	1	200	random	pilot_only	K562	0	3	0	59	47	0.0971	0.8392	NaN	NaN						
+drug_MCF7	1	200	random	k562_pilot	K562	0.3	3	0	59	47	0.1132	0.9222	NaN	NaN	419709	0.0521	0.3170	419709	0.0531	0.3101
+drug_MCF7	1	200	random	k562_pilot_rw	K562	0.5	3	1	59	47	0.1137	0.8641	7.89e-1	0.508						
+drug_MCF7	1	200	random	average_pilot	average	0.7	1	0	59	47	0.1430	0.9621	8.54e-5	0.712						
+drug_MCF7	1	200	random	multi	average	0.7	1	0	59	47	0.1430	0.9621	8.54e-5	0.712	429532	0.0523	0.3209	429532	0.0524	0.3145
+drug_MCF7	1	200	random	multi_rw	hct116	0.7	3	1	59	47	0.1247	0.8458	7.14e-1	0.559						
+drug_MCF7	1	200	random	multi_atlas_only	average	1	0.3	0	59	47	0.0689	0.5023	2.32e-3	0.373						
+drug_MCF7	1	200	k562_strength	atlas_k562	K562	1	1	0	59	47	0.0486	0.3435	1.65e-7	0.237						
+drug_MCF7	1	200	k562_strength	pilot_only	K562	0	3	0	59	47	0.0971	0.8392	1.79e-4	0.271						
+drug_MCF7	1	200	k562_strength	k562_pilot	K562	0.3	3	0	59	47	0.1132	0.9222	NaN	0.000	419709	0.0521	0.3170	419709	0.0531	0.3101
+drug_MCF7	1	200	k562_strength	k562_pilot_rw	K562	0.5	3	1	59	47	0.1137	0.8641	7.89e-1	0.508						
+drug_MCF7	1	200	k562_strength	average_pilot	average	0.7	1	0	59	47	0.1430	0.9621	8.54e-5	0.712						
+drug_MCF7	1	200	k562_strength	multi	average	0.7	1	0	59	47	0.1430	0.9621	8.54e-5	0.712	429532	0.0523	0.3209	429532	0.0524	0.3145
+drug_MCF7	1	200	k562_strength	multi_rw	hct116	0.7	3	1	59	47	0.1247	0.8458	7.14e-1	0.559						
+drug_MCF7	1	200	k562_strength	multi_atlas_only	average	1	0.3	0	59	47	0.0689	0.5023	2.32e-3	0.373						
+drug_MCF7	1	200	panel_strength	atlas_k562	K562	1	1	0	59	128	0.0486	0.3435	1.65e-7	0.237						
+drug_MCF7	1	200	panel_strength	pilot_only	K562	0	1	0	59	128	0.1619	1.2231	6.96e-6	0.763						
+drug_MCF7	1	200	panel_strength	k562_pilot	K562	0.3	1	0	59	128	0.1660	1.2476	9.45e-9	0.847	894132	0.0998	0.3807	894132	0.1041	0.3799
+drug_MCF7	1	200	panel_strength	k562_pilot_rw	K562	0.3	1	0	59	128	0.1660	1.2476	9.45e-9	0.847						
+drug_MCF7	1	200	panel_strength	average_pilot	average	0.3	1	0	59	128	0.1680	1.3208	1.32e-9	0.915						
+drug_MCF7	1	200	panel_strength	multi	average	0.3	1	0	59	128	0.1680	1.3208	1.32e-9	0.915	905823	0.0986	0.3822	905823	0.1010	0.3816
+drug_MCF7	1	200	panel_strength	multi_rw	average	0.3	1	0	59	128	0.1680	1.3208	1.32e-9	0.915						
+drug_MCF7	1	200	panel_strength	multi_atlas_only	average	1	0.1	0	59	128	0.0693	0.5011	1.50e-3	0.322						
+drug_MCF7	1	200	panel_diverse	atlas_k562	K562	1	1	0	59	106	0.0486	0.3435	1.65e-7	0.237						
+drug_MCF7	1	200	panel_diverse	pilot_only	K562	0	1	0	59	106	0.1553	1.1167	1.50e-3	0.644						
+drug_MCF7	1	200	panel_diverse	k562_pilot	K562	0.3	1	0	59	106	0.1607	1.1528	3.39e-6	0.746	849075	0.0937	0.3771	849075	0.0972	0.3757
+drug_MCF7	1	200	panel_diverse	k562_pilot_rw	K562	0.3	1	0	59	106	0.1607	1.1528	3.39e-6	0.746						
+drug_MCF7	1	200	panel_diverse	average_pilot	average	0.3	1	0	59	106	0.1644	1.1288	4.17e-7	0.780						
+drug_MCF7	1	200	panel_diverse	multi	average	0.3	1	0	59	106	0.1644	1.1288	4.17e-7	0.780	879000	0.0942	0.3805	879000	0.0980	0.3794
+drug_MCF7	1	200	panel_diverse	multi_rw	average	0.3	1	0	59	106	0.1644	1.1288	4.17e-7	0.780						
+drug_MCF7	1	200	panel_diverse	multi_atlas_only	average	1	0.3	0	59	106	0.0689	0.5023	2.32e-3	0.373						
+drug_MCF7	1	400	random	atlas_k562	K562	1	1	0	59	102	0.0486	0.3435	NaN	NaN						
+drug_MCF7	1	400	random	pilot_only	K562	0	3	0	59	102	0.1437	1.1465	NaN	NaN						
+drug_MCF7	1	400	random	k562_pilot	K562	0.1	3	0	59	102	0.1420	1.1734	NaN	NaN	524091	0.0560	0.3254	524091	0.0563	0.3208
+drug_MCF7	1	400	random	k562_pilot_rw	K562	0.1	3	0	59	102	0.1420	1.1734	NaN	0.000						
+drug_MCF7	1	400	random	average_pilot	average	0.1	3	0	59	102	0.1428	1.1712	3.42e-2	0.593						
+drug_MCF7	1	400	random	multi	average	0.1	3	0	59	102	0.1428	1.1712	3.42e-2	0.593	529400	0.0556	0.3259	529400	0.0563	0.3213
+drug_MCF7	1	400	random	multi_rw	average	0.1	3	0	59	102	0.1428	1.1712	3.42e-2	0.593						
+drug_MCF7	1	400	random	multi_atlas_only	average	1	0.3	0	59	102	0.0689	0.5023	1.40e-7	0.186						
+drug_MCF7	1	400	k562_strength	atlas_k562	K562	1	1	0	59	102	0.0486	0.3435	1.45e-9	0.102						
+drug_MCF7	1	400	k562_strength	pilot_only	K562	0	3	0	59	102	0.1437	1.1465	2.01e-4	0.271						
+drug_MCF7	1	400	k562_strength	k562_pilot	K562	0.1	3	0	59	102	0.1420	1.1734	NaN	0.000	524091	0.0560	0.3254	524091	0.0563	0.3208
+drug_MCF7	1	400	k562_strength	k562_pilot_rw	K562	0.1	3	0	59	102	0.1420	1.1734	NaN	0.000						
+drug_MCF7	1	400	k562_strength	average_pilot	average	0.1	3	0	59	102	0.1428	1.1712	3.42e-2	0.593						
+drug_MCF7	1	400	k562_strength	multi	average	0.1	3	0	59	102	0.1428	1.1712	3.42e-2	0.593	529400	0.0556	0.3259	529400	0.0563	0.3213
+drug_MCF7	1	400	k562_strength	multi_rw	average	0.1	3	0	59	102	0.1428	1.1712	3.42e-2	0.593						
+drug_MCF7	1	400	k562_strength	multi_atlas_only	average	1	0.3	0	59	102	0.0689	0.5023	1.40e-7	0.186						
+drug_MCF7	1	400	panel_strength	atlas_k562	K562	1	1	0	59	134	0.0486	0.3435	1.45e-9	0.102						
+drug_MCF7	1	400	panel_strength	pilot_only	K562	0	3	0	59	134	0.1659	1.2627	4.93e-3	0.695						
+drug_MCF7	1	400	panel_strength	k562_pilot	K562	0.1	3	0	59	134	0.1656	1.2634	3.85e-7	0.797	598879	0.0640	0.3356	598879	0.0649	0.3317
+drug_MCF7	1	400	panel_strength	k562_pilot_rw	K562	0.1	3	0	59	134	0.1656	1.2634	3.85e-7	0.797						
+drug_MCF7	1	400	panel_strength	average_pilot	average	0.1	3	0	59	134	0.1639	1.3014	3.19e-9	0.864						
+drug_MCF7	1	400	panel_strength	multi	average	0.1	3	0	59	134	0.1639	1.3014	3.19e-9	0.864	601290	0.0629	0.3356	601290	0.0638	0.3319
+drug_MCF7	1	400	panel_strength	multi_rw	average	0.1	3	0	59	134	0.1639	1.3014	3.19e-9	0.864						
+drug_MCF7	1	400	panel_strength	multi_atlas_only	average	1	0.3	0	59	134	0.0689	0.5023	1.40e-7	0.186						
+drug_MCF7	1	400	panel_diverse	atlas_k562	K562	1	1	0	59	122	0.0486	0.3435	1.45e-9	0.102						
+drug_MCF7	1	400	panel_diverse	pilot_only	K562	0	3	0	59	122	0.1562	1.2727	7.31e-1	0.559						
+drug_MCF7	1	400	panel_diverse	k562_pilot	K562	0.1	3	0	59	122	0.1563	1.2573	8.46e-2	0.593	555506	0.0591	0.3305	555506	0.0596	0.3257
+drug_MCF7	1	400	panel_diverse	k562_pilot_rw	K562	0.1	3	0	59	122	0.1563	1.2573	8.46e-2	0.593						
+drug_MCF7	1	400	panel_diverse	average_pilot	average	0.1	3	0	59	122	0.1555	1.2812	2.21e-3	0.678						
+drug_MCF7	1	400	panel_diverse	multi	average	0.1	3	0	59	122	0.1555	1.2812	2.21e-3	0.678	557001	0.0583	0.3309	557001	0.0591	0.3257
+drug_MCF7	1	400	panel_diverse	multi_rw	average	0.1	3	0	59	122	0.1555	1.2812	2.21e-3	0.678						
+drug_MCF7	1	400	panel_diverse	multi_atlas_only	average	1	0.3	0	59	122	0.0689	0.5023	1.40e-7	0.186						
+drug_MCF7	2	25	random	atlas_k562	K562	1	1	0	49	4	0.0388	0.2540	NaN	NaN						
+drug_MCF7	2	25	random	pilot_only	K562	0	0.1	0	49	4	0.0091	0.0710	NaN	NaN						
+drug_MCF7	2	25	random	k562_pilot	K562	0.7	1	0	49	4	0.0351	0.2200	NaN	NaN	459344	0.1846	0.3897	459344	0.1880	0.3779
+drug_MCF7	2	25	random	k562_pilot_rw	K562	0.9	1	1	49	4	0.0320	0.2825	1.67e-3	0.735						
+drug_MCF7	2	25	random	average_pilot	average	0.9	1	0	49	4	0.0476	0.2924	6.24e-7	0.816						
+drug_MCF7	2	25	random	multi	average	0.9	1	0	49	4	0.0476	0.2924	6.24e-7	0.816	445941	0.1750	0.3819	445941	0.1784	0.3682
+drug_MCF7	2	25	random	multi_rw	average	0.9	1	1	49	4	0.0481	0.4118	1.65e-5	0.837						
+drug_MCF7	2	25	random	multi_atlas_only	average	1	0.3	0	49	4	0.0509	0.3436	1.73e-3	0.694						
+drug_MCF7	2	25	k562_strength	atlas_k562	K562	1	1	0	49	4	0.0388	0.2540	2.40e-1	0.571						
+drug_MCF7	2	25	k562_strength	pilot_only	K562	0	0.1	0	49	4	0.0091	0.0710	1.99e-6	0.204						
+drug_MCF7	2	25	k562_strength	k562_pilot	K562	0.7	1	0	49	4	0.0351	0.2200	NaN	0.000	459344	0.1846	0.3897	459344	0.1880	0.3779
+drug_MCF7	2	25	k562_strength	k562_pilot_rw	K562	0.9	1	1	49	4	0.0320	0.2825	1.67e-3	0.735						
+drug_MCF7	2	25	k562_strength	average_pilot	average	0.9	1	0	49	4	0.0476	0.2924	6.24e-7	0.816						
+drug_MCF7	2	25	k562_strength	multi	average	0.9	1	0	49	4	0.0476	0.2924	6.24e-7	0.816	445941	0.1750	0.3819	445941	0.1784	0.3682
+drug_MCF7	2	25	k562_strength	multi_rw	average	0.9	1	1	49	4	0.0481	0.4118	1.65e-5	0.837						
+drug_MCF7	2	25	k562_strength	multi_atlas_only	average	1	0.3	0	49	4	0.0509	0.3436	1.73e-3	0.694						
+drug_MCF7	2	25	panel_strength	atlas_k562	K562	1	1	0	49	25	0.0388	0.2540	2.40e-1	0.571						
+drug_MCF7	2	25	panel_strength	pilot_only	K562	0	1	0	49	25	0.0139	0.0868	2.74e-1	0.327						
+drug_MCF7	2	25	panel_strength	k562_pilot	K562	0.3	0.3	0	49	25	0.0453	0.3236	4.45e-2	0.571	1395775	0.2104	0.4494	1395775	0.2120	0.4490
+drug_MCF7	2	25	panel_strength	k562_pilot_rw	K562	0.3	0.3	0	49	25	0.0453	0.3236	4.45e-2	0.571						
+drug_MCF7	2	25	panel_strength	average_pilot	average	0.3	0.3	0	49	25	0.0628	0.3612	3.56e-4	0.653						
+drug_MCF7	2	25	panel_strength	multi	average	0.3	0.3	0	49	25	0.0628	0.3612	3.56e-4	0.653	1393695	0.2031	0.4474	1393695	0.2051	0.4468
+drug_MCF7	2	25	panel_strength	multi_rw	average	0.3	0.3	0	49	25	0.0628	0.3612	3.56e-4	0.653						
+drug_MCF7	2	25	panel_strength	multi_atlas_only	average	1	0.1	0	49	25	0.0485	0.3654	1.14e-3	0.714						
+drug_MCF7	2	25	panel_diverse	atlas_k562	K562	1	0.3	0	49	25	0.0399	0.2406	3.65e-1	0.571						
+drug_MCF7	2	25	panel_diverse	pilot_only	K562	0	0.1	0	49	25	0.0309	0.2492	7.50e-1	0.429						
+drug_MCF7	2	25	panel_diverse	k562_pilot	K562	0.7	0.3	0	49	25	0.0626	0.4400	1.51e-3	0.694	726092	0.1100	0.4087	726092	0.1163	0.4069
+drug_MCF7	2	25	panel_diverse	k562_pilot_rw	K562	0.7	0.3	0	49	25	0.0626	0.4400	1.51e-3	0.694						
+drug_MCF7	2	25	panel_diverse	average_pilot	average	0.9	0.1	0	49	25	0.0662	0.4893	1.48e-6	0.837						
+drug_MCF7	2	25	panel_diverse	multi	average	0.9	0.1	0	49	25	0.0662	0.4893	1.48e-6	0.837	901464	0.1328	0.4230	901464	0.1381	0.4215
+drug_MCF7	2	25	panel_diverse	multi_rw	average	0.9	0.1	0	49	25	0.0662	0.4893	1.48e-6	0.837						
+drug_MCF7	2	25	panel_diverse	multi_atlas_only	average	1	0.1	0	49	25	0.0485	0.3654	1.14e-3	0.714						
+drug_MCF7	2	50	random	atlas_k562	K562	1	1	0	49	12	0.0388	0.2540	NaN	NaN						
+drug_MCF7	2	50	random	pilot_only	K562	0	3	0	49	12	0.0285	0.2326	NaN	NaN						
+drug_MCF7	2	50	random	k562_pilot	K562	0.7	3	0	49	12	0.0467	0.3171	NaN	NaN	521848	0.1216	0.3686	521848	0.1288	0.3632
+drug_MCF7	2	50	random	k562_pilot_rw	K562	0.7	3	0	49	12	0.0467	0.3171	NaN	0.000						
+drug_MCF7	2	50	random	average_pilot	average	0.9	1	0	49	12	0.0618	0.4716	1.15e-5	0.694						
+drug_MCF7	2	50	random	multi	average	0.9	1	0	49	12	0.0618	0.4716	1.15e-5	0.694	572961	0.1340	0.3787	572961	0.1374	0.3731
+drug_MCF7	2	50	random	multi_rw	average	0.9	1	0	49	12	0.0618	0.4716	1.15e-5	0.694						
+drug_MCF7	2	50	random	multi_atlas_only	average	1	0.3	0	49	12	0.0509	0.3436	3.30e-1	0.592						
+drug_MCF7	2	50	k562_strength	atlas_k562	K562	1	1	0	49	12	0.0388	0.2540	1.79e-1	0.469						
+drug_MCF7	2	50	k562_strength	pilot_only	K562	0	3	0	49	12	0.0285	0.2326	2.72e-4	0.286						
+drug_MCF7	2	50	k562_strength	k562_pilot	K562	0.7	3	0	49	12	0.0467	0.3171	NaN	0.000	521848	0.1216	0.3686	521848	0.1288	0.3632
+drug_MCF7	2	50	k562_strength	k562_pilot_rw	K562	0.7	3	0	49	12	0.0467	0.3171	NaN	0.000						
+drug_MCF7	2	50	k562_strength	average_pilot	average	0.9	1	0	49	12	0.0618	0.4716	1.15e-5	0.694						
+drug_MCF7	2	50	k562_strength	multi	average	0.9	1	0	49	12	0.0618	0.4716	1.15e-5	0.694	572961	0.1340	0.3787	572961	0.1374	0.3731
+drug_MCF7	2	50	k562_strength	multi_rw	average	0.9	1	0	49	12	0.0618	0.4716	1.15e-5	0.694						
+drug_MCF7	2	50	k562_strength	multi_atlas_only	average	1	0.3	0	49	12	0.0509	0.3436	3.30e-1	0.592						
+drug_MCF7	2	50	panel_strength	atlas_k562	K562	1	0.3	0	49	50	0.0399	0.2406	9.67e-2	0.449						
+drug_MCF7	2	50	panel_strength	pilot_only	K562	0	1	0	49	50	0.0594	0.3548	6.91e-1	0.449						
+drug_MCF7	2	50	panel_strength	k562_pilot	K562	0.3	0.3	0	49	50	0.0803	0.4871	6.01e-2	0.531	1408011	0.1835	0.4448	1408011	0.1854	0.4445
+drug_MCF7	2	50	panel_strength	k562_pilot_rw	K562	0.3	0.3	0	49	50	0.0803	0.4871	6.01e-2	0.531						
+drug_MCF7	2	50	panel_strength	average_pilot	average	0.5	0.3	0	49	50	0.0980	0.6648	3.42e-4	0.653						
+drug_MCF7	2	50	panel_strength	multi	average	0.5	0.3	0	49	50	0.0980	0.6648	3.42e-4	0.653	1414030	0.1818	0.4435	1414030	0.1833	0.4432
+drug_MCF7	2	50	panel_strength	multi_rw	average	0.5	0.3	0	49	50	0.0980	0.6648	3.42e-4	0.653						
+drug_MCF7	2	50	panel_strength	multi_atlas_only	average	1	0.1	0	49	50	0.0485	0.3654	3.20e-1	0.571						
+drug_MCF7	2	50	panel_diverse	atlas_k562	K562	1	1	0	49	49	0.0388	0.2540	1.79e-1	0.469						
+drug_MCF7	2	50	panel_diverse	pilot_only	K562	0	0.3	0	49	49	0.0783	0.6487	6.29e-2	0.571						
+drug_MCF7	2	50	panel_diverse	k562_pilot	K562	0.5	0.3	0	49	49	0.0998	0.6794	3.98e-4	0.694	878502	0.1144	0.4123	878502	0.1208	0.4117
+drug_MCF7	2	50	panel_diverse	k562_pilot_rw	K562	0.5	0.3	0	49	49	0.0998	0.6794	3.98e-4	0.694						
+drug_MCF7	2	50	panel_diverse	average_pilot	average	0.7	0.3	0	49	49	0.1104	0.7073	3.23e-6	0.755						
+drug_MCF7	2	50	panel_diverse	multi	average	0.7	0.3	0	49	49	0.1104	0.7073	3.23e-6	0.755	1017994	0.1295	0.4199	1017994	0.1353	0.4192
+drug_MCF7	2	50	panel_diverse	multi_rw	average	0.7	0.3	0	49	49	0.1104	0.7073	3.23e-6	0.755						
+drug_MCF7	2	50	panel_diverse	multi_atlas_only	average	1	0.1	0	49	49	0.0485	0.3654	3.20e-1	0.571						
+drug_MCF7	2	100	random	atlas_k562	K562	1	1	0	49	24	0.0388	0.2540	NaN	NaN						
+drug_MCF7	2	100	random	pilot_only	K562	0	3	0	49	24	0.0568	0.3889	NaN	NaN						
+drug_MCF7	2	100	random	k562_pilot	K562	0.7	1	0	49	24	0.0688	0.4646	NaN	NaN	393221	0.0579	0.3324	393221	0.0614	0.3240
+drug_MCF7	2	100	random	k562_pilot_rw	K562	0.7	3	1	49	24	0.0647	0.3586	1.52e-2	0.327						
+drug_MCF7	2	100	random	average_pilot	average	0.7	1	0	49	24	0.0711	0.6181	5.38e-5	0.714						
+drug_MCF7	2	100	random	multi	average	0.7	1	0	49	24	0.0711	0.6181	5.38e-5	0.714	423770	0.0652	0.3381	423770	0.0669	0.3313
+drug_MCF7	2	100	random	multi_rw	average	0.9	1	1	49	24	0.0650	0.5182	3.76e-1	0.612						
+drug_MCF7	2	100	random	multi_atlas_only	average	1	0.3	0	49	24	0.0509	0.3436	1.96e-1	0.408						
+drug_MCF7	2	100	k562_strength	atlas_k562	K562	1	1	0	49	24	0.0388	0.2540	9.93e-4	0.347						
+drug_MCF7	2	100	k562_strength	pilot_only	K562	0	3	0	49	24	0.0568	0.3889	2.47e-5	0.245						
+drug_MCF7	2	100	k562_strength	k562_pilot	K562	0.7	1	0	49	24	0.0688	0.4646	NaN	0.000	393221	0.0579	0.3324	393221	0.0614	0.3240
+drug_MCF7	2	100	k562_strength	k562_pilot_rw	K562	0.7	3	1	49	24	0.0647	0.3586	1.52e-2	0.327						
+drug_MCF7	2	100	k562_strength	average_pilot	average	0.7	1	0	49	24	0.0711	0.6181	5.38e-5	0.714						
+drug_MCF7	2	100	k562_strength	multi	average	0.7	1	0	49	24	0.0711	0.6181	5.38e-5	0.714	423770	0.0652	0.3381	423770	0.0669	0.3313
+drug_MCF7	2	100	k562_strength	multi_rw	average	0.9	1	1	49	24	0.0650	0.5182	3.76e-1	0.612						
+drug_MCF7	2	100	k562_strength	multi_atlas_only	average	1	0.3	0	49	24	0.0509	0.3436	1.96e-1	0.408						
+drug_MCF7	2	100	panel_strength	atlas_k562	K562	1	1	0	49	98	0.0388	0.2540	9.93e-4	0.347						
+drug_MCF7	2	100	panel_strength	pilot_only	K562	0	1	0	49	98	0.1143	0.7998	4.44e-3	0.633						
+drug_MCF7	2	100	panel_strength	k562_pilot	K562	0.3	1	0	49	98	0.1235	0.8273	1.09e-4	0.735	1222807	0.1417	0.4243	1222807	0.1448	0.4239
+drug_MCF7	2	100	panel_strength	k562_pilot_rw	K562	0.3	1	0	49	98	0.1235	0.8273	1.09e-4	0.735						
+drug_MCF7	2	100	panel_strength	average_pilot	average	0.3	1	0	49	98	0.1338	0.8477	1.58e-5	0.796						
+drug_MCF7	2	100	panel_strength	multi	average	0.3	1	0	49	98	0.1338	0.8477	1.58e-5	0.796	1283216	0.1472	0.4271	1283216	0.1505	0.4271
+drug_MCF7	2	100	panel_strength	multi_rw	average	0.3	1	0	49	98	0.1338	0.8477	1.58e-5	0.796						
+drug_MCF7	2	100	panel_strength	multi_atlas_only	average	1	0.1	0	49	98	0.0485	0.3654	1.96e-1	0.429						
+drug_MCF7	2	100	panel_diverse	atlas_k562	K562	1	1	0	49	83	0.0388	0.2540	9.93e-4	0.347						
+drug_MCF7	2	100	panel_diverse	pilot_only	K562	0	1	0	49	83	0.1137	0.7834	3.95e-2	0.633						
+drug_MCF7	2	100	panel_diverse	k562_pilot	K562	0.3	1	0	49	83	0.1220	0.7943	1.56e-3	0.673	1002420	0.1146	0.4074	1002420	0.1177	0.4066
+drug_MCF7	2	100	panel_diverse	k562_pilot_rw	K562	0.3	1	0	49	83	0.1220	0.7943	1.56e-3	0.673						
+drug_MCF7	2	100	panel_diverse	average_pilot	average	0.5	1	0	49	83	0.1392	0.8154	5.15e-5	0.755						
+drug_MCF7	2	100	panel_diverse	multi	average	0.5	1	0	49	83	0.1392	0.8154	5.15e-5	0.755	1001811	0.1156	0.4068	1001811	0.1185	0.4063
+drug_MCF7	2	100	panel_diverse	multi_rw	average	0.5	1	0	49	83	0.1392	0.8154	5.15e-5	0.755						
+drug_MCF7	2	100	panel_diverse	multi_atlas_only	average	1	0.3	0	49	83	0.0509	0.3436	1.96e-1	0.408						
+drug_MCF7	2	200	random	atlas_k562	K562	1	1	0	49	51	0.0388	0.2540	NaN	NaN						
+drug_MCF7	2	200	random	pilot_only	K562	0	3	0	49	51	0.1070	0.7348	NaN	NaN						
+drug_MCF7	2	200	random	k562_pilot	K562	0.3	3	0	49	51	0.1073	0.7309	NaN	NaN	391861	0.0505	0.3171	391861	0.0534	0.3107
+drug_MCF7	2	200	random	k562_pilot_rw	K562	0.3	3	0	49	51	0.1073	0.7309	NaN	0.000						
+drug_MCF7	2	200	random	average_pilot	average	0.7	1	0	49	51	0.1222	0.8172	2.27e-2	0.592						
+drug_MCF7	2	200	random	multi	average	0.7	1	0	49	51	0.1222	0.8172	2.27e-2	0.592	413023	0.0567	0.3254	413023	0.0570	0.3201
+drug_MCF7	2	200	random	multi_rw	average	0.7	1	0	49	51	0.1222	0.8172	2.27e-2	0.592						
+drug_MCF7	2	200	random	multi_atlas_only	average	1	0.3	0	49	51	0.0509	0.3436	1.98e-5	0.245						
+drug_MCF7	2	200	k562_strength	atlas_k562	K562	1	1	0	49	51	0.0388	0.2540	9.88e-7	0.143						
+drug_MCF7	2	200	k562_strength	pilot_only	K562	0	3	0	49	51	0.1070	0.7348	3.65e-1	0.510						
+drug_MCF7	2	200	k562_strength	k562_pilot	K562	0.3	3	0	49	51	0.1073	0.7309	NaN	0.000	391861	0.0505	0.3171	391861	0.0534	0.3107
+drug_MCF7	2	200	k562_strength	k562_pilot_rw	K562	0.3	3	0	49	51	0.1073	0.7309	NaN	0.000						
+drug_MCF7	2	200	k562_strength	average_pilot	average	0.7	1	0	49	51	0.1222	0.8172	2.27e-2	0.592						
+drug_MCF7	2	200	k562_strength	multi	average	0.7	1	0	49	51	0.1222	0.8172	2.27e-2	0.592	413023	0.0567	0.3254	413023	0.0570	0.3201
+drug_MCF7	2	200	k562_strength	multi_rw	average	0.7	1	0	49	51	0.1222	0.8172	2.27e-2	0.592						
+drug_MCF7	2	200	k562_strength	multi_atlas_only	average	1	0.3	0	49	51	0.0509	0.3436	1.98e-5	0.245						
+drug_MCF7	2	200	panel_strength	atlas_k562	K562	1	1	0	49	138	0.0388	0.2540	9.88e-7	0.143						
+drug_MCF7	2	200	panel_strength	pilot_only	K562	0	3	0	49	138	0.1475	0.9364	1.14e-3	0.653						
+drug_MCF7	2	200	panel_strength	k562_pilot	K562	0.3	1	0	49	138	0.1574	1.0285	3.91e-7	0.816	787082	0.0810	0.3792	787082	0.0850	0.3782
+drug_MCF7	2	200	panel_strength	k562_pilot_rw	K562	0.3	1	0	49	138	0.1574	1.0285	3.91e-7	0.816						
+drug_MCF7	2	200	panel_strength	average_pilot	average	0.3	1	0	49	138	0.1596	1.0488	2.85e-8	0.898						
+drug_MCF7	2	200	panel_strength	multi	average	0.3	1	0	49	138	0.1596	1.0488	2.85e-8	0.898	809173	0.0825	0.3815	809173	0.0854	0.3806
+drug_MCF7	2	200	panel_strength	multi_rw	average	0.3	1	0	49	138	0.1596	1.0488	2.85e-8	0.898						
+drug_MCF7	2	200	panel_strength	multi_atlas_only	average	1	0.3	0	49	138	0.0509	0.3436	1.98e-5	0.245						
+drug_MCF7	2	200	panel_diverse	atlas_k562	K562	1	1	0	49	111	0.0388	0.2540	9.88e-7	0.143						
+drug_MCF7	2	200	panel_diverse	pilot_only	K562	0	3	0	49	111	0.1418	0.8672	5.74e-2	0.633						
+drug_MCF7	2	200	panel_diverse	k562_pilot	K562	0.3	1	0	49	111	0.1484	0.9117	7.85e-5	0.714	768470	0.0778	0.3751	768470	0.0811	0.3741
+drug_MCF7	2	200	panel_diverse	k562_pilot_rw	K562	0.3	1	0	49	111	0.1484	0.9117	7.85e-5	0.714						
+drug_MCF7	2	200	panel_diverse	average_pilot	average	0.3	1	0	49	111	0.1515	0.8993	2.66e-6	0.816						
+drug_MCF7	2	200	panel_diverse	multi	average	0.3	1	0	49	111	0.1515	0.8993	2.66e-6	0.816	777198	0.0778	0.3765	777198	0.0808	0.3750
+drug_MCF7	2	200	panel_diverse	multi_rw	average	0.3	1	0	49	111	0.1515	0.8993	2.66e-6	0.816						
+drug_MCF7	2	200	panel_diverse	multi_atlas_only	average	1	0.3	0	49	111	0.0509	0.3436	1.98e-5	0.245						
+drug_MCF7	2	400	random	atlas_k562	K562	1	1	0	49	109	0.0388	0.2540	NaN	NaN						
+drug_MCF7	2	400	random	pilot_only	K562	0	3	0	49	109	0.1460	0.9690	NaN	NaN						
+drug_MCF7	2	400	random	k562_pilot	K562	0.1	3	0	49	109	0.1524	1.0297	NaN	NaN	525035	0.0538	0.3342	525035	0.0549	0.3300
+drug_MCF7	2	400	random	k562_pilot_rw	K562	0.1	3	0	49	109	0.1524	1.0297	NaN	0.000						
+drug_MCF7	2	400	random	average_pilot	average	0.1	3	0	49	109	0.1600	1.0370	7.02e-2	0.653						
+drug_MCF7	2	400	random	multi	average	0.1	3	0	49	109	0.1600	1.0370	7.02e-2	0.653	528528	0.0543	0.3346	528528	0.0551	0.3305
+drug_MCF7	2	400	random	multi_rw	average	0.1	3	0	49	109	0.1600	1.0370	7.02e-2	0.653						
+drug_MCF7	2	400	random	multi_atlas_only	average	1	0.3	0	49	109	0.0509	0.3436	8.06e-7	0.122						
+drug_MCF7	2	400	k562_strength	atlas_k562	K562	1	1	0	49	109	0.0388	0.2540	3.52e-7	0.102						
+drug_MCF7	2	400	k562_strength	pilot_only	K562	0	3	0	49	109	0.1460	0.9690	3.85e-2	0.408						
+drug_MCF7	2	400	k562_strength	k562_pilot	K562	0.1	3	0	49	109	0.1524	1.0297	NaN	0.000	525035	0.0538	0.3342	525035	0.0549	0.3300
+drug_MCF7	2	400	k562_strength	k562_pilot_rw	K562	0.1	3	0	49	109	0.1524	1.0297	NaN	0.000						
+drug_MCF7	2	400	k562_strength	average_pilot	average	0.1	3	0	49	109	0.1600	1.0370	7.02e-2	0.653						
+drug_MCF7	2	400	k562_strength	multi	average	0.1	3	0	49	109	0.1600	1.0370	7.02e-2	0.653	528528	0.0543	0.3346	528528	0.0551	0.3305
+drug_MCF7	2	400	k562_strength	multi_rw	average	0.1	3	0	49	109	0.1600	1.0370	7.02e-2	0.653						
+drug_MCF7	2	400	k562_strength	multi_atlas_only	average	1	0.3	0	49	109	0.0509	0.3436	8.06e-7	0.122						
+drug_MCF7	2	400	panel_strength	atlas_k562	K562	1	1	0	49	144	0.0388	0.2540	3.52e-7	0.102						
+drug_MCF7	2	400	panel_strength	pilot_only	K562	0	3	0	49	144	0.1579	0.9892	2.21e-1	0.592						
+drug_MCF7	2	400	panel_strength	k562_pilot	K562	0.1	3	0	49	144	0.1607	0.9797	7.02e-3	0.653	514161	0.0526	0.3321	514161	0.0531	0.3283
+drug_MCF7	2	400	panel_strength	k562_pilot_rw	K562	0.1	3	0	49	144	0.1607	0.9797	7.02e-3	0.653						
+drug_MCF7	2	400	panel_strength	average_pilot	average	0.1	3	0	49	144	0.1631	0.9875	1.36e-3	0.673						
+drug_MCF7	2	400	panel_strength	multi	average	0.1	3	0	49	144	0.1631	0.9875	1.36e-3	0.673	521234	0.0532	0.3335	521234	0.0544	0.3294
+drug_MCF7	2	400	panel_strength	multi_rw	average	0.1	3	0	49	144	0.1631	0.9875	1.36e-3	0.673						
+drug_MCF7	2	400	panel_strength	multi_atlas_only	average	1	0.3	0	49	144	0.0509	0.3436	8.06e-7	0.122						
+drug_MCF7	2	400	panel_diverse	atlas_k562	K562	1	1	0	49	136	0.0388	0.2540	3.52e-7	0.102						
+drug_MCF7	2	400	panel_diverse	pilot_only	K562	0	3	0	49	136	0.1408	0.9038	2.10e-1	0.449						
+drug_MCF7	2	400	panel_diverse	k562_pilot	K562	0.1	3	0	49	136	0.1481	0.9553	4.68e-1	0.469	532641	0.0546	0.3361	532641	0.0567	0.3324
+drug_MCF7	2	400	panel_diverse	k562_pilot_rw	K562	0.1	3	0	49	136	0.1481	0.9553	4.68e-1	0.469						
+drug_MCF7	2	400	panel_diverse	average_pilot	average	0.1	3	0	49	136	0.1500	0.9702	9.84e-1	0.490						
+drug_MCF7	2	400	panel_diverse	multi	average	0.1	3	0	49	136	0.1500	0.9702	9.84e-1	0.490	545815	0.0557	0.3384	545815	0.0563	0.3346
+drug_MCF7	2	400	panel_diverse	multi_rw	average	0.1	3	0	49	136	0.1500	0.9702	9.84e-1	0.490						
+drug_MCF7	2	400	panel_diverse	multi_atlas_only	average	1	0.3	0	49	136	0.0509	0.3436	8.06e-7	0.122						

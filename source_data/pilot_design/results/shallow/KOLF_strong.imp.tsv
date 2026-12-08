@@ -1,0 +1,16 @@
+screen	rep	n_pilot	selection	model	base	lambda	alpha	rowweight	n_resp	pilot_resp	spec_r	ratio	p_vs_first	win_vs_first	calls	conf_opp	opp	all_calls	all_conf_opp	all_opp	de_recall	de_opp	p_vs_pub	win_vs_pub	de_conf_calls	de_conf_opp	rep_conf_opp
+KOLF_strong	0	0	none	shallow	0.05	1	0	0	47	0	0.0116	0.3011									0.0123	0.5017			101	0.0000	0.0000
+KOLF_strong	0	0	none	shallow	0.1	1	0	0	47	0	0.0162	0.3694									0.0260	0.5040			145	0.0069	0.0000
+KOLF_strong	0	0	none	shallow	0.2	1	0	0	47	0	0.0186	0.5166									0.0471	0.4716			247	0.0000	0.0000
+KOLF_strong	0	0	none	shallow	0.3	1	0	0	47	0	0.0206	0.6473									0.0687	0.4426			333	0.0000	0.0000
+KOLF_strong	0	0	none	shallow	0.5	1	0	0	47	0	0.0190	0.7896									0.1024	0.4022			483	0.0000	0.0000
+KOLF_strong	1	0	none	shallow	0.05	1	0	0	48	0	0.0123	0.3212									0.0166	0.5160			105	0.0000	0.0000
+KOLF_strong	1	0	none	shallow	0.1	1	0	0	48	0	0.0201	0.4208									0.0290	0.4937			170	0.0000	0.0000
+KOLF_strong	1	0	none	shallow	0.2	1	0	0	48	0	0.0211	0.5574									0.0513	0.4603			257	0.0000	0.0000
+KOLF_strong	1	0	none	shallow	0.3	1	0	0	48	0	0.0242	0.6275									0.0721	0.4345			355	0.0000	0.0000
+KOLF_strong	1	0	none	shallow	0.5	1	0	0	48	0	0.0244	0.7929									0.1095	0.3818			552	0.0000	0.0000
+KOLF_strong	2	0	none	shallow	0.05	1	0	0	61	0	0.0115	0.2740									0.0102	0.5244			79	0.0000	0.0000
+KOLF_strong	2	0	none	shallow	0.1	1	0	0	61	0	0.0162	0.3218									0.0178	0.5149			110	0.0000	0.0000
+KOLF_strong	2	0	none	shallow	0.2	1	0	0	61	0	0.0197	0.4885									0.0410	0.4770			212	0.0000	0.0000
+KOLF_strong	2	0	none	shallow	0.3	1	0	0	61	0	0.0217	0.5856									0.0648	0.4429			316	0.0000	0.0000
+KOLF_strong	2	0	none	shallow	0.5	1	0	0	61	0	0.0243	0.7564									0.0956	0.3912			491	0.0000	0.0000

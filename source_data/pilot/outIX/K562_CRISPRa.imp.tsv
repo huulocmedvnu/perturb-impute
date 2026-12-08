@@ -1,0 +1,289 @@
+screen	rep	n_pilot	selection	model	base	lambda	alpha	rowweight	n_resp	pilot_resp	spec_r	ratio	p_vs_first	win_vs_first	calls	conf_opp	opp	all_calls	all_conf_opp	all_opp
+K562_CRISPRa	0	25	random	atlas_k562	K562	1	0.3	0	41	25	0.0880	0.3498	NaN	NaN						
+K562_CRISPRa	0	25	random	pilot_only	K562	0	0.1	0	41	25	0.0448	0.1575	NaN	NaN						
+K562_CRISPRa	0	25	random	k562_pilot	K562	0.9	0.3	0	41	25	0.1140	0.4253	NaN	NaN	247490	0.0460	0.2992	247490	0.0442	0.2943
+K562_CRISPRa	0	25	random	k562_pilot_rw	K562	0.9	0.3	1	41	25	0.1141	0.4360	4.68e-1	0.439						
+K562_CRISPRa	0	25	random	average_pilot	average	0.9	0.1	0	41	25	0.0945	0.3539	2.03e-7	0.122						
+K562_CRISPRa	0	25	random	multi	K562	0.9	0.3	0	41	25	0.1140	0.4253	NaN	0.000	247490	0.0460	0.2992	247490	0.0442	0.2943
+K562_CRISPRa	0	25	random	multi_rw	K562	0.9	0.3	1	41	25	0.1141	0.4360	4.68e-1	0.439						
+K562_CRISPRa	0	25	random	multi_atlas_only	average	1	0.1	0	41	25	0.0742	0.2897	6.50e-6	0.171						
+K562_CRISPRa	0	25	k562_strength	atlas_k562	K562	1	0.3	0	41	23	0.0880	0.3498	3.66e-4	0.268						
+K562_CRISPRa	0	25	k562_strength	pilot_only	K562	0	1	0	41	23	0.0342	0.1487	6.22e-5	0.146						
+K562_CRISPRa	0	25	k562_strength	k562_pilot	K562	0.9	0.3	0	41	23	0.1109	0.5331	9.28e-1	0.488	252593	0.0477	0.2990	252593	0.0467	0.2960
+K562_CRISPRa	0	25	k562_strength	k562_pilot_rw	K562	0.9	0.3	0	41	23	0.1109	0.5331	9.28e-1	0.488						
+K562_CRISPRa	0	25	k562_strength	average_pilot	average	0.9	0.1	0	41	23	0.0961	0.3895	1.11e-2	0.341						
+K562_CRISPRa	0	25	k562_strength	multi	K562	0.9	0.3	0	41	23	0.1109	0.5331	9.28e-1	0.488	252593	0.0477	0.2990	252593	0.0467	0.2960
+K562_CRISPRa	0	25	k562_strength	multi_rw	K562	0.9	0.3	0	41	23	0.1109	0.5331	9.28e-1	0.488						
+K562_CRISPRa	0	25	k562_strength	multi_atlas_only	K562	1	0.3	0	41	23	0.0880	0.3498	3.66e-4	0.268						
+K562_CRISPRa	0	25	panel_strength	atlas_k562	K562	1	0.3	0	41	25	0.0880	0.3498	3.66e-4	0.268						
+K562_CRISPRa	0	25	panel_strength	pilot_only	K562	0	0.1	0	41	25	0.0046	0.0211	8.71e-8	0.024						
+K562_CRISPRa	0	25	panel_strength	k562_pilot	K562	0.9	0.3	0	41	25	0.1039	0.3475	3.01e-5	0.220	258243	0.0479	0.3039	258243	0.0477	0.3022
+K562_CRISPRa	0	25	panel_strength	k562_pilot_rw	K562	0.9	0.3	0	41	25	0.1039	0.3475	3.01e-5	0.220						
+K562_CRISPRa	0	25	panel_strength	average_pilot	average	0.9	0.1	0	41	25	0.0808	0.2695	4.64e-7	0.024						
+K562_CRISPRa	0	25	panel_strength	multi	K562	0.9	0.3	0	41	25	0.1039	0.3475	3.01e-5	0.220	258243	0.0479	0.3039	258243	0.0477	0.3022
+K562_CRISPRa	0	25	panel_strength	multi_rw	K562	0.9	0.3	0	41	25	0.1039	0.3475	3.01e-5	0.220						
+K562_CRISPRa	0	25	panel_strength	multi_atlas_only	K562	1	0.3	0	41	25	0.0880	0.3498	3.66e-4	0.268						
+K562_CRISPRa	0	25	panel_diverse	atlas_k562	K562	1	0.3	0	41	25	0.0880	0.3498	3.66e-4	0.268						
+K562_CRISPRa	0	25	panel_diverse	pilot_only	K562	0	0.1	0	41	25	0.0238	0.0900	1.26e-6	0.073						
+K562_CRISPRa	0	25	panel_diverse	k562_pilot	K562	0.9	0.1	0	41	25	0.1109	0.3863	5.13e-3	0.220	257171	0.0475	0.3049	257171	0.0463	0.3028
+K562_CRISPRa	0	25	panel_diverse	k562_pilot_rw	K562	0.9	0.1	1	41	25	0.1103	0.3945	5.55e-3	0.244						
+K562_CRISPRa	0	25	panel_diverse	average_pilot	average	1	0.1	0	41	25	0.0742	0.2897	6.50e-6	0.171						
+K562_CRISPRa	0	25	panel_diverse	multi	K562	0.9	0.1	0	41	25	0.1109	0.3863	5.13e-3	0.220	257171	0.0475	0.3049	257171	0.0463	0.3028
+K562_CRISPRa	0	25	panel_diverse	multi_rw	K562	0.9	0.1	1	41	25	0.1103	0.3945	5.55e-3	0.244						
+K562_CRISPRa	0	25	panel_diverse	multi_atlas_only	K562	1	0.3	0	41	25	0.0880	0.3498	3.66e-4	0.268						
+K562_CRISPRa	0	50	random	atlas_k562	K562	1	0.3	0	41	49	0.0880	0.3498	NaN	NaN						
+K562_CRISPRa	0	50	random	pilot_only	K562	0	0.3	0	41	49	0.0720	0.3346	NaN	NaN						
+K562_CRISPRa	0	50	random	k562_pilot	K562	0.9	0.3	0	41	49	0.1269	0.5519	NaN	NaN	256165	0.0433	0.2986	256165	0.0423	0.2967
+K562_CRISPRa	0	50	random	k562_pilot_rw	K562	0.9	0.3	1	41	49	0.1291	0.5746	8.86e-3	0.659						
+K562_CRISPRa	0	50	random	average_pilot	average	0.9	0.1	0	41	49	0.1121	0.4932	8.47e-7	0.146						
+K562_CRISPRa	0	50	random	multi	K562	0.9	0.3	0	41	49	0.1269	0.5519	NaN	0.000	256165	0.0433	0.2986	256165	0.0423	0.2967
+K562_CRISPRa	0	50	random	multi_rw	K562	0.9	0.3	1	41	49	0.1291	0.5746	8.86e-3	0.659						
+K562_CRISPRa	0	50	random	multi_atlas_only	K562	1	0.3	0	41	49	0.0880	0.3498	5.75e-6	0.171						
+K562_CRISPRa	0	50	k562_strength	atlas_k562	K562	1	0.3	0	41	48	0.0880	0.3498	5.75e-6	0.171						
+K562_CRISPRa	0	50	k562_strength	pilot_only	K562	0	0.3	0	41	48	0.0593	0.2898	4.22e-6	0.122						
+K562_CRISPRa	0	50	k562_strength	k562_pilot	K562	0.7	0.3	0	41	48	0.1258	0.4825	3.00e-1	0.366	260267	0.0441	0.2985	260267	0.0437	0.2977
+K562_CRISPRa	0	50	k562_strength	k562_pilot_rw	K562	0.7	0.3	0	41	48	0.1258	0.4825	3.00e-1	0.366						
+K562_CRISPRa	0	50	k562_strength	average_pilot	average	0.9	0.1	0	41	48	0.1129	0.4454	4.19e-3	0.268						
+K562_CRISPRa	0	50	k562_strength	multi	K562	0.7	0.3	0	41	48	0.1258	0.4825	3.00e-1	0.366	260267	0.0441	0.2985	260267	0.0437	0.2977
+K562_CRISPRa	0	50	k562_strength	multi_rw	K562	0.7	0.3	0	41	48	0.1258	0.4825	3.00e-1	0.366						
+K562_CRISPRa	0	50	k562_strength	multi_atlas_only	K562	1	0.3	0	41	48	0.0880	0.3498	5.75e-6	0.171						
+K562_CRISPRa	0	50	panel_strength	atlas_k562	K562	1	0.3	0	41	50	0.0880	0.3498	5.75e-6	0.171						
+K562_CRISPRa	0	50	panel_strength	pilot_only	K562	0	0.1	0	41	50	0.0340	0.1615	1.85e-6	0.098						
+K562_CRISPRa	0	50	panel_strength	k562_pilot	K562	0.7	0.1	0	41	50	0.1213	0.4040	3.84e-4	0.171	261196	0.0467	0.3043	261196	0.0464	0.3033
+K562_CRISPRa	0	50	panel_strength	k562_pilot_rw	K562	0.7	0.1	1	41	50	0.1210	0.4020	4.45e-4	0.195						
+K562_CRISPRa	0	50	panel_strength	average_pilot	average	0.9	0.1	0	41	50	0.1003	0.3210	8.17e-5	0.146						
+K562_CRISPRa	0	50	panel_strength	multi	K562	0.7	0.1	0	41	50	0.1213	0.4040	3.84e-4	0.171	261196	0.0467	0.3043	261196	0.0464	0.3033
+K562_CRISPRa	0	50	panel_strength	multi_rw	K562	0.7	0.1	1	41	50	0.1210	0.4020	4.45e-4	0.195						
+K562_CRISPRa	0	50	panel_strength	multi_atlas_only	K562	1	0.3	0	41	50	0.0880	0.3498	5.75e-6	0.171						
+K562_CRISPRa	0	50	panel_diverse	atlas_k562	K562	1	0.3	0	41	50	0.0880	0.3498	5.75e-6	0.171						
+K562_CRISPRa	0	50	panel_diverse	pilot_only	K562	0	0.1	0	41	50	0.0553	0.2055	5.75e-6	0.098						
+K562_CRISPRa	0	50	panel_diverse	k562_pilot	K562	0.9	0.3	0	41	50	0.1243	0.4336	6.50e-3	0.293	262159	0.0422	0.3002	262159	0.0422	0.2997
+K562_CRISPRa	0	50	panel_diverse	k562_pilot_rw	K562	0.9	0.3	1	41	50	0.1283	0.4395	2.58e-2	0.341						
+K562_CRISPRa	0	50	panel_diverse	average_pilot	average	0.9	0.1	0	41	50	0.1096	0.3637	6.22e-5	0.122						
+K562_CRISPRa	0	50	panel_diverse	multi	K562	0.9	0.3	0	41	50	0.1243	0.4336	6.50e-3	0.293	262159	0.0422	0.3002	262159	0.0422	0.2997
+K562_CRISPRa	0	50	panel_diverse	multi_rw	K562	0.9	0.3	1	41	50	0.1283	0.4395	2.58e-2	0.341						
+K562_CRISPRa	0	50	panel_diverse	multi_atlas_only	K562	1	0.3	0	41	50	0.0880	0.3498	5.75e-6	0.171						
+K562_CRISPRa	0	100	random	atlas_k562	K562	1	0.3	0	41	97	0.0880	0.3498	NaN	NaN						
+K562_CRISPRa	0	100	random	pilot_only	K562	0	0.3	0	41	97	0.1003	0.3470	NaN	NaN						
+K562_CRISPRa	0	100	random	k562_pilot	K562	0.7	0.3	0	41	97	0.1377	0.5602	NaN	NaN	262770	0.0392	0.2965	262770	0.0389	0.2961
+K562_CRISPRa	0	100	random	k562_pilot_rw	K562	0.7	0.3	1	41	97	0.1378	0.6007	1.95e-3	0.732						
+K562_CRISPRa	0	100	random	average_pilot	average	0.7	0.1	0	41	97	0.1255	0.5099	3.73e-6	0.146						
+K562_CRISPRa	0	100	random	multi	K562	0.7	0.3	0	41	97	0.1377	0.5602	NaN	0.000	262770	0.0392	0.2965	262770	0.0389	0.2961
+K562_CRISPRa	0	100	random	multi_rw	K562	0.7	0.3	1	41	97	0.1378	0.6007	1.95e-3	0.732						
+K562_CRISPRa	0	100	random	multi_atlas_only	K562	1	0.3	0	41	97	0.0880	0.3498	5.89e-5	0.195						
+K562_CRISPRa	0	100	k562_strength	atlas_k562	K562	1	0.3	0	41	97	0.0880	0.3498	5.89e-5	0.195						
+K562_CRISPRa	0	100	k562_strength	pilot_only	K562	0	0.3	0	41	97	0.0952	0.3777	2.50e-7	0.122						
+K562_CRISPRa	0	100	k562_strength	k562_pilot	K562	0.7	0.3	0	41	97	0.1380	0.5241	9.48e-1	0.537	262857	0.0391	0.2959	262857	0.0389	0.2957
+K562_CRISPRa	0	100	k562_strength	k562_pilot_rw	K562	0.7	0.3	0	41	97	0.1380	0.5241	9.48e-1	0.537						
+K562_CRISPRa	0	100	k562_strength	average_pilot	average	0.7	0.1	0	41	97	0.1260	0.4908	2.10e-4	0.195						
+K562_CRISPRa	0	100	k562_strength	multi	K562	0.7	0.3	0	41	97	0.1380	0.5241	9.48e-1	0.537	262857	0.0391	0.2959	262857	0.0389	0.2957
+K562_CRISPRa	0	100	k562_strength	multi_rw	K562	0.7	0.3	0	41	97	0.1380	0.5241	9.48e-1	0.537						
+K562_CRISPRa	0	100	k562_strength	multi_atlas_only	K562	1	0.3	0	41	97	0.0880	0.3498	5.89e-5	0.195						
+K562_CRISPRa	0	100	panel_strength	atlas_k562	K562	1	0.1	0	41	100	0.0889	0.3673	4.47e-5	0.195						
+K562_CRISPRa	0	100	panel_strength	pilot_only	K562	0	0.3	0	41	100	0.0842	0.3302	3.30e-7	0.098						
+K562_CRISPRa	0	100	panel_strength	k562_pilot	K562	0.5	0.3	0	41	100	0.1243	0.5101	1.07e-2	0.268	263221	0.0414	0.2981	263221	0.0412	0.2979
+K562_CRISPRa	0	100	panel_strength	k562_pilot_rw	K562	0.7	0.3	1	41	100	0.1301	0.5488	1.82e-1	0.634						
+K562_CRISPRa	0	100	panel_strength	average_pilot	average	0.7	0.1	0	41	100	0.1120	0.4714	3.50e-6	0.195						
+K562_CRISPRa	0	100	panel_strength	multi	K562	0.5	0.3	0	41	100	0.1243	0.5101	1.07e-2	0.268	263221	0.0414	0.2981	263221	0.0412	0.2979
+K562_CRISPRa	0	100	panel_strength	multi_rw	K562	0.7	0.3	1	41	100	0.1301	0.5488	1.82e-1	0.634						
+K562_CRISPRa	0	100	panel_strength	multi_atlas_only	K562	1	0.1	0	41	100	0.0889	0.3673	4.47e-5	0.195						
+K562_CRISPRa	0	100	panel_diverse	atlas_k562	K562	1	0.3	0	41	98	0.0880	0.3498	5.89e-5	0.195						
+K562_CRISPRa	0	100	panel_diverse	pilot_only	K562	0	0.3	0	41	98	0.0981	0.3958	6.94e-7	0.146						
+K562_CRISPRa	0	100	panel_diverse	k562_pilot	K562	0.7	0.3	0	41	98	0.1406	0.5383	2.88e-1	0.585	263296	0.0388	0.2961	263296	0.0386	0.2958
+K562_CRISPRa	0	100	panel_diverse	k562_pilot_rw	K562	0.7	0.3	1	41	98	0.1375	0.5717	2.33e-2	0.683						
+K562_CRISPRa	0	100	panel_diverse	average_pilot	average	0.7	0.1	0	41	98	0.1223	0.4913	1.01e-4	0.244						
+K562_CRISPRa	0	100	panel_diverse	multi	K562	0.7	0.3	0	41	98	0.1406	0.5383	2.88e-1	0.585	263296	0.0388	0.2961	263296	0.0386	0.2958
+K562_CRISPRa	0	100	panel_diverse	multi_rw	K562	0.7	0.3	1	41	98	0.1375	0.5717	2.33e-2	0.683						
+K562_CRISPRa	0	100	panel_diverse	multi_atlas_only	K562	1	0.3	0	41	98	0.0880	0.3498	5.89e-5	0.195						
+K562_CRISPRa	1	25	random	atlas_k562	K562	1	0.1	0	36	25	0.0993	0.4114	NaN	NaN						
+K562_CRISPRa	1	25	random	pilot_only	K562	0	0.1	0	36	25	0.0293	0.1077	NaN	NaN						
+K562_CRISPRa	1	25	random	k562_pilot	K562	0.9	0.1	0	36	25	0.1066	0.4794	NaN	NaN	217728	0.0576	0.3153	217728	0.0554	0.3104
+K562_CRISPRa	1	25	random	k562_pilot_rw	K562	0.9	0.1	1	36	25	0.1067	0.4785	1.84e-1	0.361						
+K562_CRISPRa	1	25	random	average_pilot	average	0.9	0.1	0	36	25	0.1048	0.4172	1.01e-4	0.194						
+K562_CRISPRa	1	25	random	multi	K562	0.9	0.1	0	36	25	0.1066	0.4794	NaN	0.000	217728	0.0576	0.3153	217728	0.0554	0.3104
+K562_CRISPRa	1	25	random	multi_rw	K562	0.9	0.1	1	36	25	0.1067	0.4785	1.84e-1	0.361						
+K562_CRISPRa	1	25	random	multi_atlas_only	K562	1	0.1	0	36	25	0.0993	0.4114	2.14e-2	0.278						
+K562_CRISPRa	1	25	k562_strength	atlas_k562	K562	1	0.3	0	36	24	0.1003	0.3982	5.83e-2	0.444						
+K562_CRISPRa	1	25	k562_strength	pilot_only	K562	0	0.3	0	36	24	0.0291	0.0953	2.46e-7	0.056						
+K562_CRISPRa	1	25	k562_strength	k562_pilot	K562	0.9	0.3	0	36	24	0.1088	0.4448	9.19e-1	0.500	220355	0.0557	0.3120	220355	0.0529	0.3074
+K562_CRISPRa	1	25	k562_strength	k562_pilot_rw	K562	0.9	0.3	1	36	24	0.1075	0.4374	7.12e-1	0.472						
+K562_CRISPRa	1	25	k562_strength	average_pilot	average	0.9	0.1	0	36	24	0.1019	0.3726	4.73e-4	0.222						
+K562_CRISPRa	1	25	k562_strength	multi	K562	0.9	0.3	0	36	24	0.1088	0.4448	9.19e-1	0.500	220355	0.0557	0.3120	220355	0.0529	0.3074
+K562_CRISPRa	1	25	k562_strength	multi_rw	K562	0.9	0.3	1	36	24	0.1075	0.4374	7.12e-1	0.472						
+K562_CRISPRa	1	25	k562_strength	multi_atlas_only	K562	1	0.3	0	36	24	0.1003	0.3982	5.83e-2	0.444						
+K562_CRISPRa	1	25	panel_strength	atlas_k562	K562	1	0.3	0	36	25	0.1003	0.3982	5.83e-2	0.444						
+K562_CRISPRa	1	25	panel_strength	pilot_only	K562	0	0.1	0	36	25	0.0058	0.0197	1.75e-7	0.000						
+K562_CRISPRa	1	25	panel_strength	k562_pilot	K562	0.9	0.1	0	36	25	0.1006	0.4069	5.83e-2	0.333	227671	0.0596	0.3199	227671	0.0580	0.3185
+K562_CRISPRa	1	25	panel_strength	k562_pilot_rw	K562	0.9	0.1	0	36	25	0.1006	0.4069	5.83e-2	0.333						
+K562_CRISPRa	1	25	panel_strength	average_pilot	average	0.9	0.1	0	36	25	0.0907	0.3332	6.38e-5	0.167						
+K562_CRISPRa	1	25	panel_strength	multi	K562	0.9	0.1	0	36	25	0.1006	0.4069	5.83e-2	0.333	227671	0.0596	0.3199	227671	0.0580	0.3185
+K562_CRISPRa	1	25	panel_strength	multi_rw	K562	0.9	0.1	0	36	25	0.1006	0.4069	5.83e-2	0.333						
+K562_CRISPRa	1	25	panel_strength	multi_atlas_only	K562	1	0.3	0	36	25	0.1003	0.3982	5.83e-2	0.444						
+K562_CRISPRa	1	25	panel_diverse	atlas_k562	K562	1	0.3	0	36	25	0.1003	0.3982	5.83e-2	0.444						
+K562_CRISPRa	1	25	panel_diverse	pilot_only	K562	0	0.1	0	36	25	0.0227	0.0789	1.59e-6	0.056						
+K562_CRISPRa	1	25	panel_diverse	k562_pilot	K562	0.9	0.3	0	36	25	0.1077	0.4653	9.44e-1	0.528	227019	0.0530	0.3123	227019	0.0522	0.3102
+K562_CRISPRa	1	25	panel_diverse	k562_pilot_rw	K562	0.9	0.3	1	36	25	0.1079	0.4652	9.19e-1	0.528						
+K562_CRISPRa	1	25	panel_diverse	average_pilot	average	0.9	0.1	0	36	25	0.1044	0.3615	1.18e-3	0.222						
+K562_CRISPRa	1	25	panel_diverse	multi	K562	0.9	0.3	0	36	25	0.1077	0.4653	9.44e-1	0.528	227019	0.0530	0.3123	227019	0.0522	0.3102
+K562_CRISPRa	1	25	panel_diverse	multi_rw	K562	0.9	0.3	1	36	25	0.1079	0.4652	9.19e-1	0.528						
+K562_CRISPRa	1	25	panel_diverse	multi_atlas_only	K562	1	0.3	0	36	25	0.1003	0.3982	5.83e-2	0.444						
+K562_CRISPRa	1	50	random	atlas_k562	K562	1	0.3	0	36	49	0.1003	0.3982	NaN	NaN						
+K562_CRISPRa	1	50	random	pilot_only	K562	0	0.1	0	36	49	0.0550	0.2042	NaN	NaN						
+K562_CRISPRa	1	50	random	k562_pilot	K562	0.7	0.3	0	36	49	0.1103	0.4246	NaN	NaN	228028	0.0504	0.3107	228028	0.0504	0.3091
+K562_CRISPRa	1	50	random	k562_pilot_rw	K562	0.9	0.3	1	36	49	0.1188	0.5144	1.50e-5	0.861						
+K562_CRISPRa	1	50	random	average_pilot	average	0.9	0.1	0	36	49	0.1129	0.3981	3.22e-3	0.278						
+K562_CRISPRa	1	50	random	multi	K562	0.7	0.3	0	36	49	0.1103	0.4246	NaN	0.000	228028	0.0504	0.3107	228028	0.0504	0.3091
+K562_CRISPRa	1	50	random	multi_rw	K562	0.9	0.3	1	36	49	0.1188	0.5144	1.50e-5	0.861						
+K562_CRISPRa	1	50	random	multi_atlas_only	K562	1	0.3	0	36	49	0.1003	0.3982	6.49e-2	0.333						
+K562_CRISPRa	1	50	k562_strength	atlas_k562	K562	1	0.3	0	36	48	0.1003	0.3982	6.49e-2	0.333						
+K562_CRISPRa	1	50	k562_strength	pilot_only	K562	0	0.3	0	36	48	0.0423	0.1600	2.08e-7	0.028						
+K562_CRISPRa	1	50	k562_strength	k562_pilot	K562	0.7	0.3	0	36	48	0.1082	0.4570	1.01e-1	0.389	227988	0.0538	0.3114	227988	0.0530	0.3100
+K562_CRISPRa	1	50	k562_strength	k562_pilot_rw	K562	0.7	0.3	1	36	48	0.1057	0.4584	2.05e-2	0.361						
+K562_CRISPRa	1	50	k562_strength	average_pilot	average	0.7	0.1	0	36	48	0.1015	0.3784	4.88e-5	0.167						
+K562_CRISPRa	1	50	k562_strength	multi	K562	0.7	0.3	0	36	48	0.1082	0.4570	1.01e-1	0.389	227988	0.0538	0.3114	227988	0.0530	0.3100
+K562_CRISPRa	1	50	k562_strength	multi_rw	K562	0.7	0.3	1	36	48	0.1057	0.4584	2.05e-2	0.361						
+K562_CRISPRa	1	50	k562_strength	multi_atlas_only	K562	1	0.3	0	36	48	0.1003	0.3982	6.49e-2	0.333						
+K562_CRISPRa	1	50	panel_strength	atlas_k562	K562	1	0.3	0	36	50	0.1003	0.3982	6.49e-2	0.333						
+K562_CRISPRa	1	50	panel_strength	pilot_only	K562	0	0.1	0	36	50	0.0416	0.1346	2.74e-6	0.028						
+K562_CRISPRa	1	50	panel_strength	k562_pilot	K562	0.7	0.1	0	36	50	0.1096	0.4695	1.46e-1	0.361	229591	0.0548	0.3152	229591	0.0542	0.3139
+K562_CRISPRa	1	50	panel_strength	k562_pilot_rw	K562	0.7	0.1	0	36	50	0.1096	0.4695	1.46e-1	0.361						
+K562_CRISPRa	1	50	panel_strength	average_pilot	average	0.9	0.1	0	36	50	0.1056	0.4186	1.39e-3	0.278						
+K562_CRISPRa	1	50	panel_strength	multi	K562	0.7	0.1	0	36	50	0.1096	0.4695	1.46e-1	0.361	229591	0.0548	0.3152	229591	0.0542	0.3139
+K562_CRISPRa	1	50	panel_strength	multi_rw	K562	0.7	0.1	0	36	50	0.1096	0.4695	1.46e-1	0.361						
+K562_CRISPRa	1	50	panel_strength	multi_atlas_only	K562	1	0.3	0	36	50	0.1003	0.3982	6.49e-2	0.333						
+K562_CRISPRa	1	50	panel_diverse	atlas_k562	K562	1	0.1	0	36	50	0.0993	0.4114	3.08e-2	0.278						
+K562_CRISPRa	1	50	panel_diverse	pilot_only	K562	0	0.1	0	36	50	0.0711	0.2196	1.58e-4	0.111						
+K562_CRISPRa	1	50	panel_diverse	k562_pilot	K562	0.7	0.1	0	36	50	0.1197	0.5502	7.95e-1	0.472	229766	0.0514	0.3149	229766	0.0511	0.3139
+K562_CRISPRa	1	50	panel_diverse	k562_pilot_rw	K562	0.7	0.1	0	36	50	0.1197	0.5502	7.95e-1	0.472						
+K562_CRISPRa	1	50	panel_diverse	average_pilot	average	0.9	0.1	0	36	50	0.1237	0.4607	1.51e-1	0.389						
+K562_CRISPRa	1	50	panel_diverse	multi	K562	0.7	0.1	0	36	50	0.1197	0.5502	7.95e-1	0.472	229766	0.0514	0.3149	229766	0.0511	0.3139
+K562_CRISPRa	1	50	panel_diverse	multi_rw	K562	0.7	0.1	0	36	50	0.1197	0.5502	7.95e-1	0.472						
+K562_CRISPRa	1	50	panel_diverse	multi_atlas_only	K562	1	0.1	0	36	50	0.0993	0.4114	3.08e-2	0.278						
+K562_CRISPRa	1	100	random	atlas_k562	K562	1	0.3	0	36	96	0.1003	0.3982	NaN	NaN						
+K562_CRISPRa	1	100	random	pilot_only	K562	0	0.3	0	36	96	0.0897	0.3266	NaN	NaN						
+K562_CRISPRa	1	100	random	k562_pilot	K562	0.7	0.3	0	36	96	0.1450	0.6173	NaN	NaN	231202	0.0472	0.3083	231202	0.0470	0.3077
+K562_CRISPRa	1	100	random	k562_pilot_rw	K562	0.7	0.3	1	36	96	0.1403	0.5981	3.66e-1	0.556						
+K562_CRISPRa	1	100	random	average_pilot	average	0.7	0.1	0	36	96	0.1325	0.5541	3.03e-5	0.167						
+K562_CRISPRa	1	100	random	multi	K562	0.7	0.3	0	36	96	0.1450	0.6173	NaN	0.000	231202	0.0472	0.3083	231202	0.0470	0.3077
+K562_CRISPRa	1	100	random	multi_rw	K562	0.7	0.3	1	36	96	0.1403	0.5981	3.66e-1	0.556						
+K562_CRISPRa	1	100	random	multi_atlas_only	K562	1	0.3	0	36	96	0.1003	0.3982	1.47e-3	0.222						
+K562_CRISPRa	1	100	k562_strength	atlas_k562	K562	1	0.3	0	36	98	0.1003	0.3982	1.47e-3	0.222						
+K562_CRISPRa	1	100	k562_strength	pilot_only	K562	0	0.3	0	36	98	0.0858	0.3125	2.46e-7	0.028						
+K562_CRISPRa	1	100	k562_strength	k562_pilot	K562	0.5	0.3	0	36	98	0.1258	0.5682	1.86e-5	0.139	231355	0.0521	0.3105	231355	0.0521	0.3103
+K562_CRISPRa	1	100	k562_strength	k562_pilot_rw	K562	0.7	0.3	1	36	98	0.1295	0.6012	7.05e-3	0.306						
+K562_CRISPRa	1	100	k562_strength	average_pilot	average	0.7	0.1	0	36	98	0.1239	0.4972	1.61e-5	0.167						
+K562_CRISPRa	1	100	k562_strength	multi	K562	0.5	0.3	0	36	98	0.1258	0.5682	1.86e-5	0.139	231355	0.0521	0.3105	231355	0.0521	0.3103
+K562_CRISPRa	1	100	k562_strength	multi_rw	K562	0.7	0.3	1	36	98	0.1295	0.6012	7.05e-3	0.306						
+K562_CRISPRa	1	100	k562_strength	multi_atlas_only	K562	1	0.3	0	36	98	0.1003	0.3982	1.47e-3	0.222						
+K562_CRISPRa	1	100	panel_strength	atlas_k562	K562	1	0.1	0	36	100	0.0993	0.4114	1.31e-3	0.194						
+K562_CRISPRa	1	100	panel_strength	pilot_only	K562	0	0.3	0	36	100	0.0816	0.3101	4.32e-6	0.083						
+K562_CRISPRa	1	100	panel_strength	k562_pilot	K562	0.5	0.3	0	36	100	0.1246	0.5283	4.80e-3	0.167	231967	0.0492	0.3093	231967	0.0490	0.3089
+K562_CRISPRa	1	100	panel_strength	k562_pilot_rw	K562	0.5	0.3	0	36	100	0.1246	0.5283	4.80e-3	0.167						
+K562_CRISPRa	1	100	panel_strength	average_pilot	average	0.7	0.1	0	36	100	0.1273	0.4842	3.96e-4	0.222						
+K562_CRISPRa	1	100	panel_strength	multi	K562	0.5	0.3	0	36	100	0.1246	0.5283	4.80e-3	0.167	231967	0.0492	0.3093	231967	0.0490	0.3089
+K562_CRISPRa	1	100	panel_strength	multi_rw	K562	0.5	0.3	0	36	100	0.1246	0.5283	4.80e-3	0.167						
+K562_CRISPRa	1	100	panel_strength	multi_atlas_only	K562	1	0.1	0	36	100	0.0993	0.4114	1.31e-3	0.194						
+K562_CRISPRa	1	100	panel_diverse	atlas_k562	K562	1	0.3	0	36	98	0.1003	0.3982	1.47e-3	0.222						
+K562_CRISPRa	1	100	panel_diverse	pilot_only	K562	0	0.3	0	36	98	0.0911	0.3298	7.83e-6	0.139						
+K562_CRISPRa	1	100	panel_diverse	k562_pilot	K562	0.5	0.3	0	36	98	0.1335	0.5559	1.73e-2	0.222	231787	0.0483	0.3083	231787	0.0480	0.3080
+K562_CRISPRa	1	100	panel_diverse	k562_pilot_rw	K562	0.7	0.3	1	36	98	0.1391	0.5814	8.57e-1	0.500						
+K562_CRISPRa	1	100	panel_diverse	average_pilot	average	0.7	0.1	0	36	98	0.1316	0.5071	1.82e-3	0.306						
+K562_CRISPRa	1	100	panel_diverse	multi	K562	0.5	0.3	0	36	98	0.1335	0.5559	1.73e-2	0.222	231787	0.0483	0.3083	231787	0.0480	0.3080
+K562_CRISPRa	1	100	panel_diverse	multi_rw	K562	0.7	0.3	1	36	98	0.1391	0.5814	8.57e-1	0.500						
+K562_CRISPRa	1	100	panel_diverse	multi_atlas_only	K562	1	0.3	0	36	98	0.1003	0.3982	1.47e-3	0.222						
+K562_CRISPRa	2	25	random	atlas_k562	K562	1	0.3	0	40	25	0.1002	0.3965	NaN	NaN						
+K562_CRISPRa	2	25	random	pilot_only	K562	0	0.1	0	40	25	0.0231	0.0897	NaN	NaN						
+K562_CRISPRa	2	25	random	k562_pilot	K562	0.9	0.1	0	40	25	0.1077	0.4203	NaN	NaN	255187	0.0459	0.3146	255187	0.0456	0.3124
+K562_CRISPRa	2	25	random	k562_pilot_rw	K562	0.9	0.1	1	40	25	0.1069	0.4315	4.72e-1	0.550						
+K562_CRISPRa	2	25	random	average_pilot	average	0.9	0.1	0	40	25	0.0905	0.3428	2.44e-3	0.300						
+K562_CRISPRa	2	25	random	multi	K562	0.9	0.1	0	40	25	0.1077	0.4203	NaN	0.000	255187	0.0459	0.3146	255187	0.0456	0.3124
+K562_CRISPRa	2	25	random	multi_rw	K562	0.9	0.1	1	40	25	0.1069	0.4315	4.72e-1	0.550						
+K562_CRISPRa	2	25	random	multi_atlas_only	K562	1	0.3	0	40	25	0.1002	0.3965	9.67e-4	0.275						
+K562_CRISPRa	2	25	k562_strength	atlas_k562	K562	1	0.3	0	40	24	0.1002	0.3965	9.67e-4	0.275						
+K562_CRISPRa	2	25	k562_strength	pilot_only	K562	0	1	0	40	24	0.0331	0.1084	1.32e-7	0.075						
+K562_CRISPRa	2	25	k562_strength	k562_pilot	K562	0.9	0.3	0	40	24	0.1080	0.4352	7.22e-1	0.475	246324	0.0410	0.3057	246324	0.0388	0.2999
+K562_CRISPRa	2	25	k562_strength	k562_pilot_rw	K562	0.9	0.3	0	40	24	0.1080	0.4352	7.22e-1	0.475						
+K562_CRISPRa	2	25	k562_strength	average_pilot	average	0.9	0.1	0	40	24	0.0950	0.3697	3.77e-3	0.325						
+K562_CRISPRa	2	25	k562_strength	multi	K562	0.9	0.3	0	40	24	0.1080	0.4352	7.22e-1	0.475	246324	0.0410	0.3057	246324	0.0388	0.2999
+K562_CRISPRa	2	25	k562_strength	multi_rw	K562	0.9	0.3	0	40	24	0.1080	0.4352	7.22e-1	0.475						
+K562_CRISPRa	2	25	k562_strength	multi_atlas_only	K562	1	0.3	0	40	24	0.1002	0.3965	9.67e-4	0.275						
+K562_CRISPRa	2	25	panel_strength	atlas_k562	K562	1	0.3	0	40	25	0.1002	0.3965	9.67e-4	0.275						
+K562_CRISPRa	2	25	panel_strength	pilot_only	K562	0	0.1	0	40	25	0.0145	0.0393	7.32e-8	0.050						
+K562_CRISPRa	2	25	panel_strength	k562_pilot	K562	0.7	0.1	0	40	25	0.1036	0.3814	9.67e-3	0.300	259432	0.0452	0.3153	259432	0.0442	0.3144
+K562_CRISPRa	2	25	panel_strength	k562_pilot_rw	K562	0.7	0.1	0	40	25	0.1036	0.3814	9.67e-3	0.300						
+K562_CRISPRa	2	25	panel_strength	average_pilot	average	0.7	0.1	0	40	25	0.0838	0.3541	8.44e-5	0.225						
+K562_CRISPRa	2	25	panel_strength	multi	K562	0.7	0.1	0	40	25	0.1036	0.3814	9.67e-3	0.300	259432	0.0452	0.3153	259432	0.0442	0.3144
+K562_CRISPRa	2	25	panel_strength	multi_rw	K562	0.7	0.1	0	40	25	0.1036	0.3814	9.67e-3	0.300						
+K562_CRISPRa	2	25	panel_strength	multi_atlas_only	K562	1	0.3	0	40	25	0.1002	0.3965	9.67e-4	0.275						
+K562_CRISPRa	2	25	panel_diverse	atlas_k562	K562	1	0.3	0	40	25	0.1002	0.3965	9.67e-4	0.275						
+K562_CRISPRa	2	25	panel_diverse	pilot_only	K562	0	0.1	0	40	25	0.0321	0.1164	7.30e-7	0.100						
+K562_CRISPRa	2	25	panel_diverse	k562_pilot	K562	0.9	0.3	0	40	25	0.1096	0.4504	1.68e-1	0.625	259818	0.0395	0.3098	259818	0.0390	0.3086
+K562_CRISPRa	2	25	panel_diverse	k562_pilot_rw	K562	0.9	0.3	1	40	25	0.1087	0.4487	3.17e-1	0.600						
+K562_CRISPRa	2	25	panel_diverse	average_pilot	average	0.9	0.1	0	40	25	0.0984	0.3788	2.61e-2	0.300						
+K562_CRISPRa	2	25	panel_diverse	multi	K562	0.9	0.3	0	40	25	0.1096	0.4504	1.68e-1	0.625	259818	0.0395	0.3098	259818	0.0390	0.3086
+K562_CRISPRa	2	25	panel_diverse	multi_rw	K562	0.9	0.3	1	40	25	0.1087	0.4487	3.17e-1	0.600						
+K562_CRISPRa	2	25	panel_diverse	multi_atlas_only	K562	1	0.3	0	40	25	0.1002	0.3965	9.67e-4	0.275						
+K562_CRISPRa	2	50	random	atlas_k562	K562	1	0.3	0	40	49	0.1002	0.3965	NaN	NaN						
+K562_CRISPRa	2	50	random	pilot_only	K562	0	0.1	0	40	49	0.0749	0.3652	NaN	NaN						
+K562_CRISPRa	2	50	random	k562_pilot	K562	0.7	0.1	0	40	49	0.1239	0.5589	NaN	NaN	258882	0.0420	0.3137	258882	0.0416	0.3126
+K562_CRISPRa	2	50	random	k562_pilot_rw	K562	0.7	0.1	0	40	49	0.1239	0.5589	NaN	0.000						
+K562_CRISPRa	2	50	random	average_pilot	average	0.7	0.1	0	40	49	0.1102	0.5148	9.67e-4	0.300						
+K562_CRISPRa	2	50	random	multi	K562	0.7	0.1	0	40	49	0.1239	0.5589	NaN	0.000	258882	0.0420	0.3137	258882	0.0416	0.3126
+K562_CRISPRa	2	50	random	multi_rw	K562	0.7	0.1	0	40	49	0.1239	0.5589	NaN	0.000						
+K562_CRISPRa	2	50	random	multi_atlas_only	K562	1	0.3	0	40	49	0.1002	0.3965	2.83e-5	0.200						
+K562_CRISPRa	2	50	k562_strength	atlas_k562	K562	1	0.3	0	40	49	0.1002	0.3965	2.83e-5	0.200						
+K562_CRISPRa	2	50	k562_strength	pilot_only	K562	0	0.3	0	40	49	0.0635	0.2425	2.93e-7	0.050						
+K562_CRISPRa	2	50	k562_strength	k562_pilot	K562	0.7	0.3	0	40	49	0.1157	0.5592	1.64e-1	0.400	260313	0.0385	0.3068	260313	0.0386	0.3061
+K562_CRISPRa	2	50	k562_strength	k562_pilot_rw	K562	0.7	0.3	0	40	49	0.1157	0.5592	1.64e-1	0.400						
+K562_CRISPRa	2	50	k562_strength	average_pilot	average	0.9	0.1	0	40	49	0.1132	0.4866	5.98e-3	0.325						
+K562_CRISPRa	2	50	k562_strength	multi	K562	0.7	0.3	0	40	49	0.1157	0.5592	1.64e-1	0.400	260313	0.0385	0.3068	260313	0.0386	0.3061
+K562_CRISPRa	2	50	k562_strength	multi_rw	K562	0.7	0.3	0	40	49	0.1157	0.5592	1.64e-1	0.400						
+K562_CRISPRa	2	50	k562_strength	multi_atlas_only	K562	1	0.3	0	40	49	0.1002	0.3965	2.83e-5	0.200						
+K562_CRISPRa	2	50	panel_strength	atlas_k562	K562	1	0.3	0	40	50	0.1002	0.3965	2.83e-5	0.200						
+K562_CRISPRa	2	50	panel_strength	pilot_only	K562	0	0.3	0	40	50	0.0541	0.1892	2.16e-6	0.075						
+K562_CRISPRa	2	50	panel_strength	k562_pilot	K562	0.7	0.1	0	40	50	0.1116	0.5942	2.12e-2	0.375	261827	0.0417	0.3123	261827	0.0414	0.3121
+K562_CRISPRa	2	50	panel_strength	k562_pilot_rw	K562	0.7	0.1	0	40	50	0.1116	0.5942	2.12e-2	0.375						
+K562_CRISPRa	2	50	panel_strength	average_pilot	average	0.7	0.1	0	40	50	0.0967	0.4618	4.18e-4	0.250						
+K562_CRISPRa	2	50	panel_strength	multi	K562	0.7	0.1	0	40	50	0.1116	0.5942	2.12e-2	0.375	261827	0.0417	0.3123	261827	0.0414	0.3121
+K562_CRISPRa	2	50	panel_strength	multi_rw	K562	0.7	0.1	0	40	50	0.1116	0.5942	2.12e-2	0.375						
+K562_CRISPRa	2	50	panel_strength	multi_atlas_only	K562	1	0.3	0	40	50	0.1002	0.3965	2.83e-5	0.200						
+K562_CRISPRa	2	50	panel_diverse	atlas_k562	K562	1	0.3	0	40	50	0.1002	0.3965	2.83e-5	0.200						
+K562_CRISPRa	2	50	panel_diverse	pilot_only	K562	0	0.1	0	40	50	0.1033	0.3545	9.22e-4	0.200						
+K562_CRISPRa	2	50	panel_diverse	k562_pilot	K562	0.9	0.3	0	40	50	0.1344	0.6511	3.04e-1	0.650	262072	0.0357	0.3075	262072	0.0357	0.3068
+K562_CRISPRa	2	50	panel_diverse	k562_pilot_rw	K562	0.9	0.3	0	40	50	0.1344	0.6511	3.04e-1	0.650						
+K562_CRISPRa	2	50	panel_diverse	average_pilot	average	0.9	0.1	0	40	50	0.1179	0.5558	2.24e-1	0.300						
+K562_CRISPRa	2	50	panel_diverse	multi	K562	0.9	0.3	0	40	50	0.1344	0.6511	3.04e-1	0.650	262072	0.0357	0.3075	262072	0.0357	0.3068
+K562_CRISPRa	2	50	panel_diverse	multi_rw	K562	0.9	0.3	0	40	50	0.1344	0.6511	3.04e-1	0.650						
+K562_CRISPRa	2	50	panel_diverse	multi_atlas_only	K562	1	0.3	0	40	50	0.1002	0.3965	2.83e-5	0.200						
+K562_CRISPRa	2	100	random	atlas_k562	K562	1	0.3	0	40	98	0.1002	0.3965	NaN	NaN						
+K562_CRISPRa	2	100	random	pilot_only	K562	0	0.3	0	40	98	0.1209	0.4590	NaN	NaN						
+K562_CRISPRa	2	100	random	k562_pilot	K562	0.7	0.3	0	40	98	0.1462	0.6536	NaN	NaN	262998	0.0337	0.3049	262998	0.0336	0.3047
+K562_CRISPRa	2	100	random	k562_pilot_rw	K562	0.7	0.3	0	40	98	0.1462	0.6536	NaN	0.000						
+K562_CRISPRa	2	100	random	average_pilot	average	0.7	0.1	0	40	98	0.1343	0.5527	1.72e-4	0.250						
+K562_CRISPRa	2	100	random	multi	K562	0.7	0.3	0	40	98	0.1462	0.6536	NaN	0.000	262998	0.0337	0.3049	262998	0.0336	0.3047
+K562_CRISPRa	2	100	random	multi_rw	K562	0.7	0.3	0	40	98	0.1462	0.6536	NaN	0.000						
+K562_CRISPRa	2	100	random	multi_atlas_only	K562	1	0.3	0	40	98	0.1002	0.3965	6.82e-7	0.125						
+K562_CRISPRa	2	100	k562_strength	atlas_k562	K562	1	0.3	0	40	99	0.1002	0.3965	6.82e-7	0.125						
+K562_CRISPRa	2	100	k562_strength	pilot_only	K562	0	0.3	0	40	99	0.1093	0.4720	5.16e-7	0.125						
+K562_CRISPRa	2	100	k562_strength	k562_pilot	K562	0.7	0.3	0	40	99	0.1478	0.6746	6.33e-1	0.450	263101	0.0338	0.3043	263101	0.0340	0.3039
+K562_CRISPRa	2	100	k562_strength	k562_pilot_rw	K562	0.7	0.3	0	40	99	0.1478	0.6746	6.33e-1	0.450						
+K562_CRISPRa	2	100	k562_strength	average_pilot	average	0.7	0.1	0	40	99	0.1317	0.5434	3.17e-3	0.225						
+K562_CRISPRa	2	100	k562_strength	multi	K562	0.7	0.3	0	40	99	0.1478	0.6746	6.33e-1	0.450	263101	0.0338	0.3043	263101	0.0340	0.3039
+K562_CRISPRa	2	100	k562_strength	multi_rw	K562	0.7	0.3	0	40	99	0.1478	0.6746	6.33e-1	0.450						
+K562_CRISPRa	2	100	k562_strength	multi_atlas_only	K562	1	0.3	0	40	99	0.1002	0.3965	6.82e-7	0.125						
+K562_CRISPRa	2	100	panel_strength	atlas_k562	K562	1	0.3	0	40	100	0.1002	0.3965	6.82e-7	0.125						
+K562_CRISPRa	2	100	panel_strength	pilot_only	K562	0	0.3	0	40	100	0.1287	0.4558	8.90e-6	0.150						
+K562_CRISPRa	2	100	panel_strength	k562_pilot	K562	0.5	0.3	0	40	100	0.1467	0.6347	4.45e-2	0.325	263709	0.0352	0.3055	263709	0.0350	0.3055
+K562_CRISPRa	2	100	panel_strength	k562_pilot_rw	K562	0.5	0.3	0	40	100	0.1467	0.6347	4.45e-2	0.325						
+K562_CRISPRa	2	100	panel_strength	average_pilot	average	0.7	0.1	0	40	100	0.1336	0.5511	2.23e-3	0.225						
+K562_CRISPRa	2	100	panel_strength	multi	K562	0.5	0.3	0	40	100	0.1467	0.6347	4.45e-2	0.325	263709	0.0352	0.3055	263709	0.0350	0.3055
+K562_CRISPRa	2	100	panel_strength	multi_rw	K562	0.5	0.3	0	40	100	0.1467	0.6347	4.45e-2	0.325						
+K562_CRISPRa	2	100	panel_strength	multi_atlas_only	K562	1	0.3	0	40	100	0.1002	0.3965	6.82e-7	0.125						
+K562_CRISPRa	2	100	panel_diverse	atlas_k562	K562	1	0.3	0	40	99	0.1002	0.3965	6.82e-7	0.125						
+K562_CRISPRa	2	100	panel_diverse	pilot_only	K562	0	0.3	0	40	99	0.1293	0.4928	1.46e-5	0.200						
+K562_CRISPRa	2	100	panel_diverse	k562_pilot	K562	0.7	0.3	0	40	99	0.1488	0.6813	1.95e-1	0.600	263631	0.0329	0.3043	263631	0.0328	0.3040
+K562_CRISPRa	2	100	panel_diverse	k562_pilot_rw	K562	0.7	0.3	1	40	99	0.1502	0.6757	1.17e-1	0.600						
+K562_CRISPRa	2	100	panel_diverse	average_pilot	average	0.7	0.1	0	40	99	0.1395	0.6054	1.97e-2	0.300						
+K562_CRISPRa	2	100	panel_diverse	multi	K562	0.7	0.3	0	40	99	0.1488	0.6813	1.95e-1	0.600	263631	0.0329	0.3043	263631	0.0328	0.3040
+K562_CRISPRa	2	100	panel_diverse	multi_rw	K562	0.7	0.3	1	40	99	0.1502	0.6757	1.17e-1	0.600						
+K562_CRISPRa	2	100	panel_diverse	multi_atlas_only	K562	1	0.3	0	40	99	0.1002	0.3965	6.82e-7	0.125						

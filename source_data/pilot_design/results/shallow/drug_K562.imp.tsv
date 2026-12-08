@@ -1,0 +1,16 @@
+screen	rep	n_pilot	selection	model	base	lambda	alpha	rowweight	n_resp	pilot_resp	spec_r	ratio	p_vs_first	win_vs_first	calls	conf_opp	opp	all_calls	all_conf_opp	all_opp	de_recall	de_opp	p_vs_pub	win_vs_pub	de_conf_calls	de_conf_opp	rep_conf_opp
+drug_K562	0	0	none	shallow	0.05	1	0	0	39	0	0.0131	0.2532									0.0279	0.5261			234	0.0043	0.0000
+drug_K562	0	0	none	shallow	0.1	1	0	0	39	0	0.0124	0.3222									0.0372	0.5221			280	0.0000	0.0000
+drug_K562	0	0	none	shallow	0.2	1	0	0	39	0	0.0145	0.4832									0.0580	0.5015			399	0.0000	0.0000
+drug_K562	0	0	none	shallow	0.3	1	0	0	39	0	0.0164	0.5916									0.0738	0.4755			515	0.0000	0.0000
+drug_K562	0	0	none	shallow	0.5	1	0	0	39	0	0.0230	0.7244									0.1024	0.4314			689	0.0000	0.0000
+drug_K562	1	0	none	shallow	0.05	1	0	0	33	0	0.0173	0.2084									0.0165	0.5420			134	0.0075	0.0000
+drug_K562	1	0	none	shallow	0.1	1	0	0	33	0	0.0187	0.3977									0.0278	0.5355			193	0.0000	0.0000
+drug_K562	1	0	none	shallow	0.2	1	0	0	33	0	0.0246	0.5689									0.0426	0.5116			244	0.0000	0.0000
+drug_K562	1	0	none	shallow	0.3	1	0	0	33	0	0.0301	0.6390									0.0583	0.5023			319	0.0000	0.0000
+drug_K562	1	0	none	shallow	0.5	1	0	0	33	0	0.0343	0.7814									0.0758	0.4622			431	0.0000	0.0000
+drug_K562	2	0	none	shallow	0.05	1	0	0	31	0	0.0135	0.2532									0.0306	0.5269			205	0.0000	0.0000
+drug_K562	2	0	none	shallow	0.1	1	0	0	31	0	0.0143	0.3977									0.0360	0.5202			239	0.0000	0.0000
+drug_K562	2	0	none	shallow	0.2	1	0	0	31	0	0.0204	0.5284									0.0568	0.4969			335	0.0000	0.0000
+drug_K562	2	0	none	shallow	0.3	1	0	0	31	0	0.0235	0.6239									0.0696	0.4749			415	0.0000	0.0000
+drug_K562	2	0	none	shallow	0.5	1	0	0	31	0	0.0291	0.8247									0.0907	0.4314			542	0.0000	0.0000

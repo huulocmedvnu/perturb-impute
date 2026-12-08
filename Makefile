@@ -4,7 +4,7 @@
 PYTHON ?= python3
 BIN := target/release/perturb-impute
 
-.PHONY: help build test verify figures all clean
+.PHONY: help build test verify figures all clean pilot-paper
 
 help:  ## list the targets
 	@grep -E '^[a-z]+:.*##' $(MAKEFILE_LIST) | awk -F':.*## ' '{printf "  make %-8s %s\n", $$1, $$2}'
@@ -28,3 +28,6 @@ all: build test verify figures  ## build, test, verify and figures in sequence
 clean:  ## remove build products and regenerated figures
 	cargo clean
 	rm -rf output
+
+pilot-paper:  ## pilot design study: summary tables, figures and manuscript from source_data/pilot_design
+	PYTHON=$(PYTHON) bash scripts/pilot/pipeline/report.sh source_data/pilot_design/results source_data/pilot_design/cohorts output/pilot

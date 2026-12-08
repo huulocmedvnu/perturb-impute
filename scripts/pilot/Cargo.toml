@@ -1,0 +1,15 @@
+[package]
+name="pgen"
+version="0.1.0"
+edition="2021"
+[dependencies]
+hdf5=  {package="hdf5-metno",version="0.10",features=["static","zlib"]}
+faer="0.24"
+rayon="1"
+anyhow="1"
+bytemuck="1"
+[profile.release]
+opt-level=3
+debug=1
+
+[workspace]

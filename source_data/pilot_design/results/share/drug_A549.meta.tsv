@@ -1,0 +1,750 @@
+pert	n
+(+)-JQ1|10	768
+(+)-JQ1|100	693
+(+)-JQ1|1000	726
+(+)-JQ1|10000	750
+2-Methoxyestradiol (2-MeOE2)|10	701
+2-Methoxyestradiol (2-MeOE2)|100	667
+2-Methoxyestradiol (2-MeOE2)|1000	631
+2-Methoxyestradiol (2-MeOE2)|10000	428
+A-366|10	266
+A-366|100	240
+A-366|1000	194
+A-366|10000	281
+ABT-737|10	205
+ABT-737|100	229
+ABT-737|1000	201
+ABT-737|10000	159
+AC480 (BMS-599626)|10	233
+AC480 (BMS-599626)|100	193
+AC480 (BMS-599626)|1000	234
+AC480 (BMS-599626)|10000	235
+AG-14361|10	264
+AG-14361|100	254
+AG-14361|1000	209
+AG-14361|10000	233
+AG-490 (Tyrphostin B42)|10	206
+AG-490 (Tyrphostin B42)|100	255
+AG-490 (Tyrphostin B42)|1000	204
+AG-490 (Tyrphostin B42)|10000	211
+AICAR (Acadesine)|10	272
+AICAR (Acadesine)|100	225
+AICAR (Acadesine)|1000	246
+AICAR (Acadesine)|10000	270
+AMG-900|10	169
+AMG-900|100	161
+AMG-900|1000	149
+AMG-900|10000	180
+AR-42|10	213
+AR-42|100	228
+AR-42|1000	168
+AR-42|10000	122
+AT9283|10	354
+AT9283|100	309
+AT9283|1000	322
+AT9283|10000	315
+AZ 960|10	182
+AZ 960|100	246
+AZ 960|1000	208
+AZ 960|10000	131
+AZD1480|10	221
+AZD1480|100	214
+AZD1480|1000	168
+AZD1480|10000	155
+Abexinostat (PCI-24781)|10	678
+Abexinostat (PCI-24781)|100	615
+Abexinostat (PCI-24781)|1000	413
+Abexinostat (PCI-24781)|10000	227
+Alendronate sodium trihydrate|10	247
+Alendronate sodium trihydrate|100	225
+Alendronate sodium trihydrate|1000	178
+Alendronate sodium trihydrate|10000	188
+Alisertib (MLN8237)|10	516
+Alisertib (MLN8237)|100	349
+Alisertib (MLN8237)|1000	336
+Alisertib (MLN8237)|10000	259
+Altretamine|10	265
+Altretamine|100	316
+Altretamine|1000	296
+Altretamine|10000	243
+Alvespimycin (17-DMAG) HCl|10	230
+Alvespimycin (17-DMAG) HCl|100	128
+Alvespimycin (17-DMAG) HCl|1000	88
+Alvespimycin (17-DMAG) HCl|10000	95
+Aminoglutethimide |10	255
+Aminoglutethimide |100	208
+Aminoglutethimide |1000	262
+Aminoglutethimide |10000	225
+Amisulpride|10	243
+Amisulpride|100	201
+Amisulpride|1000	237
+Amisulpride|10000	229
+Anacardic Acid|10	262
+Anacardic Acid|100	225
+Anacardic Acid|1000	241
+Anacardic Acid|10000	271
+Andarine|10	251
+Andarine|100	225
+Andarine|1000	229
+Andarine|10000	281
+Aurora A Inhibitor I|10	723
+Aurora A Inhibitor I|100	677
+Aurora A Inhibitor I|1000	784
+Aurora A Inhibitor I|10000	495
+Avagacestat (BMS-708163)|10	217
+Avagacestat (BMS-708163)|100	220
+Avagacestat (BMS-708163)|1000	215
+Avagacestat (BMS-708163)|10000	221
+Azacitidine |10	711
+Azacitidine |100	816
+Azacitidine |1000	805
+Azacitidine |10000	591
+BMS-265246|10	234
+BMS-265246|100	244
+BMS-265246|1000	197
+BMS-265246|10000	150
+BMS-536924|10	201
+BMS-536924|100	205
+BMS-536924|1000	181
+BMS-536924|10000	139
+BMS-754807|10	182
+BMS-754807|100	216
+BMS-754807|1000	165
+BMS-754807|10000	141
+BMS-911543|10	764
+BMS-911543|100	753
+BMS-911543|1000	828
+BMS-911543|10000	708
+BRD4770|10	271
+BRD4770|100	212
+BRD4770|1000	224
+BRD4770|10000	254
+Barasertib (AZD1152-HQPA)|10	450
+Barasertib (AZD1152-HQPA)|100	353
+Barasertib (AZD1152-HQPA)|1000	330
+Barasertib (AZD1152-HQPA)|10000	318
+Baricitinib (LY3009104, INCB028050)|10	234
+Baricitinib (LY3009104, INCB028050)|100	231
+Baricitinib (LY3009104, INCB028050)|1000	225
+Baricitinib (LY3009104, INCB028050)|10000	280
+Belinostat (PXD101)|10	706
+Belinostat (PXD101)|100	702
+Belinostat (PXD101)|1000	514
+Belinostat (PXD101)|10000	186
+Bisindolylmaleimide IX (Ro 31-8220 Mesylate)|10	720
+Bisindolylmaleimide IX (Ro 31-8220 Mesylate)|100	708
+Bisindolylmaleimide IX (Ro 31-8220 Mesylate)|1000	721
+Bosutinib (SKI-606)|10	239
+Bosutinib (SKI-606)|100	255
+Bosutinib (SKI-606)|1000	229
+Bosutinib (SKI-606)|10000	231
+Busulfan |10	263
+Busulfan |100	223
+Busulfan |1000	234
+Busulfan |10000	230
+CEP-33779|10	243
+CEP-33779|100	278
+CEP-33779|1000	253
+CEP-33779|10000	250
+CUDC-101|10	271
+CUDC-101|100	223
+CUDC-101|1000	215
+CUDC-101|10000	157
+CUDC-907|10	220
+CUDC-907|100	175
+CUDC-907|1000	165
+CUDC-907|10000	69
+CYC116|10	251
+CYC116|100	210
+CYC116|1000	153
+CYC116|10000	150
+Capecitabine |10	234
+Capecitabine |100	265
+Capecitabine |1000	247
+Capecitabine |10000	227
+Carmofur|10	243
+Carmofur|100	274
+Carmofur|1000	207
+Carmofur|10000	160
+Cediranib (AZD2171)|10	269
+Cediranib (AZD2171)|100	227
+Cediranib (AZD2171)|1000	200
+Cediranib (AZD2171)|10000	161
+Celecoxib|10	249
+Celecoxib|100	178
+Celecoxib|1000	197
+Celecoxib|10000	238
+Cerdulatinib (PRT062070, PRT2070)|10	230
+Cerdulatinib (PRT062070, PRT2070)|100	253
+Cerdulatinib (PRT062070, PRT2070)|1000	255
+Cerdulatinib (PRT062070, PRT2070)|10000	189
+Cimetidine |10	282
+Cimetidine |100	223
+Cimetidine |1000	172
+Cimetidine |10000	177
+Clevudine |10	288
+Clevudine |100	216
+Clevudine |1000	240
+Clevudine |10000	292
+Costunolide|10	241
+Costunolide|100	245
+Costunolide|1000	238
+Costunolide|10000	244
+Crizotinib (PF-02341066)|10	229
+Crizotinib (PF-02341066)|100	231
+Crizotinib (PF-02341066)|1000	237
+Crizotinib (PF-02341066)|10000	118
+Curcumin|10	236
+Curcumin|100	222
+Curcumin|1000	217
+Curcumin|10000	259
+Cyclocytidine HCl|10	231
+Cyclocytidine HCl|100	176
+Cyclocytidine HCl|1000	163
+Cyclocytidine HCl|10000	164
+Dacinostat (LAQ824)|10	582
+Dacinostat (LAQ824)|100	435
+Dacinostat (LAQ824)|1000	252
+Dacinostat (LAQ824)|10000	130
+Danusertib (PHA-739358)|10	673
+Danusertib (PHA-739358)|100	405
+Danusertib (PHA-739358)|1000	378
+Danusertib (PHA-739358)|10000	362
+Daphnetin|10	257
+Daphnetin|100	273
+Daphnetin|1000	264
+Daphnetin|10000	251
+Dasatinib|10	248
+Dasatinib|100	209
+Dasatinib|1000	165
+Dasatinib|10000	168
+Decitabine|10	745
+Decitabine|100	690
+Decitabine|1000	785
+Decitabine|10000	619
+Disulfiram |10	262
+Disulfiram |100	205
+Disulfiram |1000	249
+Disulfiram |10000	247
+Divalproex Sodium|10	733
+Divalproex Sodium|100	731
+Divalproex Sodium|1000	719
+Divalproex Sodium|10000	740
+Droxinostat|10	283
+Droxinostat|100	276
+Droxinostat|1000	256
+Droxinostat|10000	242
+EED226|10	663
+EED226|100	704
+EED226|1000	756
+EED226|10000	672
+ENMD-2076 L-(+)-Tartaric acid |10	205
+ENMD-2076 L-(+)-Tartaric acid |100	266
+ENMD-2076 L-(+)-Tartaric acid |1000	171
+ENMD-2076 L-(+)-Tartaric acid |10000	128
+ENMD-2076|10	251
+ENMD-2076|100	252
+ENMD-2076|1000	170
+ENMD-2076|10000	140
+Ellagic acid|10	800
+Ellagic acid|100	715
+Ellagic acid|1000	832
+Ellagic acid|10000	844
+Entacapone|10	247
+Entacapone|100	233
+Entacapone|1000	243
+Entacapone|10000	254
+Entinostat (MS-275)|10	293
+Entinostat (MS-275)|100	247
+Entinostat (MS-275)|1000	265
+Entinostat (MS-275)|10000	212
+Enzastaurin (LY317615)|10	228
+Enzastaurin (LY317615)|100	245
+Enzastaurin (LY317615)|1000	209
+Enzastaurin (LY317615)|10000	250
+Epothilone A|10	100
+Epothilone A|100	72
+Epothilone A|1000	54
+Epothilone A|10000	118
+FLLL32|10	714
+FLLL32|100	722
+FLLL32|1000	771
+FLLL32|10000	638
+Fasudil (HA-1077) HCl|10	732
+Fasudil (HA-1077) HCl|100	705
+Fasudil (HA-1077) HCl|1000	738
+Fasudil (HA-1077) HCl|10000	684
+Fedratinib (SAR302503, TG101348)|10	246
+Fedratinib (SAR302503, TG101348)|100	214
+Fedratinib (SAR302503, TG101348)|1000	188
+Fedratinib (SAR302503, TG101348)|10000	116
+Filgotinib (GLPG0634)|10	272
+Filgotinib (GLPG0634)|100	273
+Filgotinib (GLPG0634)|1000	202
+Filgotinib (GLPG0634)|10000	247
+Flavopiridol HCl|10	224
+Flavopiridol HCl|100	139
+Flavopiridol HCl|1000	128
+Flavopiridol HCl|10000	136
+Fluorouracil (5-Fluoracil, 5-FU)|10	221
+Fluorouracil (5-Fluoracil, 5-FU)|100	225
+Fluorouracil (5-Fluoracil, 5-FU)|1000	219
+Fluorouracil (5-Fluoracil, 5-FU)|10000	175
+Fulvestrant|10	228
+Fulvestrant|100	247
+Fulvestrant|1000	205
+Fulvestrant|10000	277
+G007-LK|10	679
+G007-LK|100	763
+G007-LK|1000	790
+G007-LK|10000	685
+GSK J1|10	301
+GSK J1|100	225
+GSK J1|1000	241
+GSK J1|10000	246
+GSK-LSD1 2HCl|10	234
+GSK-LSD1 2HCl|100	235
+GSK-LSD1 2HCl|1000	235
+GSK-LSD1 2HCl|10000	258
+GSK1070916|10	146
+GSK1070916|100	166
+GSK1070916|1000	138
+GSK1070916|10000	137
+Gandotinib (LY2784544)|10	217
+Gandotinib (LY2784544)|100	268
+Gandotinib (LY2784544)|1000	216
+Gandotinib (LY2784544)|10000	172
+Givinostat (ITF2357)|10	205
+Givinostat (ITF2357)|100	213
+Givinostat (ITF2357)|1000	219
+Givinostat (ITF2357)|10000	148
+Glesatinib?(MGCD265)|10	245
+Glesatinib?(MGCD265)|100	225
+Glesatinib?(MGCD265)|1000	257
+Glesatinib?(MGCD265)|10000	180
+Hesperadin|10	364
+Hesperadin|100	366
+Hesperadin|1000	396
+Hesperadin|10000	373
+INO-1001 (3-Aminobenzamide)|10	179
+INO-1001 (3-Aminobenzamide)|100	217
+INO-1001 (3-Aminobenzamide)|1000	219
+INO-1001 (3-Aminobenzamide)|10000	219
+IOX2|10	260
+IOX2|100	235
+IOX2|1000	209
+IOX2|10000	287
+ITSA-1 (ITSA1)|10	631
+ITSA-1 (ITSA1)|100	670
+ITSA-1 (ITSA1)|1000	643
+ITSA-1 (ITSA1)|10000	669
+Iniparib (BSI-201)|10	762
+Iniparib (BSI-201)|100	785
+Iniparib (BSI-201)|1000	855
+Iniparib (BSI-201)|10000	721
+Ivosidenib (AG-120)|10	249
+Ivosidenib (AG-120)|100	251
+Ivosidenib (AG-120)|1000	128
+Ivosidenib (AG-120)|10000	146
+JNJ-26854165 (Serdemetan)|10	247
+JNJ-26854165 (Serdemetan)|100	231
+JNJ-26854165 (Serdemetan)|1000	234
+JNJ-26854165 (Serdemetan)|10000	225
+JNJ-7706621|10	757
+JNJ-7706621|100	691
+JNJ-7706621|1000	512
+JNJ-7706621|10000	183
+KW-2449|10	240
+KW-2449|100	239
+KW-2449|1000	167
+KW-2449|10000	119
+Ki16425|10	224
+Ki16425|100	213
+Ki16425|1000	234
+Ki16425|10000	230
+Ki8751|10	310
+Ki8751|100	243
+Ki8751|1000	232
+Ki8751|10000	263
+Lapatinib (GW-572016) Ditosylate|10	279
+Lapatinib (GW-572016) Ditosylate|100	270
+Lapatinib (GW-572016) Ditosylate|1000	238
+Lapatinib (GW-572016) Ditosylate|10000	134
+Lenalidomide (CC-5013)|10	242
+Lenalidomide (CC-5013)|100	250
+Lenalidomide (CC-5013)|1000	228
+Lenalidomide (CC-5013)|10000	175
+Linifanib (ABT-869)|10	221
+Linifanib (ABT-869)|100	241
+Linifanib (ABT-869)|1000	240
+Linifanib (ABT-869)|10000	235
+Lomustine |10	243
+Lomustine |100	215
+Lomustine |1000	270
+Lomustine |10000	216
+Luminespib (AUY-922, NVP-AUY922)|10	250
+Luminespib (AUY-922, NVP-AUY922)|100	164
+Luminespib (AUY-922, NVP-AUY922)|1000	151
+Luminespib (AUY-922, NVP-AUY922)|10000	199
+M344|10	252
+M344|100	218
+M344|1000	225
+M344|10000	165
+MC1568|10	753
+MC1568|100	695
+MC1568|1000	778
+MC1568|10000	753
+MK-0752|10	284
+MK-0752|100	253
+MK-0752|1000	244
+MK-0752|10000	260
+MK-5108 (VX-689)|10	225
+MK-5108 (VX-689)|100	233
+MK-5108 (VX-689)|1000	238
+MK-5108 (VX-689)|10000	140
+MLN8054|10	544
+MLN8054|100	417
+MLN8054|1000	334
+MLN8054|10000	350
+Maraviroc|10	257
+Maraviroc|100	215
+Maraviroc|1000	206
+Maraviroc|10000	273
+Meprednisone|10	243
+Meprednisone|100	232
+Meprednisone|1000	228
+Meprednisone|10000	236
+Mercaptopurine (6-MP)|10	260
+Mercaptopurine (6-MP)|100	319
+Mercaptopurine (6-MP)|1000	269
+Mercaptopurine (6-MP)|10000	159
+Mesna |10	235
+Mesna |100	224
+Mesna |1000	179
+Mesna |10000	244
+Mocetinostat (MGCD0103)|10	720
+Mocetinostat (MGCD0103)|100	741
+Mocetinostat (MGCD0103)|1000	676
+Mocetinostat (MGCD0103)|10000	199
+Momelotinib (CYT387)|10	268
+Momelotinib (CYT387)|100	257
+Momelotinib (CYT387)|1000	274
+Momelotinib (CYT387)|10000	151
+Motesanib Diphosphate (AMG-706)|10	229
+Motesanib Diphosphate (AMG-706)|100	253
+Motesanib Diphosphate (AMG-706)|1000	230
+Motesanib Diphosphate (AMG-706)|10000	264
+NVP-BSK805 2HCl|10	222
+NVP-BSK805 2HCl|100	261
+NVP-BSK805 2HCl|1000	246
+NVP-BSK805 2HCl|10000	228
+Navitoclax (ABT-263)|10	195
+Navitoclax (ABT-263)|100	257
+Navitoclax (ABT-263)|1000	289
+Navitoclax (ABT-263)|10000	139
+Nilotinib (AMN-107)|10	229
+Nilotinib (AMN-107)|100	221
+Nilotinib (AMN-107)|1000	250
+Nilotinib (AMN-107)|10000	214
+Nintedanib (BIBF 1120)|10	270
+Nintedanib (BIBF 1120)|100	282
+Nintedanib (BIBF 1120)|1000	270
+Nintedanib (BIBF 1120)|10000	191
+Obatoclax Mesylate (GX15-070)|10	294
+Obatoclax Mesylate (GX15-070)|100	249
+Obatoclax Mesylate (GX15-070)|1000	267
+Obatoclax Mesylate (GX15-070)|10000	198
+Ofloxacin|10	598
+Ofloxacin|100	643
+Ofloxacin|1000	590
+Ofloxacin|10000	654
+PCI-34051|10	656
+PCI-34051|100	649
+PCI-34051|1000	630
+PCI-34051|10000	604
+PD173074|10	240
+PD173074|100	253
+PD173074|1000	227
+PD173074|10000	235
+PD98059|10	235
+PD98059|100	258
+PD98059|1000	223
+PD98059|10000	255
+PF-3845|10	248
+PF-3845|100	256
+PF-3845|1000	224
+PF-3845|10000	233
+PF-573228|10	193
+PF-573228|100	255
+PF-573228|1000	221
+PF-573228|10000	174
+PFI-1 (PF-6405761)|10	738
+PFI-1 (PF-6405761)|100	745
+PFI-1 (PF-6405761)|1000	807
+PFI-1 (PF-6405761)|10000	654
+PHA-680632|10	699
+PHA-680632|100	573
+PHA-680632|1000	411
+PHA-680632|10000	381
+PJ34|10	237
+PJ34|100	212
+PJ34|1000	224
+PJ34|10000	213
+Panobinostat (LBH589)|10	585
+Panobinostat (LBH589)|100	259
+Panobinostat (LBH589)|1000	157
+Panobinostat (LBH589)|10000	154
+Patupilone (EPO906, Epothilone B)|10	111
+Patupilone (EPO906, Epothilone B)|100	86
+Patupilone (EPO906, Epothilone B)|1000	195
+Patupilone (EPO906, Epothilone B)|10000	197
+Pelitinib (EKB-569)|10	244
+Pelitinib (EKB-569)|100	220
+Pelitinib (EKB-569)|1000	201
+Pelitinib (EKB-569)|10000	175
+Pirarubicin|10	228
+Pirarubicin|100	237
+Pirarubicin|1000	135
+Pirarubicin|10000	131
+Pracinostat (SB939)|10	622
+Pracinostat (SB939)|100	557
+Pracinostat (SB939)|1000	456
+Pracinostat (SB939)|10000	154
+Prednisone |10	238
+Prednisone |100	243
+Prednisone |1000	241
+Prednisone |10000	227
+Quercetin|10	241
+Quercetin|100	254
+Quercetin|1000	223
+Quercetin|10000	250
+Quisinostat (JNJ-26481585) 2HCl|10	354
+Quisinostat (JNJ-26481585) 2HCl|100	270
+Quisinostat (JNJ-26481585) 2HCl|1000	130
+Quisinostat (JNJ-26481585) 2HCl|10000	126
+RG108|10	232
+RG108|100	240
+RG108|1000	284
+RG108|10000	278
+Raltitrexed|10	236
+Raltitrexed|100	225
+Raltitrexed|1000	144
+Raltitrexed|10000	203
+Ramelteon|10	246
+Ramelteon|100	316
+Ramelteon|1000	279
+Ramelteon|10000	217
+Regorafenib (BAY 73-4506)|10	265
+Regorafenib (BAY 73-4506)|100	268
+Regorafenib (BAY 73-4506)|1000	236
+Regorafenib (BAY 73-4506)|10000	129
+Resminostat|10	220
+Resminostat|100	231
+Resminostat|1000	211
+Resminostat|10000	178
+Resveratrol|10	766
+Resveratrol|100	716
+Resveratrol|1000	830
+Resveratrol|10000	747
+Rigosertib (ON-01910)|10	280
+Rigosertib (ON-01910)|100	228
+Rigosertib (ON-01910)|1000	96
+Rigosertib (ON-01910)|10000	58
+Roscovitine (Seliciclib,CYC202)|10	245
+Roscovitine (Seliciclib,CYC202)|100	220
+Roscovitine (Seliciclib,CYC202)|1000	220
+Roscovitine (Seliciclib,CYC202)|10000	216
+Roxadustat (FG-4592)|10	717
+Roxadustat (FG-4592)|100	798
+Roxadustat (FG-4592)|1000	785
+Roxadustat (FG-4592)|10000	645
+Rucaparib (AG-014699,PF-01367338) phosphate|10	683
+Rucaparib (AG-014699,PF-01367338) phosphate|100	682
+Rucaparib (AG-014699,PF-01367338) phosphate|1000	704
+Rucaparib (AG-014699,PF-01367338) phosphate|10000	539
+Ruxolitinib (INCB018424)|10	762
+Ruxolitinib (INCB018424)|100	727
+Ruxolitinib (INCB018424)|1000	859
+Ruxolitinib (INCB018424)|10000	703
+S-Ruxolitinib (INCB018424)|10	260
+S-Ruxolitinib (INCB018424)|100	259
+S-Ruxolitinib (INCB018424)|1000	263
+S-Ruxolitinib (INCB018424)|10000	304
+S3I-201|10	226
+S3I-201|100	230
+S3I-201|1000	222
+S3I-201|10000	232
+SB431542|10	239
+SB431542|100	211
+SB431542|1000	204
+SB431542|10000	262
+SGI-1776 free base|10	247
+SGI-1776 free base|100	239
+SGI-1776 free base|1000	236
+SGI-1776 free base|10000	192
+SL-327|10	247
+SL-327|100	194
+SL-327|1000	197
+SL-327|10000	216
+SNS-314|10	155
+SNS-314|100	149
+SNS-314|1000	124
+SNS-314|10000	158
+SRT1720 HCl|10	217
+SRT1720 HCl|100	254
+SRT1720 HCl|1000	236
+SRT1720 HCl|10000	210
+SRT2104 (GSK2245840)|10	637
+SRT2104 (GSK2245840)|100	671
+SRT2104 (GSK2245840)|1000	628
+SRT2104 (GSK2245840)|10000	676
+SRT3025 HCl|10	705
+SRT3025 HCl|100	719
+SRT3025 HCl|1000	680
+SRT3025 HCl|10000	697
+Selisistat (EX 527)|10	704
+Selisistat (EX 527)|100	648
+Selisistat (EX 527)|1000	779
+Selisistat (EX 527)|10000	789
+Sirtinol|10	242
+Sirtinol|100	248
+Sirtinol|1000	223
+Sirtinol|10000	260
+Sodium Phenylbutyrate|10	278
+Sodium Phenylbutyrate|100	237
+Sodium Phenylbutyrate|1000	260
+Sodium Phenylbutyrate|10000	281
+Sorafenib Tosylate|10	277
+Sorafenib Tosylate|100	232
+Sorafenib Tosylate|1000	222
+Sorafenib Tosylate|10000	126
+Streptozotocin (STZ)|10	254
+Streptozotocin (STZ)|100	224
+Streptozotocin (STZ)|1000	248
+Streptozotocin (STZ)|10000	204
+TAK-901|10	218
+TAK-901|100	165
+TAK-901|1000	147
+TAK-901|10000	123
+TG101209|10	212
+TG101209|100	300
+TG101209|1000	205
+TG101209|10000	141
+TGX-221|10	268
+TGX-221|100	230
+TGX-221|1000	213
+TGX-221|10000	230
+TMP195|10	717
+TMP195|100	679
+TMP195|1000	848
+TMP195|10000	734
+Tacedinaline (CI994)|10	236
+Tacedinaline (CI994)|100	255
+Tacedinaline (CI994)|1000	226
+Tacedinaline (CI994)|10000	238
+Tanespimycin (17-AAG)|10	223
+Tanespimycin (17-AAG)|100	193
+Tanespimycin (17-AAG)|1000	138
+Tanespimycin (17-AAG)|10000	103
+Tazemetostat (EPZ-6438)|10	744
+Tazemetostat (EPZ-6438)|100	723
+Tazemetostat (EPZ-6438)|1000	666
+Tazemetostat (EPZ-6438)|10000	640
+Temsirolimus (CCI-779, NSC 683864)|10	188
+Temsirolimus (CCI-779, NSC 683864)|100	131
+Temsirolimus (CCI-779, NSC 683864)|1000	205
+Temsirolimus (CCI-779, NSC 683864)|10000	177
+Thalidomide|10	289
+Thalidomide|100	225
+Thalidomide|1000	193
+Thalidomide|10000	216
+Thiotepa|10	271
+Thiotepa|100	241
+Thiotepa|1000	199
+Thiotepa|10000	184
+Tie2 kinase inhibitor|10	235
+Tie2 kinase inhibitor|100	227
+Tie2 kinase inhibitor|1000	214
+Tie2 kinase inhibitor|10000	284
+Tofacitinib (CP-690550) Citrate|10	236
+Tofacitinib (CP-690550) Citrate|100	208
+Tofacitinib (CP-690550) Citrate|1000	236
+Tofacitinib (CP-690550) Citrate|10000	245
+Toremifene Citrate|10	230
+Toremifene Citrate|100	227
+Toremifene Citrate|1000	213
+Toremifene Citrate|10000	72
+Tozasertib (VX-680, MK-0457)|10	688
+Tozasertib (VX-680, MK-0457)|100	337
+Tozasertib (VX-680, MK-0457)|1000	412
+Tozasertib (VX-680, MK-0457)|10000	398
+Trametinib (GSK1120212)|10	165
+Trametinib (GSK1120212)|100	175
+Trametinib (GSK1120212)|1000	209
+Trametinib (GSK1120212)|10000	171
+Tranylcypromine (2-PCPA) HCl|10	311
+Tranylcypromine (2-PCPA) HCl|100	249
+Tranylcypromine (2-PCPA) HCl|1000	221
+Tranylcypromine (2-PCPA) HCl|10000	271
+Triamcinolone Acetonide|10	230
+Triamcinolone Acetonide|100	231
+Triamcinolone Acetonide|1000	215
+Triamcinolone Acetonide|10000	226
+Trichostatin A (TSA)|10	271
+Trichostatin A (TSA)|100	227
+Trichostatin A (TSA)|1000	215
+Trichostatin A (TSA)|10000	170
+Tubastatin A HCl|10	262
+Tubastatin A HCl|100	266
+Tubastatin A HCl|1000	242
+Tubastatin A HCl|10000	268
+Tucidinostat (Chidamide)|10	659
+Tucidinostat (Chidamide)|100	601
+Tucidinostat (Chidamide)|1000	744
+Tucidinostat (Chidamide)|10000	614
+UNC0379|10	274
+UNC0379|100	252
+UNC0379|1000	264
+UNC0379|10000	169
+UNC0631|10	242
+UNC0631|100	248
+UNC0631|1000	238
+UNC0631|10000	236
+UNC1999|10	745
+UNC1999|100	748
+UNC1999|1000	838
+UNC1999|10000	646
+Valproic acid sodium salt (Sodium valproate)|10	255
+Valproic acid sodium salt (Sodium valproate)|100	221
+Valproic acid sodium salt (Sodium valproate)|1000	247
+Valproic acid sodium salt (Sodium valproate)|10000	285
+Vandetanib (ZD6474)|10	254
+Vandetanib (ZD6474)|100	230
+Vandetanib (ZD6474)|1000	250
+Vandetanib (ZD6474)|10000	188
+Veliparib (ABT-888)|10	230
+Veliparib (ABT-888)|100	230
+Veliparib (ABT-888)|1000	232
+Veliparib (ABT-888)|10000	247
+WHI-P154|10	261
+WHI-P154|100	277
+WHI-P154|1000	267
+WHI-P154|10000	233
+WP1066|10	264
+WP1066|100	287
+WP1066|1000	250
+WP1066|10000	254
+XAV-939|10	231
+XAV-939|100	229
+XAV-939|1000	278
+XAV-939|10000	196
+YM155 (Sepantronium Bromide)|10	82
+YM155 (Sepantronium Bromide)|100	73
+ZM 447439|10	682
+ZM 447439|100	722
+ZM 447439|1000	433
+ZM 447439|10000	358
+Zileuton|10	288
+Zileuton|100	256
+Zileuton|1000	275
+Zileuton|10000	217

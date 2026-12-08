@@ -13,3 +13,4 @@ orion/
 __pycache__/
 *.pyc
 .DS_Store
+docs/manuscript/pilot/commsbio/

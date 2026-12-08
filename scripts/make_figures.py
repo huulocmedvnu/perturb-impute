@@ -21,6 +21,10 @@ def style(fig, w, h, l=60, b=60, t=40, r=20):
     for a in fig.layout.annotations:
         if a.text and len(a.text) > 2 and a.text[1:3] == "  ": a.font = dict(family="Arial", size=14, color=BLACK); a.x = a.x; a.xanchor = "center"
     return fig
+import plotly.io as pio
+pio.kaleido.scope.mathjax = None  # no MathJax loading box in exported PDFs
+
+
 def save(fig, name): fig.write_image(F + name + ".png", scale=4); fig.write_image(F + name + ".pdf")
 def resp_pairs(pre, panels):
     R = pd.read_csv(O + pre + ".perts.tsv.gz", sep="\t"); R["key"] = R.fold.astype(str) + ":" + R.pert

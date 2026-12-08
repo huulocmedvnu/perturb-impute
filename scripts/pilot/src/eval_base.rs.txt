@@ -1,0 +1,143 @@
+//! Transfer, pilot learning curves and adaptive references.
+use anyhow::Result;
+use faer::{linalg::matmul::matmul, Accum, Mat, MatRef, Par, Side, prelude::Solve};
+use rayon::prelude::*;
+use std::collections::{HashMap, HashSet};
+use std::io::Write;
+
+pub struct Prof { pub perts: Vec<String>, pub genes: Vec<String>, pub layers: Vec<Vec<f32>> }
+pub fn col0(f: &str) -> Result<Vec<String>> { Ok(std::fs::read_to_string(f)?.lines().skip(1).map(|l| l.split('\t').next().unwrap().to_string()).collect()) }
+pub fn load(pre: &str, zf: &str) -> Result<Prof> {
+    let perts = col0(&format!("{pre}.meta.tsv"))?; let genes = col0(&format!("{pre}.genes.tsv"))?; let raw = std::fs::read(zf)?;
+    let x: Vec<f32> = raw.chunks_exact(4).map(|b| f32::from_le_bytes([b[0], b[1], b[2], b[3]])).collect(); let n = perts.len() * genes.len();
+    let mut layers: Vec<Vec<f32>> = x.chunks(n).map(|c| c.to_vec()).collect(); if layers.len() == 3 { layers.remove(0); }
+    Ok(Prof { perts, genes, layers })
+}
+pub fn mul(a: MatRef<f64>, b: MatRef<f64>, par: Par) -> Mat<f64> { let mut c = Mat::zeros(a.nrows(), b.ncols()); matmul(c.as_mut(), Accum::Replace, a, b, 1.0, par); c }
+fn pick(c: &Mat<f64>, r: &[usize], k: &[usize]) -> Mat<f64> { Mat::from_fn(r.len(), k.len(), |i, j| c[(r[i], k[j])]) }
+fn rows(a: &Mat<f64>, r: &[usize]) -> Mat<f64> { Mat::from_fn(r.len(), a.ncols(), |i, j| a[(r[i], j)]) }
+fn cols(a: &Mat<f64>, k: &[usize]) -> Mat<f64> { Mat::from_fn(a.nrows(), k.len(), |i, j| a[(i, k[j])]) }
+fn ridge(c: &Mat<f64>, s: &[usize], u: &[usize], alpha: f64) -> Mat<f64> {
+    let mut k = pick(c, s, s); let tr = (0..s.len()).map(|i| k[(i, i)]).sum::<f64>() / s.len() as f64; for i in 0..s.len() { k[(i, i)] += alpha * tr; }
+    k.llt(Side::Lower).unwrap().solve(pick(c, s, u))
+}
+pub fn corr_rows(a: &Mat<f64>, b: &Mat<f64>) -> Vec<f64> {
+    let g = a.ncols() as f64;
+    (0..a.nrows()).map(|i| { let (mut sa, mut sb, mut saa, mut sbb, mut sab) = (0., 0., 0., 0., 0.); for j in 0..a.ncols() { let (x, y) = (a[(i, j)], b[(i, j)]); sa += x; sb += y; saa += x * x; sbb += y * y; sab += x * y; } let d = ((saa - sa * sa / g) * (sbb - sb * sb / g)).sqrt(); if d > 0. { (sab - sa * sb / g) / d } else { 0. } }).collect()
+}
+pub fn med(v: &[f64]) -> f64 { let mut v: Vec<f64> = v.iter().copied().filter(|x| x.is_finite()).collect(); if v.is_empty() { return f64::NAN; } v.sort_by(|a, b| a.total_cmp(b)); let n = v.len(); if n % 2 == 1 { v[n / 2] } else { 0.5 * (v[n / 2 - 1] + v[n / 2]) } }
+/// top-k eigenvectors by subspace iteration (columns, descending)
+pub fn topk(c: &Mat<f64>, k: usize, par: Par) -> Mat<f64> {
+    let n = c.nrows(); let m = (k + 20).min(n); let mut st = 7u64; let mut q = Mat::from_fn(n, m, |_, _| { (sm(&mut st) as f64 / u64::MAX as f64) - 0.5 });
+    for _ in 0..25 { q = mul(c.as_ref(), q.as_ref(), par); q = q.qr().compute_thin_Q(); }
+    let b = mul(q.transpose(), mul(c.as_ref(), q.as_ref(), par).as_ref(), par); let e = b.self_adjoint_eigen(Side::Lower).unwrap(); let u = e.U();
+    let mut w: Vec<(f64, usize)> = (0..m).map(|i| (e.S()[i], i)).collect(); w.sort_by(|a, b| b.0.total_cmp(&a.0));
+    let r = Mat::from_fn(m, k.min(m), |i, j| u[(i, w[j].1)]); mul(q.as_ref(), r.as_ref(), par)
+}
+pub fn sm(s: &mut u64) -> u64 { *s = s.wrapping_add(0x9E3779B97F4A7C15); let mut z = *s; z = (z ^ (z >> 30)).wrapping_mul(0xBF58476D1CE4E5B9); z = (z ^ (z >> 27)).wrapping_mul(0x94D049BB133111EB); z ^ (z >> 31) }
+fn shuffle<T>(v: &mut [T], s: &mut u64) { for i in (1..v.len()).rev() { let j = (sm(s) % (i as u64 + 1)) as usize; v.swap(i, j); } }
+/// greedy MMSE on signal covariance (C - I), unit noise
+pub fn greedy(c: &Mat<f64>, k: usize) -> Vec<usize> {
+    let n = c.nrows(); let mut r: Vec<f64> = vec![0.; n * n]; r.par_chunks_mut(n).enumerate().for_each(|(i, row)| for j in 0..n { row[j] = c[(i, j)] - if i == j { 1. } else { 0. }; });
+    let mut s = vec![]; let mut used = vec![false; n];
+    for _ in 0..k {
+        let g: Vec<f64> = r.par_chunks(n).enumerate().map(|(i, row)| if used[i] { -1. } else { row.iter().map(|x| x * x).sum::<f64>() / (row[i].max(1e-9) + 1.) }).collect();
+        let b = (0..n).max_by(|&a, &b| g[a].total_cmp(&g[b])).unwrap(); used[b] = true; s.push(b);
+        let v: Vec<f64> = r[b * n..(b + 1) * n].to_vec(); let d = v[b].max(1e-9) + 1.;
+        r.par_chunks_mut(n).enumerate().for_each(|(i, row)| { let f = v[i] / d; for j in 0..n { row[j] -= f * v[j]; } });
+    } s
+}
+fn gram(a: &Mat<f64>, par: Par) -> Mat<f64> { let mut g = mul(a.transpose(), a.as_ref(), par); let n = a.nrows() as f64; let m = g.ncols(); for j in 0..m { for i in 0..m { g[(i, j)] /= n; } } g }
+/// signal covariance scaled to unit total signal, plus identity weighted by the same factor is left to the ridge term
+fn mix(ck: &Mat<f64>, cp: &Mat<f64>, l: f64, par_rows: bool) -> Mat<f64> {
+    let _ = par_rows; let n = ck.nrows(); let tk = (0..n).map(|i| ck[(i, i)] - 1.).sum::<f64>().max(1e-9); let tp = (0..n).map(|i| cp[(i, i)] - 1.).sum::<f64>().max(1e-9);
+    let f = tp / tk; // K562 signal rescaled to the signal size of the target
+    Mat::from_fn(n, n, |i, j| { let e = if i == j { 1. } else { 0. }; l * f * (ck[(i, j)] - e) + (1. - l) * (cp[(i, j)] - e) + e })
+}
+fn resid(y: &Mat<f64>, q: &Mat<f64>) -> Mat<f64> { let t = mul(y.as_ref(), q.as_ref(), Par::Seq); let b = mul(t.as_ref(), q.transpose(), Par::Seq); y - b }
+/// DE calls: direct call count per perturbation
+fn de(a: &Mat<f64>, b: &Mat<f64>, y: &Mat<f64>) -> (usize, usize, usize, usize) {
+    let (mut tot, mut hit, mut opp, mut calls) = (0, 0, 0, 0);
+    for i in 0..a.nrows() { let g = a.ncols(); let n = (0..g).filter(|&j| a[(i, j)].abs() > 4.).count(); tot += (0..g).filter(|&j| b[(i, j)].abs() > 4.).count(); if n == 0 { continue; }
+        let mut ix: Vec<usize> = (0..g).collect(); if n < g { ix.select_nth_unstable_by(n - 1, |&p, &q| y[(i, q)].abs().total_cmp(&y[(i, p)].abs())); }
+        for &j in &ix[..n] { let same = y[(i, j)] * b[(i, j)] > 0.; if !same { opp += 1; } else if b[(i, j)].abs() > 4. { hit += 1; } } calls += n; }
+    (tot, hit, opp, calls)
+}
+const LAM: [f64; 6] = [0., 0.1, 0.3, 0.5, 0.7, 0.9]; const ALP: [f64; 4] = [0.1, 0.3, 1., 3.];
+#[allow(clippy::too_many_arguments)]
+pub fn target(name: &str, t: &Prof, rg: &[String], ck0: &Mat<f64>, panel: &[String], l1000: &[String], reps: usize, par: Par, dir: &str, maxp: usize) -> Result<()> {
+    let t0 = std::time::Instant::now();
+    let gi: HashMap<&str, usize> = t.genes.iter().enumerate().map(|(i, g)| (g.as_str(), i)).collect();
+    let rc: Vec<usize> = (0..rg.len()).filter(|&j| gi.contains_key(rg[j].as_str())).collect(); let g: Vec<&str> = rc.iter().map(|&j| rg[j].as_str()).collect(); let ng = g.len();
+    let mut st = 11u64; let mut sel: Vec<usize> = (0..t.perts.len()).collect(); if sel.len() > maxp { shuffle(&mut sel, &mut st); sel.truncate(maxp); sel.sort(); }
+    let lay = |k: usize| Mat::from_fn(sel.len(), ng, |i, j| t.layers[k][sel[i] * t.genes.len() + gi[g[j]]] as f64); let (a, b) = (lay(0), lay(1));
+    let perts: Vec<&str> = sel.iter().map(|&i| t.perts[i].as_str()).collect(); let n = perts.len();
+    let ck = pick(ck0, &rc, &rc); let pos: HashMap<&str, usize> = g.iter().enumerate().map(|(i, x)| (*x, i)).collect();
+    let sk: Vec<usize> = panel.iter().filter_map(|x| pos.get(x.as_str()).copied()).collect(); let lm: Vec<usize> = l1000.iter().filter_map(|x| pos.get(x.as_str()).copied()).collect();
+    // evaluation genes are fixed for a target: genes outside the K562 panel
+    let inp: HashSet<usize> = sk.iter().copied().collect(); let u: Vec<usize> = (0..ng).filter(|j| !inp.contains(j)).collect();
+    let ca = gram(&a, par); let vt = topk(&ca, 10, par); let qg = { let m = Mat::from_fn(u.len(), 10, |i, j| vt[(u[i], j)]); m.qr().compute_thin_Q() };
+    let (au, bu) = (cols(&a, &u), cols(&b, &u)); let (ra, rb) = (resid(&au, &qg), resid(&bu, &qg)); let half = corr_rows(&au, &bu); let second = corr_rows(&ra, &rb);
+    let resp: Vec<bool> = half.iter().map(|&r| r >= 0.2).collect(); let nresp = resp.iter().filter(|&&x| x).count();
+    // screen-level alignment statistics that need the panel alone (input half)
+    let vk = topk(&pick(&ck, &sk, &sk), 160, par); let ap = cols(&a, &sk); let pj = mul(ap.as_ref(), vk.as_ref(), par);
+    let oor: Vec<f64> = (0..n).map(|i| { let s: f64 = (0..sk.len()).map(|j| ap[(i, j)].powi(2)).sum(); let p: f64 = (0..vk.ncols()).map(|j| pj[(i, j)].powi(2)).sum(); 1. - p / s }).collect();
+    let ckn = pick(&ck, &sk, &sk); let cpn = gram(&ap, par); let (mut xy, mut xx, mut yy) = (0., 0., 0.); for i in 0..sk.len() { for j in 0..i { let (x, y) = (ckn[(i, j)], cpn[(i, j)]); xy += x * y; xx += x * x; yy += y * y; } } let align = xy / (xx * yy).sqrt();
+    let tok = |p: &str| -> Vec<String> { if name == "K562_CRISPRa" { p.split('_').filter(|x| *x != "control").map(String::from).collect() } else { vec![p.split('|').next().unwrap().to_string()] } };
+    let mut f = std::fs::File::create(format!("{dir}/{name}.curve.tsv"))?; writeln!(f, "screen\trep\tn_pilot\tmethod\tlambda\talpha\tn_test\tn_resp\tspec_r\tsecond_r\tratio\ttotal_r\trecall\topp\twin_vs_k562\tp_vs_k562")?;
+    let mut f2 = std::fs::File::create(format!("{dir}/{name}.newpanel.tsv"))?;
+    let mut fp = std::fs::File::create(format!("{dir}/{name}.perts.tsv"))?; writeln!(fp, "rep\tn_pilot\tmethod\tpert\tspec_r\tsecond_r")?;
+    for rep in 0..reps {
+        let mut s = 100 + rep as u64; let mut gs: Vec<String> = perts.iter().flat_map(|p| tok(p)).collect::<HashSet<_>>().into_iter().collect(); gs.sort(); shuffle(&mut gs, &mut s);
+        let tg: HashSet<String> = gs[..(gs.len() * 3 / 10).max(1)].iter().cloned().collect();
+        let test: Vec<usize> = (0..n).filter(|&i| tok(perts[i]).iter().all(|x| tg.contains(x))).collect(); let mut pool: Vec<usize> = (0..n).filter(|&i| tok(perts[i]).iter().all(|x| !tg.contains(x))).collect();
+        shuffle(&mut pool, &mut s);
+        let te: Vec<usize> = test.iter().copied().filter(|&i| resp[i]).collect(); if te.len() < 5 { writeln!(f, "{name}\t{rep}\t-1\tunderpowered\t\t\t{}\t{}\t\t\t\t\t\t\t\t", test.len(), te.len())?; continue; }
+        let (xa, xb, xr) = (rows(&au, &test), rows(&bu, &test), rows(&rb, &te)); let at = rows(&a, &test); let teu: Vec<usize> = te.iter().map(|i| test.iter().position(|x| x == i).unwrap()).collect(); let sec: Vec<f64> = te.iter().map(|&i| second[i]).collect();
+        let base: Option<Vec<f64>>;
+        let mut emit = |np: usize, m: &str, l: f64, al: f64, y: &Mat<f64>, base: Option<&Vec<f64>>| -> Result<Vec<f64>> {
+            let yr = resid(&rows(y, &teu), &qg); let sp = corr_rows(&yr, &xr); let tr = corr_rows(&rows(y, &teu), &rows(&bu, &te)); let (tot, hit, opp, calls) = de(&xa, &xb, y); let rat: Vec<f64> = sp.iter().zip(&sec).map(|(x, y)| x / y).collect();
+            let (w, p) = base.map_or((f64::NAN, f64::NAN), |b| { let d: Vec<f64> = sp.iter().zip(b).map(|(x, y)| x - y).collect(); (d.iter().filter(|x| **x > 0.).count() as f64 / d.len() as f64, wilcoxon(&d)) });
+            writeln!(f, "{name}\t{rep}\t{np}\t{m}\t{l}\t{al}\t{}\t{}\t{:.4}\t{:.4}\t{:.4}\t{:.4}\t{:.4}\t{:.4}\t{w:.3}\t{p:.3e}", test.len(), te.len(), med(&sp), med(&sec), med(&rat), med(&tr), hit as f64 / tot.max(1) as f64, opp as f64 / calls.max(1) as f64)?;
+            for (k, &i) in te.iter().enumerate() { writeln!(fp, "{rep}\t{np}\t{m}\t{}\t{:.5}\t{:.5}", perts[i], sp[k], sec[k])?; }
+            Ok(sp) };
+        let imp = |c: &Mat<f64>, sp: &[usize], al: f64, x: &Mat<f64>| -> Mat<f64> { mul(cols(x, sp).as_ref(), ridge(c, sp, &u, al).as_ref(), Par::Seq) };
+        // evaluation is restricted to genes outside the K562 panel; a panel gene of another panel is predicted from its own measurement only through the ridge map
+        base = Some(emit(0, "k562", 1., 1., &imp(&ck, &sk, 1., &at), None)?); emit(0, "direct", 0., 0., &xa, base.as_ref())?;
+        let lsub: Vec<usize> = lm.iter().copied().take(sk.len()).collect(); let _ = emit(0, "k562_L1000", 1., 1., &imp(&ck, &lsub, 1., &at), base.as_ref())?;
+        let mut sizes: Vec<usize> = [25, 50, 100, 200, 400, 800, 1600].into_iter().filter(|&x| x < pool.len()).collect(); sizes.push(pool.len());
+        for np in sizes {
+            let pl = &pool[..np]; let pa = rows(&a, pl); let pb = rows(&b, pl); let full = Mat::from_fn(np, ng, |i, j| (pa[(i, j)] + pb[(i, j)]) / 2f64.sqrt());
+            let cp = gram(&full, par);
+            // lambda and alpha from five-fold cross-validation inside the pilot: half 0 panel -> half 1 of held-out pilot perturbations
+            let pu = cols(&pb, &u); let folds: Vec<usize> = { let mut k: Vec<String> = pl.iter().map(|&i| tok(perts[i])[0].clone()).collect::<HashSet<_>>().into_iter().collect(); k.sort(); let m: HashMap<String, usize> = k.into_iter().enumerate().map(|(i, x)| (x, i % 5)).collect(); pl.iter().map(|&i| m[&tok(perts[i])[0]]).collect() };
+            let mut score = vec![0f64; LAM.len() * ALP.len() + 1]; let mut cnt = 0.;
+            for fd in 0..5 { let tr: Vec<usize> = (0..np).filter(|&i| folds[i] != fd).collect(); let ho: Vec<usize> = (0..np).filter(|&i| folds[i] == fd).collect(); if tr.len() < 5 || ho.is_empty() { continue; }
+                let cf = gram(&rows(&full, &tr), par); let (hx, hy) = (rows(&pa, &ho), rows(&pu, &ho)); cnt += ho.len() as f64;
+                let sc: Vec<f64> = (0..LAM.len() * ALP.len() + 1).into_par_iter().map(|q| { let y = if q == LAM.len() * ALP.len() { imp(&ck, &sk, 1., &hx) } else { let l = LAM[q / ALP.len()]; let c = mixsub(&ck, &cf, l, &sk, &u); mul(cols(&hx, &sk).as_ref(), solve_sub(&c, ALP[q % ALP.len()]).as_ref(), Par::Seq) }; corr_rows(&resid(&y, &qg), &resid(&hy, &qg)).iter().sum::<f64>() }).collect();
+                for q in 0..score.len() { score[q] += sc[q]; } }
+            let _ = cnt; let best = (0..score.len()).max_by(|&x, &y| score[x].total_cmp(&score[y])).unwrap(); let bl0 = (0..ALP.len()).max_by(|&x, &y| score[x].total_cmp(&score[y])).unwrap();
+            let pr = |l: f64, al: f64| { let c = mixsub(&ck, &cp, l, &sk, &u); mul(cols(&at, &sk).as_ref(), solve_sub(&c, al).as_ref(), Par::Seq) };
+            emit(np, "pilot_only", 0., ALP[bl0], &pr(0., ALP[bl0]), base.as_ref())?;
+            let (bl, ba, y) = if best == score.len() - 1 { (1., 1., imp(&ck, &sk, 1., &at)) } else { let (l, al) = (LAM[best / ALP.len()], ALP[best % ALP.len()]); (l, al, pr(l, al)) };
+            emit(np, "adaptive", bl, ba, &y, base.as_ref())?;
+            // re-chosen panel on the adaptive covariance, scored on the same genes minus nothing: its own genes in the evaluation set are imputed leave-one-out like any other gene by the ridge map
+            if np == 100 || np == pool.len() { let c = mix(&ck, &cp, bl.min(0.9), true); let sn = greedy(&c, sk.len()); let nov: Vec<usize> = sn.iter().copied().filter(|j| !inp.contains(j)).collect(); let un: Vec<usize> = u.iter().copied().filter(|j| !sn.contains(j)).collect();
+                let q2 = { let m = Mat::from_fn(un.len(), 10, |i, j| vt[(un[i], j)]); m.qr().compute_thin_Q() }; let tt = resid(&rows(&cols(&b, &un), &te), &q2);
+                let f1 = |sp: &[usize], c: &Mat<f64>, al: f64| { let y = mul(cols(&rows(&a, &te), sp).as_ref(), ridge(c, sp, &un, al).as_ref(), Par::Seq); corr_rows(&resid(&y, &q2), &tt) };
+                let (x1, x2, x3) = (f1(&sn, &c, ba), f1(&sk, &c, ba), f1(&sk, &ck, 1.)); let d: Vec<f64> = x1.iter().zip(&x2).map(|(a, b)| a - b).collect();
+                writeln!(f2, "{name}\t{rep}\t{np}\tnewpanel_common\t{bl}\t{ba}\t{}\t{}\t{:.4}\t{:.4}\t{:.4}\t{}\t\t\t{:.3}\t{:.3e}", test.len(), te.len(), med(&x1), med(&x2), med(&x3), nov.len(), d.iter().filter(|x| **x > 0.).count() as f64 / d.len() as f64, wilcoxon(&d))?; }
+        }
+        eprintln!("{name} rep {rep} done {:.0}s", t0.elapsed().as_secs_f64());
+    }
+    std::fs::write(format!("{dir}/{name}.screen.tsv"), format!("screen\tperts\tgenes\tpanel\tresp\tmed_half\tmed_second\toor\talign\n{name}\t{n}\t{ng}\t{}\t{nresp}\t{:.4}\t{:.4}\t{:.4}\t{align:.4}\n", sk.len(), med(&half), med(&second), med(&oor)))?;
+    Ok(())
+}
+fn mixsub(ck: &Mat<f64>, cp: &Mat<f64>, l: f64, s: &[usize], u: &[usize]) -> (Mat<f64>, Mat<f64>) {
+    let n = ck.nrows(); let tk = (0..n).map(|i| ck[(i, i)] - 1.).sum::<f64>().max(1e-9); let tp = (0..n).map(|i| cp[(i, i)] - 1.).sum::<f64>().max(1e-9); let f = l * tp / tk;
+    let e = |i: usize, j: usize| { let d = if i == j { 1. } else { 0. }; f * (ck[(i, j)] - d) + (1. - l) * (cp[(i, j)] - d) + d };
+    (Mat::from_fn(s.len(), s.len(), |i, j| e(s[i], s[j])), Mat::from_fn(s.len(), u.len(), |i, j| e(s[i], u[j])))
+}
+fn solve_sub(c: &(Mat<f64>, Mat<f64>), al: f64) -> Mat<f64> { let mut k = c.0.clone(); let n = k.nrows(); let tr = (0..n).map(|i| k[(i, i)]).sum::<f64>() / n as f64; for i in 0..n { k[(i, i)] += al * tr; } k.llt(Side::Lower).unwrap().solve(&c.1) }
+pub fn wilcoxon(d: &[f64]) -> f64 { let mut v: Vec<f64> = d.iter().copied().filter(|x| *x != 0.).collect(); let n = v.len() as f64; if n < 5. { return f64::NAN; } v.sort_by(|a, b| a.abs().total_cmp(&b.abs())); let w: f64 = v.iter().enumerate().filter(|(_, x)| **x > 0.).map(|(i, _)| i as f64 + 1.).sum(); let m = n * (n + 1.) / 4.; let s = (n * (n + 1.) * (2. * n + 1.) / 24.).sqrt(); let z = ((w - m).abs() - 0.5).max(0.) / s; erfc(z / 2f64.sqrt()) }
+fn erfc(x: f64) -> f64 { let t = 1. / (1. + 0.5 * x); t * (-x * x - 1.26551223 + t * (1.00002368 + t * (0.37409196 + t * (0.09678418 + t * (-0.18628806 + t * (0.27886807 + t * (-1.13520398 + t * (1.48851587 + t * (-0.82215223 + t * 0.17087277))))))))).exp() }

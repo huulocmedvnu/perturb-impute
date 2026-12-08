@@ -8,6 +8,10 @@ A targeted readout (hybridisation capture, targeted Perturb-seq, probe panels, M
 
 The repository holds the command-line tool, the analysis pipeline of the manuscript "Imputing transcriptome-wide CRISPR perturbation responses from small gene panels", the released panels and models, and the source data behind every figure.
 
+## Calibration-set design study
+
+`scripts/pilot/` holds the code, pipeline and documentation of the manuscript "Predicting transcriptome-wide responses to genetic and chemical perturbations from a small gene panel" (`scripts/pilot/README.md`), and `source_data/pilot_design/` its result tables and gene set libraries. `make pilot-paper` recomputes every number, table and figure of that manuscript from these tables into `output/pilot/`.
+
 ## Quick start for reviewers
 
 ```sh
@@ -178,4 +182,4 @@ The usage of every pipeline subcommand is documented at the top of `src/main.rs`
 
 Code, the K562 models and the panels chosen on the K562 atlas: MIT (`LICENSE`). Panels and models derived from X-Atlas/Orion (`panels/xatlas/`, `models/xatlas/`): CC BY-NC-SA 4.0, the license of these data (`models/xatlas/README.md`).
 
-Tran THL, Nguyen TV. Imputing transcriptome-wide CRISPR perturbation responses from small gene panels. Manuscript submitted. See `CITATION.cff`.
+Tran THL, Nguyen TV, Le TV, Nguyen CK, Duong-Tran D. Predicting transcriptome-wide responses to genetic and chemical perturbations from a small gene panel. bioRxiv. 2026. https://doi.org/10.64898/2026.12.01.770668. See `CITATION.cff`.

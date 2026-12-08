@@ -1,0 +1,481 @@
+screen	rep	n_pilot	selection	model	base	lambda	alpha	rowweight	n_resp	pilot_resp	spec_r	ratio	p_vs_first	win_vs_first	calls	conf_opp	opp	all_calls	all_conf_opp	all_opp
+RPE1	0	25	random	atlas_k562	K562	1	0.1	0	467	18	0.0671	0.4616	NaN	NaN						
+RPE1	0	25	random	pilot_only	K562	0	1	0	467	18	0.0314	0.1949	NaN	NaN						
+RPE1	0	25	random	k562_pilot	K562	0.9	0.3	0	467	18	0.0843	0.5793	NaN	NaN	2829113	0.0836	0.3424	2829113	0.0783	0.3358
+RPE1	0	25	random	k562_pilot_rw	K562	0.9	0.3	0	467	18	0.0843	0.5793	NaN	0.000						
+RPE1	0	25	random	average_pilot	average	0.9	0.1	0	467	18	0.1141	0.7685	1.10e-66	0.893						
+RPE1	0	25	random	multi	average	0.9	0.1	0	467	18	0.1141	0.7685	1.10e-66	0.893	2960914	0.0766	0.3440	2960914	0.0710	0.3378
+RPE1	0	25	random	multi_rw	average	0.9	0.1	0	467	18	0.1141	0.7685	1.10e-66	0.893						
+RPE1	0	25	random	multi_atlas_only	average	1	0.1	0	467	18	0.0949	0.6637	1.53e-12	0.638						
+RPE1	0	25	k562_strength	atlas_k562	K562	1	0.3	0	467	22	0.0662	0.4437	5.32e-41	0.238						
+RPE1	0	25	k562_strength	pilot_only	K562	0	1	0	467	22	0.0300	0.2137	4.63e-34	0.257						
+RPE1	0	25	k562_strength	k562_pilot	K562	0.9	0.3	0	467	22	0.0955	0.6422	2.53e-12	0.621	3469027	0.0927	0.3626	3469027	0.0910	0.3590
+RPE1	0	25	k562_strength	k562_pilot_rw	K562	0.9	0.3	0	467	22	0.0955	0.6422	2.53e-12	0.621						
+RPE1	0	25	k562_strength	average_pilot	average	0.9	0.1	0	467	22	0.1250	0.8378	6.99e-63	0.880						
+RPE1	0	25	k562_strength	multi	average	0.9	0.1	0	467	22	0.1250	0.8378	6.99e-63	0.880	3670192	0.0864	0.3657	3670192	0.0853	0.3632
+RPE1	0	25	k562_strength	multi_rw	average	0.9	0.1	0	467	22	0.1250	0.8378	6.99e-63	0.880						
+RPE1	0	25	k562_strength	multi_atlas_only	average	1	0.1	0	467	22	0.0949	0.6637	1.53e-12	0.638						
+RPE1	0	25	panel_strength	atlas_k562	K562	1	0.1	0	467	25	0.0671	0.4616	2.60e-42	0.253						
+RPE1	0	25	panel_strength	pilot_only	K562	0	0.1	0	467	25	0.0197	0.1132	2.00e-43	0.191						
+RPE1	0	25	panel_strength	k562_pilot	K562	0.7	0.1	0	467	25	0.0961	0.6042	2.88e-1	0.505	3801214	0.0944	0.3791	3801214	0.0940	0.3786
+RPE1	0	25	panel_strength	k562_pilot_rw	K562	0.7	0.1	1	467	25	0.0950	0.6009	3.38e-1	0.499						
+RPE1	0	25	panel_strength	average_pilot	average	0.9	0.1	0	467	25	0.1244	0.7744	1.36e-41	0.758						
+RPE1	0	25	panel_strength	multi	average	0.9	0.1	0	467	25	0.1244	0.7744	1.36e-41	0.758	3817623	0.0895	0.3709	3817623	0.0891	0.3705
+RPE1	0	25	panel_strength	multi_rw	average	0.9	0.1	1	467	25	0.1258	0.7725	8.82e-42	0.758						
+RPE1	0	25	panel_strength	multi_atlas_only	average	1	0.1	0	467	25	0.0949	0.6637	1.53e-12	0.638						
+RPE1	0	25	panel_diverse	atlas_k562	K562	1	0.1	0	467	24	0.0671	0.4616	2.60e-42	0.253						
+RPE1	0	25	panel_diverse	pilot_only	K562	0	0.1	0	467	24	0.0452	0.2556	1.07e-19	0.317						
+RPE1	0	25	panel_diverse	k562_pilot	K562	0.9	0.1	0	467	24	0.1064	0.6587	1.22e-15	0.651	1721654	0.0362	0.2697	1721654	0.0344	0.2674
+RPE1	0	25	panel_diverse	k562_pilot_rw	K562	0.9	0.1	1	467	24	0.1081	0.6676	1.95e-17	0.649						
+RPE1	0	25	panel_diverse	average_pilot	average	0.9	0.1	0	467	24	0.1348	0.8391	2.01e-54	0.833						
+RPE1	0	25	panel_diverse	multi	average	0.9	0.1	0	467	24	0.1348	0.8391	2.01e-54	0.833	3299957	0.0714	0.3482	3299957	0.0710	0.3476
+RPE1	0	25	panel_diverse	multi_rw	average	0.9	0.1	1	467	24	0.1359	0.8453	6.97e-56	0.842						
+RPE1	0	25	panel_diverse	multi_atlas_only	average	1	0.1	0	467	24	0.0949	0.6637	1.53e-12	0.638						
+RPE1	0	50	random	atlas_k562	K562	1	0.1	0	467	36	0.0671	0.4616	NaN	NaN						
+RPE1	0	50	random	pilot_only	K562	0	1	0	467	36	0.0473	0.3476	NaN	NaN						
+RPE1	0	50	random	k562_pilot	K562	0.9	0.3	0	467	36	0.0950	0.6725	NaN	NaN	2380108	0.0625	0.3128	2380108	0.0589	0.3069
+RPE1	0	50	random	k562_pilot_rw	K562	0.9	0.3	0	467	36	0.0950	0.6725	NaN	0.000						
+RPE1	0	50	random	average_pilot	average	0.9	0.1	0	467	36	0.1229	0.8388	1.31e-64	0.863						
+RPE1	0	50	random	multi	average	0.9	0.1	0	467	36	0.1229	0.8388	1.31e-64	0.863	2536548	0.0586	0.3182	2536548	0.0551	0.3129
+RPE1	0	50	random	multi_rw	average	0.9	0.1	0	467	36	0.1229	0.8388	1.31e-64	0.863						
+RPE1	0	50	random	multi_atlas_only	average	1	0.1	0	467	36	0.0949	0.6637	4.11e-1	0.501						
+RPE1	0	50	k562_strength	atlas_k562	K562	1	0.1	0	467	46	0.0671	0.4616	1.35e-59	0.148						
+RPE1	0	50	k562_strength	pilot_only	K562	0	1	0	467	46	0.0437	0.3269	3.48e-29	0.298						
+RPE1	0	50	k562_strength	k562_pilot	K562	0.7	0.3	0	467	46	0.1042	0.7097	6.61e-4	0.546	3480110	0.0916	0.3592	3480110	0.0902	0.3567
+RPE1	0	50	k562_strength	k562_pilot_rw	K562	0.7	0.3	0	467	46	0.1042	0.7097	6.61e-4	0.546						
+RPE1	0	50	k562_strength	average_pilot	average	0.9	0.1	0	467	46	0.1326	0.8802	3.65e-56	0.831						
+RPE1	0	50	k562_strength	multi	average	0.9	0.1	0	467	46	0.1326	0.8802	3.65e-56	0.831	3748582	0.0861	0.3655	3748582	0.0854	0.3642
+RPE1	0	50	k562_strength	multi_rw	average	0.9	0.1	0	467	46	0.1326	0.8802	3.65e-56	0.831						
+RPE1	0	50	k562_strength	multi_atlas_only	average	1	0.1	0	467	46	0.0949	0.6637	4.11e-1	0.501						
+RPE1	0	50	panel_strength	atlas_k562	K562	1	0.1	0	467	50	0.0671	0.4616	1.35e-59	0.148						
+RPE1	0	50	panel_strength	pilot_only	K562	0	0.3	0	467	50	0.0428	0.2216	1.59e-28	0.238						
+RPE1	0	50	panel_strength	k562_pilot	K562	0.5	0.1	0	467	50	0.1169	0.6577	2.75e-1	0.454	3830966	0.0874	0.3753	3830966	0.0874	0.3752
+RPE1	0	50	panel_strength	k562_pilot_rw	K562	0.5	0.1	0	467	50	0.1169	0.6577	2.75e-1	0.454						
+RPE1	0	50	panel_strength	average_pilot	average	0.7	0.1	0	467	50	0.1353	0.8414	3.25e-27	0.696						
+RPE1	0	50	panel_strength	multi	average	0.7	0.1	0	467	50	0.1353	0.8414	3.25e-27	0.696	3836485	0.0848	0.3691	3836485	0.0849	0.3690
+RPE1	0	50	panel_strength	multi_rw	average	0.7	0.1	0	467	50	0.1353	0.8414	3.25e-27	0.696						
+RPE1	0	50	panel_strength	multi_atlas_only	average	1	0.1	0	467	50	0.0949	0.6637	4.11e-1	0.501						
+RPE1	0	50	panel_diverse	atlas_k562	K562	1	0.1	0	467	49	0.0671	0.4616	1.35e-59	0.148						
+RPE1	0	50	panel_diverse	pilot_only	K562	0	0.1	0	467	49	0.0884	0.5252	2.65e-3	0.445						
+RPE1	0	50	panel_diverse	k562_pilot	K562	0.7	0.1	0	467	49	0.1277	0.7834	4.50e-28	0.707	2787787	0.0591	0.3255	2787787	0.0584	0.3244
+RPE1	0	50	panel_diverse	k562_pilot_rw	K562	0.7	0.1	0	467	49	0.1277	0.7834	4.50e-28	0.707						
+RPE1	0	50	panel_diverse	average_pilot	average	0.9	0.1	0	467	49	0.1444	0.9007	1.50e-51	0.803						
+RPE1	0	50	panel_diverse	multi	average	0.9	0.1	0	467	49	0.1444	0.9007	1.50e-51	0.803	3840119	0.0812	0.3657	3840119	0.0812	0.3657
+RPE1	0	50	panel_diverse	multi_rw	average	0.9	0.1	0	467	49	0.1444	0.9007	1.50e-51	0.803						
+RPE1	0	50	panel_diverse	multi_atlas_only	average	1	0.1	0	467	49	0.0949	0.6637	4.11e-1	0.501						
+RPE1	0	100	random	atlas_k562	K562	1	0.1	0	467	71	0.0671	0.4616	NaN	NaN						
+RPE1	0	100	random	pilot_only	K562	0	1	0	467	71	0.0746	0.5522	NaN	NaN						
+RPE1	0	100	random	k562_pilot	K562	0.7	0.3	0	467	71	0.1116	0.8143	NaN	NaN	2792812	0.0703	0.3282	2792812	0.0682	0.3257
+RPE1	0	100	random	k562_pilot_rw	K562	0.7	0.3	0	467	71	0.1116	0.8143	NaN	0.000						
+RPE1	0	100	random	average_pilot	average	0.9	0.1	0	467	71	0.1377	0.9178	7.30e-47	0.771						
+RPE1	0	100	random	multi	average	0.9	0.1	0	467	71	0.1377	0.9178	7.30e-47	0.771	2925429	0.0643	0.3311	2925429	0.0622	0.3291
+RPE1	0	100	random	multi_rw	average	0.9	0.1	0	467	71	0.1377	0.9178	7.30e-47	0.771						
+RPE1	0	100	random	multi_atlas_only	average	1	0.1	0	467	71	0.0949	0.6637	1.86e-8	0.358						
+RPE1	0	100	k562_strength	atlas_k562	K562	1	0.1	0	467	90	0.0671	0.4616	2.79e-58	0.161						
+RPE1	0	100	k562_strength	pilot_only	K562	0	0.3	0	467	90	0.0805	0.5184	2.70e-22	0.340						
+RPE1	0	100	k562_strength	k562_pilot	K562	0.7	0.3	0	467	90	0.1213	0.7997	1.14e-6	0.610	3352879	0.0802	0.3483	3352879	0.0797	0.3474
+RPE1	0	100	k562_strength	k562_pilot_rw	K562	0.7	0.3	0	467	90	0.1213	0.7997	1.14e-6	0.610						
+RPE1	0	100	k562_strength	average_pilot	average	0.7	0.1	0	467	90	0.1415	0.9415	7.52e-46	0.794						
+RPE1	0	100	k562_strength	multi	average	0.7	0.1	0	467	90	0.1415	0.9415	7.52e-46	0.794	3437701	0.0776	0.3518	3437701	0.0770	0.3510
+RPE1	0	100	k562_strength	multi_rw	average	0.7	0.1	0	467	90	0.1415	0.9415	7.52e-46	0.794						
+RPE1	0	100	k562_strength	multi_atlas_only	average	1	0.1	0	467	90	0.0949	0.6637	1.86e-8	0.358						
+RPE1	0	100	panel_strength	atlas_k562	K562	1	0.1	0	467	98	0.0671	0.4616	2.79e-58	0.161						
+RPE1	0	100	panel_strength	pilot_only	K562	0	0.3	0	467	98	0.0919	0.5280	6.50e-12	0.334						
+RPE1	0	100	panel_strength	k562_pilot	K562	0.5	0.1	0	467	98	0.1362	0.8248	4.66e-5	0.537	3839572	0.0834	0.3667	3839572	0.0835	0.3667
+RPE1	0	100	panel_strength	k562_pilot_rw	K562	0.5	0.1	0	467	98	0.1362	0.8248	4.66e-5	0.537						
+RPE1	0	100	panel_strength	average_pilot	average	0.7	0.1	0	467	98	0.1522	0.9464	1.07e-32	0.711						
+RPE1	0	100	panel_strength	multi	average	0.7	0.1	0	467	98	0.1522	0.9464	1.07e-32	0.711	3842411	0.0801	0.3645	3842411	0.0801	0.3645
+RPE1	0	100	panel_strength	multi_rw	average	0.7	0.1	0	467	98	0.1522	0.9464	1.07e-32	0.711						
+RPE1	0	100	panel_strength	multi_atlas_only	average	1	0.1	0	467	98	0.0949	0.6637	1.86e-8	0.358						
+RPE1	0	100	panel_diverse	atlas_k562	K562	1	0.1	0	467	96	0.0671	0.4616	2.79e-58	0.161						
+RPE1	0	100	panel_diverse	pilot_only	K562	0	0.3	0	467	96	0.1241	0.7775	8.91e-1	0.458						
+RPE1	0	100	panel_diverse	k562_pilot	K562	0.7	0.1	0	467	96	0.1422	0.8971	2.30e-17	0.632	3266031	0.0675	0.3439	3266031	0.0670	0.3436
+RPE1	0	100	panel_diverse	k562_pilot_rw	K562	0.7	0.1	0	467	96	0.1422	0.8971	2.30e-17	0.632						
+RPE1	0	100	panel_diverse	average_pilot	average	0.9	0.1	0	467	96	0.1520	0.9608	1.41e-32	0.722						
+RPE1	0	100	panel_diverse	multi	average	0.9	0.1	0	467	96	0.1520	0.9608	1.41e-32	0.722	3843283	0.0795	0.3644	3843283	0.0795	0.3644
+RPE1	0	100	panel_diverse	multi_rw	average	0.9	0.1	1	467	96	0.1530	0.9680	3.19e-36	0.730						
+RPE1	0	100	panel_diverse	multi_atlas_only	average	1	0.1	0	467	96	0.0949	0.6637	1.86e-8	0.358						
+RPE1	0	200	random	atlas_k562	K562	1	0.1	0	467	133	0.0671	0.4616	NaN	NaN						
+RPE1	0	200	random	pilot_only	K562	0	1	0	467	133	0.1052	0.7108	NaN	NaN						
+RPE1	0	200	random	k562_pilot	K562	0.7	0.3	0	467	133	0.1356	0.9183	NaN	NaN	2673449	0.0589	0.3157	2673449	0.0576	0.3139
+RPE1	0	200	random	k562_pilot_rw	K562	0.7	0.3	0	467	133	0.1356	0.9183	NaN	0.000						
+RPE1	0	200	random	average_pilot	average	0.7	0.3	0	467	133	0.1519	1.0026	3.70e-48	0.805						
+RPE1	0	200	random	multi	average	0.7	0.3	0	467	133	0.1519	1.0026	3.70e-48	0.805	2752708	0.0565	0.3178	2752708	0.0550	0.3162
+RPE1	0	200	random	multi_rw	average	0.7	0.3	0	467	133	0.1519	1.0026	3.70e-48	0.805						
+RPE1	0	200	random	multi_atlas_only	average	1	0.1	0	467	133	0.0949	0.6637	7.79e-30	0.246						
+RPE1	0	200	k562_strength	atlas_k562	K562	1	0.1	0	467	178	0.0671	0.4616	2.63e-69	0.081						
+RPE1	0	200	k562_strength	pilot_only	K562	0	0.3	0	467	178	0.1097	0.7283	5.40e-13	0.370						
+RPE1	0	200	k562_strength	k562_pilot	K562	0.5	0.3	0	467	178	0.1396	0.9519	5.34e-3	0.552	3578484	0.0812	0.3533	3578484	0.0812	0.3530
+RPE1	0	200	k562_strength	k562_pilot_rw	K562	0.5	0.3	0	467	178	0.1396	0.9519	5.34e-3	0.552						
+RPE1	0	200	k562_strength	average_pilot	average	0.7	0.1	0	467	178	0.1550	1.0292	1.77e-36	0.758						
+RPE1	0	200	k562_strength	multi	average	0.7	0.1	0	467	178	0.1550	1.0292	1.77e-36	0.758	3703641	0.0793	0.3583	3703641	0.0791	0.3583
+RPE1	0	200	k562_strength	multi_rw	average	0.7	0.1	0	467	178	0.1550	1.0292	1.77e-36	0.758						
+RPE1	0	200	k562_strength	multi_atlas_only	average	1	0.1	0	467	178	0.0949	0.6637	7.79e-30	0.246						
+RPE1	0	200	panel_strength	atlas_k562	K562	1	0.1	0	467	192	0.0671	0.4616	2.63e-69	0.081						
+RPE1	0	200	panel_strength	pilot_only	K562	0	0.3	0	467	192	0.1322	0.9290	1.85e-1	0.473						
+RPE1	0	200	panel_strength	k562_pilot	K562	0.5	0.1	0	467	192	0.1561	1.0285	4.26e-16	0.642	3843038	0.0811	0.3629	3843038	0.0811	0.3629
+RPE1	0	200	panel_strength	k562_pilot_rw	K562	0.5	0.1	0	467	192	0.1561	1.0285	4.26e-16	0.642						
+RPE1	0	200	panel_strength	average_pilot	average	0.5	0.1	0	467	192	0.1668	1.1030	3.58e-45	0.777						
+RPE1	0	200	panel_strength	multi	average	0.5	0.1	0	467	192	0.1668	1.1030	3.58e-45	0.777	3843559	0.0790	0.3619	3843559	0.0790	0.3619
+RPE1	0	200	panel_strength	multi_rw	average	0.5	0.1	0	467	192	0.1668	1.1030	3.58e-45	0.777						
+RPE1	0	200	panel_strength	multi_atlas_only	average	1	0.1	0	467	192	0.0949	0.6637	7.79e-30	0.246						
+RPE1	0	200	panel_diverse	atlas_k562	K562	1	0.1	0	467	189	0.0671	0.4616	2.63e-69	0.081						
+RPE1	0	200	panel_diverse	pilot_only	K562	0	0.3	0	467	189	0.1538	0.9767	1.76e-3	0.546						
+RPE1	0	200	panel_diverse	k562_pilot	K562	0.5	0.1	0	467	189	0.1648	1.0345	6.23e-19	0.651	3842917	0.0785	0.3632	3842917	0.0785	0.3632
+RPE1	0	200	panel_diverse	k562_pilot_rw	K562	0.5	0.1	0	467	189	0.1648	1.0345	6.23e-19	0.651						
+RPE1	0	200	panel_diverse	average_pilot	average	0.7	0.1	0	467	189	0.1702	1.0908	1.65e-37	0.737						
+RPE1	0	200	panel_diverse	multi	average	0.7	0.1	0	467	189	0.1702	1.0908	1.65e-37	0.737	3844122	0.0761	0.3617	3844122	0.0761	0.3617
+RPE1	0	200	panel_diverse	multi_rw	average	0.7	0.1	0	467	189	0.1702	1.0908	1.65e-37	0.737						
+RPE1	0	200	panel_diverse	multi_atlas_only	average	1	0.1	0	467	189	0.0949	0.6637	7.79e-30	0.246						
+RPE1	0	400	random	atlas_k562	K562	1	0.1	0	467	259	0.0671	0.4616	NaN	NaN						
+RPE1	0	400	random	pilot_only	K562	0	1	0	467	259	0.1336	0.9134	NaN	NaN						
+RPE1	0	400	random	k562_pilot	K562	0.5	0.3	0	467	259	0.1561	1.0513	NaN	NaN	2675106	0.0555	0.3117	2675106	0.0544	0.3100
+RPE1	0	400	random	k562_pilot_rw	K562	0.5	0.3	0	467	259	0.1561	1.0513	NaN	0.000						
+RPE1	0	400	random	average_pilot	average	0.7	0.3	0	467	259	0.1692	1.1210	7.16e-21	0.668						
+RPE1	0	400	random	multi	average	0.7	0.3	0	467	259	0.1692	1.1210	7.16e-21	0.668	2781615	0.0541	0.3151	2781615	0.0530	0.3138
+RPE1	0	400	random	multi_rw	average	0.7	0.3	0	467	259	0.1692	1.1210	7.16e-21	0.668						
+RPE1	0	400	random	multi_atlas_only	average	1	0.1	0	467	259	0.0949	0.6637	2.01e-46	0.167						
+RPE1	0	400	k562_strength	atlas_k562	K562	1	0.1	0	467	347	0.0671	0.4616	2.29e-72	0.062						
+RPE1	0	400	k562_strength	pilot_only	K562	0	0.3	0	467	347	0.1478	1.0202	1.20e-1	0.463						
+RPE1	0	400	k562_strength	k562_pilot	K562	0.5	0.3	0	467	347	0.1619	1.1069	2.52e-13	0.660	3543244	0.0734	0.3480	3543244	0.0733	0.3479
+RPE1	0	400	k562_strength	k562_pilot_rw	K562	0.5	0.3	0	467	347	0.1619	1.1069	2.52e-13	0.660						
+RPE1	0	400	k562_strength	average_pilot	average	0.7	0.1	0	467	347	0.1705	1.1185	8.78e-22	0.687						
+RPE1	0	400	k562_strength	multi	average	0.7	0.1	0	467	347	0.1705	1.1185	8.78e-22	0.687	3658106	0.0742	0.3538	3658106	0.0739	0.3537
+RPE1	0	400	k562_strength	multi_rw	average	0.7	0.1	0	467	347	0.1705	1.1185	8.78e-22	0.687						
+RPE1	0	400	k562_strength	multi_atlas_only	average	1	0.1	0	467	347	0.0949	0.6637	2.01e-46	0.167						
+RPE1	0	400	panel_strength	atlas_k562	K562	1	0.1	0	467	376	0.0671	0.4616	2.29e-72	0.062						
+RPE1	0	400	panel_strength	pilot_only	K562	0	0.3	0	467	376	0.1641	1.1391	2.95e-5	0.572						
+RPE1	0	400	panel_strength	k562_pilot	K562	0.3	0.3	0	467	376	0.1768	1.1901	2.21e-25	0.704	3844177	0.0773	0.3581	3844177	0.0773	0.3581
+RPE1	0	400	panel_strength	k562_pilot_rw	K562	0.3	0.3	0	467	376	0.1768	1.1901	2.21e-25	0.704						
+RPE1	0	400	panel_strength	average_pilot	average	0.5	0.1	0	467	376	0.1814	1.2009	5.91e-37	0.745						
+RPE1	0	400	panel_strength	multi	average	0.5	0.1	0	467	376	0.1814	1.2009	5.91e-37	0.745	3844245	0.0764	0.3600	3844245	0.0764	0.3600
+RPE1	0	400	panel_strength	multi_rw	average	0.5	0.1	0	467	376	0.1814	1.2009	5.91e-37	0.745						
+RPE1	0	400	panel_strength	multi_atlas_only	average	1	0.1	0	467	376	0.0949	0.6637	2.01e-46	0.167						
+RPE1	0	400	panel_diverse	atlas_k562	K562	1	0.1	0	467	368	0.0671	0.4616	2.29e-72	0.062						
+RPE1	0	400	panel_diverse	pilot_only	K562	0	0.3	0	467	368	0.1741	1.1075	5.13e-6	0.578						
+RPE1	0	400	panel_diverse	k562_pilot	K562	0.5	0.3	0	467	368	0.1777	1.1535	1.74e-18	0.640	3844257	0.0746	0.3580	3844257	0.0746	0.3580
+RPE1	0	400	panel_diverse	k562_pilot_rw	K562	0.5	0.3	0	467	368	0.1777	1.1535	1.74e-18	0.640						
+RPE1	0	400	panel_diverse	average_pilot	average	0.7	0.1	0	467	368	0.1811	1.1594	2.38e-21	0.666						
+RPE1	0	400	panel_diverse	multi	average	0.7	0.1	0	467	368	0.1811	1.1594	2.38e-21	0.666	3844003	0.0740	0.3599	3844003	0.0740	0.3599
+RPE1	0	400	panel_diverse	multi_rw	average	0.7	0.1	0	467	368	0.1811	1.1594	2.38e-21	0.666						
+RPE1	0	400	panel_diverse	multi_atlas_only	average	1	0.1	0	467	368	0.0949	0.6637	2.01e-46	0.167						
+RPE1	1	25	random	atlas_k562	K562	1	0.3	0	424	19	0.0566	0.4184	NaN	NaN						
+RPE1	1	25	random	pilot_only	K562	0	0.1	0	424	19	0.0192	0.1228	NaN	NaN						
+RPE1	1	25	random	k562_pilot	K562	0.9	0.3	0	424	19	0.0711	0.5363	NaN	NaN	2436057	0.0773	0.3384	2436057	0.0715	0.3289
+RPE1	1	25	random	k562_pilot_rw	K562	0.9	0.3	0	424	19	0.0711	0.5363	NaN	0.000						
+RPE1	1	25	random	average_pilot	average	0.9	0.1	0	424	19	0.0993	0.7147	1.13e-55	0.847						
+RPE1	1	25	random	multi	average	0.9	0.1	0	424	19	0.0993	0.7147	1.13e-55	0.847	2581344	0.0688	0.3404	2581344	0.0618	0.3313
+RPE1	1	25	random	multi_rw	average	0.9	0.1	0	424	19	0.0993	0.7147	1.13e-55	0.847						
+RPE1	1	25	random	multi_atlas_only	average	1	0.1	0	424	19	0.0808	0.5948	1.19e-12	0.653						
+RPE1	1	25	k562_strength	atlas_k562	K562	1	0.3	0	424	23	0.0566	0.4184	3.35e-21	0.309						
+RPE1	1	25	k562_strength	pilot_only	K562	0	0.3	0	424	23	0.0250	0.2397	2.57e-27	0.257						
+RPE1	1	25	k562_strength	k562_pilot	K562	0.7	0.1	0	424	23	0.0777	0.5926	1.46e-10	0.637	2576543	0.0757	0.3380	2576543	0.0735	0.3326
+RPE1	1	25	k562_strength	k562_pilot_rw	K562	0.7	0.1	0	424	23	0.0777	0.5926	1.46e-10	0.637						
+RPE1	1	25	k562_strength	average_pilot	average	0.9	0.1	0	424	23	0.1046	0.7565	1.38e-41	0.776						
+RPE1	1	25	k562_strength	multi	average	0.9	0.1	0	424	23	0.1046	0.7565	1.38e-41	0.776	3167405	0.0772	0.3564	3167405	0.0751	0.3536
+RPE1	1	25	k562_strength	multi_rw	average	0.9	0.1	0	424	23	0.1046	0.7565	1.38e-41	0.776						
+RPE1	1	25	k562_strength	multi_atlas_only	average	1	0.1	0	424	23	0.0808	0.5948	1.19e-12	0.653						
+RPE1	1	25	panel_strength	atlas_k562	K562	1	0.1	0	424	25	0.0579	0.4219	6.95e-21	0.304						
+RPE1	1	25	panel_strength	pilot_only	K562	0	0.1	0	424	25	0.0225	0.1567	3.79e-22	0.262						
+RPE1	1	25	panel_strength	k562_pilot	K562	0.9	0.1	0	424	25	0.0797	0.5697	9.32e-7	0.592	3287459	0.0815	0.3680	3287459	0.0805	0.3670
+RPE1	1	25	panel_strength	k562_pilot_rw	K562	0.9	0.1	1	424	25	0.0795	0.5762	5.17e-7	0.590						
+RPE1	1	25	panel_strength	average_pilot	average	0.9	0.1	0	424	25	0.1080	0.7451	1.85e-37	0.757						
+RPE1	1	25	panel_strength	multi	average	0.9	0.1	0	424	25	0.1080	0.7451	1.85e-37	0.757	3625386	0.0844	0.3706	3625386	0.0845	0.3703
+RPE1	1	25	panel_strength	multi_rw	average	0.9	0.1	1	424	25	0.1079	0.7497	7.34e-38	0.762						
+RPE1	1	25	panel_strength	multi_atlas_only	average	1	0.1	0	424	25	0.0808	0.5948	1.19e-12	0.653						
+RPE1	1	25	panel_diverse	atlas_k562	K562	1	0.3	0	424	24	0.0566	0.4184	3.35e-21	0.309						
+RPE1	1	25	panel_diverse	pilot_only	K562	0	0.1	0	424	24	0.0243	0.1858	5.78e-27	0.245						
+RPE1	1	25	panel_diverse	k562_pilot	K562	0.9	0.1	0	424	24	0.0789	0.5641	9.53e-7	0.583	1340928	0.0291	0.2448	1340928	0.0264	0.2417
+RPE1	1	25	panel_diverse	k562_pilot_rw	K562	0.9	0.1	0	424	24	0.0789	0.5641	9.53e-7	0.583						
+RPE1	1	25	panel_diverse	average_pilot	average	0.9	0.1	0	424	24	0.1091	0.7464	4.92e-38	0.755						
+RPE1	1	25	panel_diverse	multi	average	0.9	0.1	0	424	24	0.1091	0.7464	4.92e-38	0.755	2399620	0.0510	0.3149	2399620	0.0498	0.3132
+RPE1	1	25	panel_diverse	multi_rw	average	0.9	0.1	0	424	24	0.1091	0.7464	4.92e-38	0.755						
+RPE1	1	25	panel_diverse	multi_atlas_only	average	1	0.1	0	424	24	0.0808	0.5948	1.19e-12	0.653						
+RPE1	1	50	random	atlas_k562	K562	1	0.3	0	424	35	0.0566	0.4184	NaN	NaN						
+RPE1	1	50	random	pilot_only	K562	0	0.3	0	424	35	0.0381	0.2655	NaN	NaN						
+RPE1	1	50	random	k562_pilot	K562	0.9	0.3	0	424	35	0.0784	0.6226	NaN	NaN	2513701	0.0717	0.3315	2513701	0.0678	0.3261
+RPE1	1	50	random	k562_pilot_rw	K562	0.9	0.3	1	424	35	0.0788	0.6207	1.04e-7	0.382						
+RPE1	1	50	random	average_pilot	average	0.9	0.1	0	424	35	0.1090	0.7699	4.77e-54	0.835						
+RPE1	1	50	random	multi	average	0.9	0.1	0	424	35	0.1090	0.7699	4.77e-54	0.835	2605247	0.0641	0.3319	2605247	0.0594	0.3268
+RPE1	1	50	random	multi_rw	average	0.9	0.1	0	424	35	0.1090	0.7699	4.77e-54	0.835						
+RPE1	1	50	random	multi_atlas_only	average	1	0.1	0	424	35	0.0808	0.5948	1.71e-1	0.521						
+RPE1	1	50	k562_strength	atlas_k562	K562	1	0.3	0	424	46	0.0566	0.4184	4.96e-46	0.186						
+RPE1	1	50	k562_strength	pilot_only	K562	0	0.1	0	424	46	0.0464	0.3874	8.35e-19	0.323						
+RPE1	1	50	k562_strength	k562_pilot	K562	0.7	0.1	0	424	46	0.0878	0.6867	2.62e-6	0.587	2988671	0.0813	0.3513	2988671	0.0800	0.3492
+RPE1	1	50	k562_strength	k562_pilot_rw	K562	0.7	0.1	0	424	46	0.0878	0.6867	2.62e-6	0.587						
+RPE1	1	50	k562_strength	average_pilot	average	0.7	0.1	0	424	46	0.1134	0.8267	1.11e-38	0.783						
+RPE1	1	50	k562_strength	multi	average	0.7	0.1	0	424	46	0.1134	0.8267	1.11e-38	0.783	3405814	0.0806	0.3621	3405814	0.0795	0.3610
+RPE1	1	50	k562_strength	multi_rw	average	0.9	0.1	1	424	46	0.1147	0.8411	1.06e-41	0.797						
+RPE1	1	50	k562_strength	multi_atlas_only	average	1	0.1	0	424	46	0.0808	0.5948	1.71e-1	0.521						
+RPE1	1	50	panel_strength	atlas_k562	K562	1	0.1	0	424	50	0.0579	0.4219	5.68e-46	0.191						
+RPE1	1	50	panel_strength	pilot_only	K562	0	0.1	0	424	50	0.0504	0.2838	3.54e-13	0.323						
+RPE1	1	50	panel_strength	k562_pilot	K562	0.7	0.1	0	424	50	0.0921	0.6784	3.02e-3	0.531	3642582	0.0863	0.3717	3642582	0.0863	0.3716
+RPE1	1	50	panel_strength	k562_pilot_rw	K562	0.7	0.1	1	424	50	0.0928	0.6734	5.42e-3	0.517						
+RPE1	1	50	panel_strength	average_pilot	average	0.7	0.1	0	424	50	0.1171	0.8051	8.68e-27	0.712						
+RPE1	1	50	panel_strength	multi	average	0.7	0.1	0	424	50	0.1171	0.8051	8.68e-27	0.712	3646969	0.0826	0.3677	3646969	0.0826	0.3676
+RPE1	1	50	panel_strength	multi_rw	average	0.7	0.1	0	424	50	0.1171	0.8051	8.68e-27	0.712						
+RPE1	1	50	panel_strength	multi_atlas_only	average	1	0.1	0	424	50	0.0808	0.5948	1.71e-1	0.521						
+RPE1	1	50	panel_diverse	atlas_k562	K562	1	0.3	0	424	49	0.0566	0.4184	4.96e-46	0.186						
+RPE1	1	50	panel_diverse	pilot_only	K562	0	0.1	0	424	49	0.0746	0.5192	1.95e-2	0.422						
+RPE1	1	50	panel_diverse	k562_pilot	K562	0.9	0.1	0	424	49	0.0937	0.6916	3.94e-9	0.634	1750595	0.0352	0.2750	1750595	0.0332	0.2731
+RPE1	1	50	panel_diverse	k562_pilot_rw	K562	0.9	0.1	1	424	49	0.0942	0.6988	1.42e-11	0.649						
+RPE1	1	50	panel_diverse	average_pilot	average	0.9	0.1	0	424	49	0.1212	0.8383	7.66e-34	0.738						
+RPE1	1	50	panel_diverse	multi	average	0.9	0.1	0	424	49	0.1212	0.8383	7.66e-34	0.738	2878860	0.0599	0.3365	2878860	0.0595	0.3361
+RPE1	1	50	panel_diverse	multi_rw	average	0.9	0.1	0	424	49	0.1212	0.8383	7.66e-34	0.738						
+RPE1	1	50	panel_diverse	multi_atlas_only	average	1	0.1	0	424	49	0.0808	0.5948	1.71e-1	0.521						
+RPE1	1	100	random	atlas_k562	K562	1	0.3	0	424	66	0.0566	0.4184	NaN	NaN						
+RPE1	1	100	random	pilot_only	K562	0	1	0	424	66	0.0626	0.4500	NaN	NaN						
+RPE1	1	100	random	k562_pilot	K562	0.7	0.3	0	424	66	0.0939	0.7036	NaN	NaN	2118834	0.0545	0.3029	2118834	0.0513	0.2986
+RPE1	1	100	random	k562_pilot_rw	K562	0.7	0.3	0	424	66	0.0939	0.7036	NaN	0.000						
+RPE1	1	100	random	average_pilot	average	0.9	0.1	0	424	66	0.1166	0.8541	2.95e-42	0.764						
+RPE1	1	100	random	multi	average	0.9	0.1	0	424	66	0.1166	0.8541	2.95e-42	0.764	2361602	0.0522	0.3121	2361602	0.0495	0.3092
+RPE1	1	100	random	multi_rw	average	0.9	0.1	0	424	66	0.1166	0.8541	2.95e-42	0.764						
+RPE1	1	100	random	multi_atlas_only	average	1	0.1	0	424	66	0.0808	0.5948	7.25e-6	0.415						
+RPE1	1	100	k562_strength	atlas_k562	K562	1	0.1	0	424	91	0.0579	0.4219	5.25e-52	0.160						
+RPE1	1	100	k562_strength	pilot_only	K562	0	0.3	0	424	91	0.0771	0.5655	9.57e-9	0.389						
+RPE1	1	100	k562_strength	k562_pilot	K562	0.7	0.3	0	424	91	0.1061	0.7887	1.69e-6	0.587	3371918	0.0827	0.3589	3371918	0.0824	0.3583
+RPE1	1	100	k562_strength	k562_pilot_rw	K562	0.7	0.3	1	424	91	0.1049	0.8000	5.29e-7	0.590						
+RPE1	1	100	k562_strength	average_pilot	average	0.7	0.1	0	424	91	0.1277	0.9137	1.19e-34	0.755						
+RPE1	1	100	k562_strength	multi	average	0.7	0.1	0	424	91	0.1277	0.9137	1.19e-34	0.755	3506004	0.0800	0.3632	3506004	0.0798	0.3628
+RPE1	1	100	k562_strength	multi_rw	average	0.7	0.1	0	424	91	0.1277	0.9137	1.19e-34	0.755						
+RPE1	1	100	k562_strength	multi_atlas_only	average	1	0.1	0	424	91	0.0808	0.5948	7.25e-6	0.415						
+RPE1	1	100	panel_strength	atlas_k562	K562	1	0.1	0	424	97	0.0579	0.4219	5.25e-52	0.160						
+RPE1	1	100	panel_strength	pilot_only	K562	0	0.3	0	424	97	0.0849	0.5820	1.93e-2	0.406						
+RPE1	1	100	panel_strength	k562_pilot	K562	0.5	0.1	0	424	97	0.1142	0.8071	3.26e-10	0.604	3648320	0.0814	0.3680	3648320	0.0814	0.3680
+RPE1	1	100	panel_strength	k562_pilot_rw	K562	0.5	0.1	0	424	97	0.1142	0.8071	3.26e-10	0.604						
+RPE1	1	100	panel_strength	average_pilot	average	0.7	0.1	0	424	97	0.1337	0.9097	6.42e-28	0.717						
+RPE1	1	100	panel_strength	multi	average	0.7	0.1	0	424	97	0.1337	0.9097	6.42e-28	0.717	3651462	0.0780	0.3659	3651462	0.0779	0.3659
+RPE1	1	100	panel_strength	multi_rw	average	0.7	0.1	0	424	97	0.1337	0.9097	6.42e-28	0.717						
+RPE1	1	100	panel_strength	multi_atlas_only	average	1	0.1	0	424	97	0.0808	0.5948	7.25e-6	0.415						
+RPE1	1	100	panel_diverse	atlas_k562	K562	1	0.1	0	424	97	0.0579	0.4219	5.25e-52	0.160						
+RPE1	1	100	panel_diverse	pilot_only	K562	0	0.3	0	424	97	0.1100	0.7667	6.28e-4	0.550						
+RPE1	1	100	panel_diverse	k562_pilot	K562	0.7	0.1	0	424	97	0.1200	0.8702	1.02e-19	0.689	3036482	0.0645	0.3429	3036482	0.0642	0.3428
+RPE1	1	100	panel_diverse	k562_pilot_rw	K562	0.7	0.1	0	424	97	0.1200	0.8702	1.02e-19	0.689						
+RPE1	1	100	panel_diverse	average_pilot	average	0.9	0.1	0	424	97	0.1291	0.9049	7.22e-27	0.726						
+RPE1	1	100	panel_diverse	multi	average	0.9	0.1	0	424	97	0.1291	0.9049	7.22e-27	0.726	3651285	0.0769	0.3665	3651285	0.0769	0.3665
+RPE1	1	100	panel_diverse	multi_rw	average	0.9	0.1	1	424	97	0.1313	0.9018	5.86e-30	0.736						
+RPE1	1	100	panel_diverse	multi_atlas_only	average	1	0.1	0	424	97	0.0808	0.5948	7.25e-6	0.415						
+RPE1	1	200	random	atlas_k562	K562	1	0.1	0	424	126	0.0579	0.4219	NaN	NaN						
+RPE1	1	200	random	pilot_only	K562	0	1	0	424	126	0.0951	0.6802	NaN	NaN						
+RPE1	1	200	random	k562_pilot	K562	0.7	0.3	0	424	126	0.1153	0.8404	NaN	NaN	2353026	0.0513	0.3081	2353026	0.0499	0.3056
+RPE1	1	200	random	k562_pilot_rw	K562	0.7	0.3	0	424	126	0.1153	0.8404	NaN	0.000						
+RPE1	1	200	random	average_pilot	average	0.9	0.1	0	424	126	0.1269	0.9263	5.85e-20	0.679						
+RPE1	1	200	random	multi	average	0.9	0.1	0	424	126	0.1269	0.9263	5.85e-20	0.679	2476944	0.0507	0.3144	2476944	0.0490	0.3127
+RPE1	1	200	random	multi_rw	average	0.9	0.1	0	424	126	0.1269	0.9263	5.85e-20	0.679						
+RPE1	1	200	random	multi_atlas_only	average	1	0.1	0	424	126	0.0808	0.5948	3.31e-34	0.236						
+RPE1	1	200	k562_strength	atlas_k562	K562	1	0.1	0	424	180	0.0579	0.4219	1.83e-66	0.059						
+RPE1	1	200	k562_strength	pilot_only	K562	0	0.3	0	424	180	0.1041	0.7707	1.60e-4	0.439						
+RPE1	1	200	k562_strength	k562_pilot	K562	0.5	0.3	0	424	180	0.1209	0.9008	3.13e-3	0.568	3105990	0.0741	0.3451	3105990	0.0738	0.3447
+RPE1	1	200	k562_strength	k562_pilot_rw	K562	0.5	0.3	0	424	180	0.1209	0.9008	3.13e-3	0.568						
+RPE1	1	200	k562_strength	average_pilot	average	0.7	0.1	0	424	180	0.1374	0.9780	6.33e-23	0.698						
+RPE1	1	200	k562_strength	multi	average	0.7	0.1	0	424	180	0.1374	0.9780	6.33e-23	0.698	3277827	0.0722	0.3519	3277827	0.0719	0.3517
+RPE1	1	200	k562_strength	multi_rw	average	0.7	0.1	0	424	180	0.1374	0.9780	6.33e-23	0.698						
+RPE1	1	200	k562_strength	multi_atlas_only	average	1	0.1	0	424	180	0.0808	0.5948	3.31e-34	0.236						
+RPE1	1	200	panel_strength	atlas_k562	K562	1	0.1	0	424	194	0.0579	0.4219	1.83e-66	0.059						
+RPE1	1	200	panel_strength	pilot_only	K562	0	0.3	0	424	194	0.1352	0.9293	5.03e-5	0.575						
+RPE1	1	200	panel_strength	k562_pilot	K562	0.5	0.1	0	424	194	0.1401	1.0075	4.34e-22	0.698	3652485	0.0787	0.3648	3652485	0.0787	0.3648
+RPE1	1	200	panel_strength	k562_pilot_rw	K562	0.5	0.1	0	424	194	0.1401	1.0075	4.34e-22	0.698						
+RPE1	1	200	panel_strength	average_pilot	average	0.7	0.1	0	424	194	0.1491	1.1013	2.73e-35	0.759						
+RPE1	1	200	panel_strength	multi	average	0.7	0.1	0	424	194	0.1491	1.1013	2.73e-35	0.759	3653113	0.0753	0.3634	3653113	0.0753	0.3634
+RPE1	1	200	panel_strength	multi_rw	average	0.7	0.1	0	424	194	0.1491	1.1013	2.73e-35	0.759						
+RPE1	1	200	panel_strength	multi_atlas_only	average	1	0.1	0	424	194	0.0808	0.5948	3.31e-34	0.236						
+RPE1	1	200	panel_diverse	atlas_k562	K562	1	0.1	0	424	187	0.0579	0.4219	1.83e-66	0.059						
+RPE1	1	200	panel_diverse	pilot_only	K562	0	0.3	0	424	187	0.1349	0.9667	8.66e-9	0.608						
+RPE1	1	200	panel_diverse	k562_pilot	K562	0.7	0.1	0	424	187	0.1398	0.9877	3.34e-15	0.649	3435052	0.0711	0.3575	3435052	0.0711	0.3574
+RPE1	1	200	panel_diverse	k562_pilot_rw	K562	0.7	0.1	0	424	187	0.1398	0.9877	3.34e-15	0.649						
+RPE1	1	200	panel_diverse	average_pilot	average	0.7	0.1	0	424	187	0.1498	1.0635	1.06e-34	0.752						
+RPE1	1	200	panel_diverse	multi	average	0.7	0.1	0	424	187	0.1498	1.0635	1.06e-34	0.752	3653051	0.0740	0.3640	3653051	0.0740	0.3640
+RPE1	1	200	panel_diverse	multi_rw	average	0.7	0.1	0	424	187	0.1498	1.0635	1.06e-34	0.752						
+RPE1	1	200	panel_diverse	multi_atlas_only	average	1	0.1	0	424	187	0.0808	0.5948	3.31e-34	0.236						
+RPE1	1	400	random	atlas_k562	K562	1	0.1	0	424	264	0.0579	0.4219	NaN	NaN						
+RPE1	1	400	random	pilot_only	K562	0	1	0	424	264	0.1319	0.9643	NaN	NaN						
+RPE1	1	400	random	k562_pilot	K562	0.5	0.3	0	424	264	0.1416	1.0562	NaN	NaN	2586359	0.0526	0.3156	2586359	0.0517	0.3146
+RPE1	1	400	random	k562_pilot_rw	K562	0.5	0.3	0	424	264	0.1416	1.0562	NaN	0.000						
+RPE1	1	400	random	average_pilot	average	0.7	0.3	0	424	264	0.1470	1.0906	1.72e-13	0.639						
+RPE1	1	400	random	multi	average	0.7	0.3	0	424	264	0.1470	1.0906	1.72e-13	0.639	2658596	0.0520	0.3178	2658596	0.0507	0.3170
+RPE1	1	400	random	multi_rw	average	0.7	0.3	0	424	264	0.1470	1.0906	1.72e-13	0.639						
+RPE1	1	400	random	multi_atlas_only	average	1	0.1	0	424	264	0.0808	0.5948	6.49e-54	0.146						
+RPE1	1	400	k562_strength	atlas_k562	K562	1	0.1	0	424	355	0.0579	0.4219	7.31e-69	0.057						
+RPE1	1	400	k562_strength	pilot_only	K562	0	0.3	0	424	355	0.1306	0.9987	1.39e-4	0.436						
+RPE1	1	400	k562_strength	k562_pilot	K562	0.5	0.3	0	424	355	0.1419	1.0512	4.49e-1	0.545	3251347	0.0734	0.3480	3251347	0.0731	0.3479
+RPE1	1	400	k562_strength	k562_pilot_rw	K562	0.5	0.3	0	424	355	0.1419	1.0512	4.49e-1	0.545						
+RPE1	1	400	k562_strength	average_pilot	average	0.7	0.1	0	424	355	0.1497	1.0875	3.11e-5	0.583						
+RPE1	1	400	k562_strength	multi	average	0.7	0.1	0	424	355	0.1497	1.0875	3.11e-5	0.583	3378495	0.0722	0.3539	3378495	0.0720	0.3538
+RPE1	1	400	k562_strength	multi_rw	average	0.7	0.1	0	424	355	0.1497	1.0875	3.11e-5	0.583						
+RPE1	1	400	k562_strength	multi_atlas_only	average	1	0.1	0	424	355	0.0808	0.5948	6.49e-54	0.146						
+RPE1	1	400	panel_strength	atlas_k562	K562	1	0.1	0	424	379	0.0579	0.4219	7.31e-69	0.057						
+RPE1	1	400	panel_strength	pilot_only	K562	0	0.3	0	424	379	0.1523	1.1795	2.57e-9	0.627						
+RPE1	1	400	panel_strength	k562_pilot	K562	0.3	0.3	0	424	379	0.1598	1.1892	2.46e-23	0.729	3652897	0.0745	0.3598	3652897	0.0745	0.3598
+RPE1	1	400	panel_strength	k562_pilot_rw	K562	0.3	0.3	0	424	379	0.1598	1.1892	2.46e-23	0.729						
+RPE1	1	400	panel_strength	average_pilot	average	0.5	0.1	0	424	379	0.1608	1.1822	1.36e-28	0.748						
+RPE1	1	400	panel_strength	multi	average	0.5	0.1	0	424	379	0.1608	1.1822	1.36e-28	0.748	3653062	0.0740	0.3620	3653062	0.0740	0.3620
+RPE1	1	400	panel_strength	multi_rw	average	0.5	0.1	0	424	379	0.1608	1.1822	1.36e-28	0.748						
+RPE1	1	400	panel_strength	multi_atlas_only	average	1	0.1	0	424	379	0.0808	0.5948	6.49e-54	0.146						
+RPE1	1	400	panel_diverse	atlas_k562	K562	1	0.1	0	424	369	0.0579	0.4219	7.31e-69	0.057						
+RPE1	1	400	panel_diverse	pilot_only	K562	0	0.3	0	424	369	0.1541	1.1441	6.60e-9	0.606						
+RPE1	1	400	panel_diverse	k562_pilot	K562	0.5	0.3	0	424	369	0.1594	1.1374	9.33e-16	0.660	3468397	0.0678	0.3532	3468397	0.0675	0.3532
+RPE1	1	400	panel_diverse	k562_pilot_rw	K562	0.5	0.3	0	424	369	0.1594	1.1374	9.33e-16	0.660						
+RPE1	1	400	panel_diverse	average_pilot	average	0.7	0.1	0	424	369	0.1584	1.1336	7.13e-18	0.670						
+RPE1	1	400	panel_diverse	multi	average	0.7	0.1	0	424	369	0.1584	1.1336	7.13e-18	0.670	3653078	0.0721	0.3623	3653078	0.0721	0.3623
+RPE1	1	400	panel_diverse	multi_rw	average	0.7	0.1	0	424	369	0.1584	1.1336	7.13e-18	0.670						
+RPE1	1	400	panel_diverse	multi_atlas_only	average	1	0.1	0	424	369	0.0808	0.5948	6.49e-54	0.146						
+RPE1	2	25	random	atlas_k562	K562	1	0.3	0	621	18	0.0566	0.4351	NaN	NaN						
+RPE1	2	25	random	pilot_only	K562	0	0.1	0	621	18	0.0199	0.1445	NaN	NaN						
+RPE1	2	25	random	k562_pilot	K562	0.9	0.3	0	621	18	0.0758	0.5683	NaN	NaN	4349623	0.0747	0.3571	4349623	0.0712	0.3532
+RPE1	2	25	random	k562_pilot_rw	K562	0.9	0.3	0	621	18	0.0758	0.5683	NaN	0.000						
+RPE1	2	25	random	average_pilot	average	0.9	0.1	0	621	18	0.1033	0.7781	2.74e-80	0.857						
+RPE1	2	25	random	multi	average	0.9	0.1	0	621	18	0.1033	0.7781	2.74e-80	0.857	4930573	0.0811	0.3659	4930573	0.0791	0.3634
+RPE1	2	25	random	multi_rw	average	0.9	0.1	0	621	18	0.1033	0.7781	2.74e-80	0.857						
+RPE1	2	25	random	multi_atlas_only	average	1	0.1	0	621	18	0.0838	0.6453	7.69e-13	0.610						
+RPE1	2	25	k562_strength	atlas_k562	K562	1	0.3	0	621	24	0.0566	0.4351	8.83e-56	0.222						
+RPE1	2	25	k562_strength	pilot_only	K562	0	0.1	0	621	24	0.0284	0.1943	7.86e-48	0.254						
+RPE1	2	25	k562_strength	k562_pilot	K562	0.9	0.3	0	621	24	0.0775	0.5877	1.34e-1	0.552	3551408	0.0604	0.3301	3551408	0.0577	0.3232
+RPE1	2	25	k562_strength	k562_pilot_rw	K562	0.9	0.3	0	621	24	0.0775	0.5877	1.34e-1	0.552						
+RPE1	2	25	k562_strength	average_pilot	average	0.9	0.1	0	621	24	0.1085	0.8212	8.09e-74	0.852						
+RPE1	2	25	k562_strength	multi	average	0.9	0.1	0	621	24	0.1085	0.8212	8.09e-74	0.852	3866812	0.0592	0.3350	3866812	0.0569	0.3292
+RPE1	2	25	k562_strength	multi_rw	average	0.9	0.1	0	621	24	0.1085	0.8212	8.09e-74	0.852						
+RPE1	2	25	k562_strength	multi_atlas_only	average	1	0.1	0	621	24	0.0838	0.6453	7.69e-13	0.610						
+RPE1	2	25	panel_strength	atlas_k562	K562	1	0.1	0	621	25	0.0583	0.4408	1.49e-56	0.224						
+RPE1	2	25	panel_strength	pilot_only	K562	0	0.1	0	621	25	0.0070	0.0543	1.75e-67	0.159						
+RPE1	2	25	panel_strength	k562_pilot	K562	0.7	0.1	0	621	25	0.0703	0.5338	1.32e-1	0.467	5331564	0.0891	0.3787	5331564	0.0887	0.3784
+RPE1	2	25	panel_strength	k562_pilot_rw	K562	0.7	0.1	0	621	25	0.0703	0.5338	1.32e-1	0.467						
+RPE1	2	25	panel_strength	average_pilot	average	0.7	0.1	0	621	25	0.0999	0.7418	5.59e-45	0.736						
+RPE1	2	25	panel_strength	multi	average	0.7	0.1	0	621	25	0.0999	0.7418	5.59e-45	0.736	5349862	0.0865	0.3724	5349862	0.0864	0.3722
+RPE1	2	25	panel_strength	multi_rw	average	0.9	0.1	1	621	25	0.1034	0.7499	1.12e-52	0.768						
+RPE1	2	25	panel_strength	multi_atlas_only	average	1	0.1	0	621	25	0.0838	0.6453	7.69e-13	0.610						
+RPE1	2	25	panel_diverse	atlas_k562	K562	1	0.3	0	621	25	0.0566	0.4351	8.83e-56	0.222						
+RPE1	2	25	panel_diverse	pilot_only	K562	0	0.1	0	621	25	0.0324	0.2417	2.32e-25	0.298						
+RPE1	2	25	panel_diverse	k562_pilot	K562	0.9	0.1	0	621	25	0.0813	0.6202	1.69e-9	0.602	2050740	0.0283	0.2545	2050740	0.0262	0.2516
+RPE1	2	25	panel_diverse	k562_pilot_rw	K562	0.9	0.1	0	621	25	0.0813	0.6202	1.69e-9	0.602						
+RPE1	2	25	panel_diverse	average_pilot	average	0.9	0.1	0	621	25	0.1117	0.8266	9.52e-66	0.797						
+RPE1	2	25	panel_diverse	multi	average	0.9	0.1	0	621	25	0.1117	0.8266	9.52e-66	0.797	4127233	0.0602	0.3380	4127233	0.0597	0.3370
+RPE1	2	25	panel_diverse	multi_rw	average	0.9	0.1	0	621	25	0.1117	0.8266	9.52e-66	0.797						
+RPE1	2	25	panel_diverse	multi_atlas_only	average	1	0.1	0	621	25	0.0838	0.6453	7.69e-13	0.610						
+RPE1	2	50	random	atlas_k562	K562	1	0.3	0	621	39	0.0566	0.4351	NaN	NaN						
+RPE1	2	50	random	pilot_only	K562	0	0.1	0	621	39	0.0435	0.3451	NaN	NaN						
+RPE1	2	50	random	k562_pilot	K562	0.9	0.1	0	621	39	0.0915	0.6474	NaN	NaN	3846166	0.0643	0.3374	3846166	0.0612	0.3348
+RPE1	2	50	random	k562_pilot_rw	K562	0.9	0.1	0	621	39	0.0915	0.6474	NaN	0.000						
+RPE1	2	50	random	average_pilot	average	0.9	0.1	0	621	39	0.1180	0.8714	2.58e-79	0.858						
+RPE1	2	50	random	multi	average	0.9	0.1	0	621	39	0.1180	0.8714	2.58e-79	0.858	4337778	0.0667	0.3446	4337778	0.0648	0.3425
+RPE1	2	50	random	multi_rw	average	0.9	0.1	0	621	39	0.1180	0.8714	2.58e-79	0.858						
+RPE1	2	50	random	multi_atlas_only	average	1	0.1	0	621	39	0.0838	0.6453	2.55e-1	0.490						
+RPE1	2	50	k562_strength	atlas_k562	K562	1	0.3	0	621	47	0.0566	0.4351	2.55e-75	0.172						
+RPE1	2	50	k562_strength	pilot_only	K562	0	0.3	0	621	47	0.0480	0.3515	1.44e-39	0.259						
+RPE1	2	50	k562_strength	k562_pilot	K562	0.7	0.1	0	621	47	0.0906	0.6866	3.60e-7	0.583	3237648	0.0526	0.3123	3237648	0.0506	0.3068
+RPE1	2	50	k562_strength	k562_pilot_rw	K562	0.9	0.3	1	621	47	0.0887	0.6944	3.37e-4	0.568						
+RPE1	2	50	k562_strength	average_pilot	average	0.9	0.1	0	621	47	0.1197	0.8727	5.20e-56	0.783						
+RPE1	2	50	k562_strength	multi	average	0.9	0.1	0	621	47	0.1197	0.8727	5.20e-56	0.783	4423583	0.0656	0.3468	4423583	0.0644	0.3447
+RPE1	2	50	k562_strength	multi_rw	average	0.9	0.1	1	621	47	0.1212	0.8899	5.32e-65	0.815						
+RPE1	2	50	k562_strength	multi_atlas_only	average	1	0.1	0	621	47	0.0838	0.6453	2.55e-1	0.490						
+RPE1	2	50	panel_strength	atlas_k562	K562	1	0.1	0	621	50	0.0583	0.4408	8.35e-79	0.163						
+RPE1	2	50	panel_strength	pilot_only	K562	0	0.1	0	621	50	0.0294	0.2152	4.54e-61	0.166						
+RPE1	2	50	panel_strength	k562_pilot	K562	0.5	0.1	0	621	50	0.0836	0.6271	1.34e-6	0.380	5358737	0.0841	0.3742	5358737	0.0840	0.3741
+RPE1	2	50	panel_strength	k562_pilot_rw	K562	0.5	0.1	1	621	50	0.0840	0.6267	3.56e-7	0.380						
+RPE1	2	50	panel_strength	average_pilot	average	0.7	0.1	0	621	50	0.1097	0.8146	3.11e-28	0.668						
+RPE1	2	50	panel_strength	multi	average	0.7	0.1	0	621	50	0.1097	0.8146	3.11e-28	0.668	5361132	0.0826	0.3707	5361132	0.0825	0.3706
+RPE1	2	50	panel_strength	multi_rw	average	0.7	0.1	1	621	50	0.1092	0.8102	5.66e-29	0.673						
+RPE1	2	50	panel_strength	multi_atlas_only	average	1	0.1	0	621	50	0.0838	0.6453	2.55e-1	0.490						
+RPE1	2	50	panel_diverse	atlas_k562	K562	1	0.3	0	621	50	0.0566	0.4351	2.55e-75	0.172						
+RPE1	2	50	panel_diverse	pilot_only	K562	0	0.1	0	621	50	0.0664	0.4863	6.89e-14	0.351						
+RPE1	2	50	panel_diverse	k562_pilot	K562	0.9	0.1	0	621	50	0.0935	0.7091	3.41e-2	0.533	3913461	0.0571	0.3362	3913461	0.0562	0.3356
+RPE1	2	50	panel_diverse	k562_pilot_rw	K562	0.9	0.1	1	621	50	0.0977	0.7289	1.27e-5	0.573						
+RPE1	2	50	panel_diverse	average_pilot	average	0.9	0.1	0	621	50	0.1211	0.8769	1.09e-42	0.726						
+RPE1	2	50	panel_diverse	multi	average	0.9	0.1	0	621	50	0.1211	0.8769	1.09e-42	0.726	5366094	0.0793	0.3700	5366094	0.0793	0.3700
+RPE1	2	50	panel_diverse	multi_rw	average	0.9	0.1	0	621	50	0.1211	0.8769	1.09e-42	0.726						
+RPE1	2	50	panel_diverse	multi_atlas_only	average	1	0.1	0	621	50	0.0838	0.6453	2.55e-1	0.490						
+RPE1	2	100	random	atlas_k562	K562	1	0.3	0	621	67	0.0566	0.4351	NaN	NaN						
+RPE1	2	100	random	pilot_only	K562	0	1	0	621	67	0.0652	0.5204	NaN	NaN						
+RPE1	2	100	random	k562_pilot	K562	0.9	0.3	0	621	67	0.0978	0.7163	NaN	NaN	3083610	0.0458	0.2993	3083610	0.0423	0.2967
+RPE1	2	100	random	k562_pilot_rw	K562	0.9	0.3	0	621	67	0.0978	0.7163	NaN	0.000						
+RPE1	2	100	random	average_pilot	average	0.9	0.1	0	621	67	0.1271	0.9323	1.05e-77	0.847						
+RPE1	2	100	random	multi	average	0.9	0.1	0	621	67	0.1271	0.9323	1.05e-77	0.847	3326324	0.0460	0.3062	3326324	0.0439	0.3033
+RPE1	2	100	random	multi_rw	average	0.9	0.1	0	621	67	0.1271	0.9323	1.05e-77	0.847						
+RPE1	2	100	random	multi_atlas_only	average	1	0.1	0	621	67	0.0838	0.6453	6.34e-13	0.366						
+RPE1	2	100	k562_strength	atlas_k562	K562	1	0.1	0	621	93	0.0583	0.4408	3.45e-93	0.085						
+RPE1	2	100	k562_strength	pilot_only	K562	0	0.3	0	621	93	0.0751	0.5890	7.49e-10	0.415						
+RPE1	2	100	k562_strength	k562_pilot	K562	0.7	0.3	0	621	93	0.1014	0.7970	2.03e-15	0.636	3728943	0.0570	0.3192	3728943	0.0552	0.3170
+RPE1	2	100	k562_strength	k562_pilot_rw	K562	0.7	0.3	0	621	93	0.1014	0.7970	2.03e-15	0.636						
+RPE1	2	100	k562_strength	average_pilot	average	0.7	0.1	0	621	93	0.1298	0.9777	7.85e-67	0.823						
+RPE1	2	100	k562_strength	multi	average	0.7	0.1	0	621	93	0.1298	0.9777	7.85e-67	0.823	4022800	0.0573	0.3294	4022800	0.0564	0.3280
+RPE1	2	100	k562_strength	multi_rw	average	0.9	0.1	1	621	93	0.1305	0.9671	1.02e-69	0.826						
+RPE1	2	100	k562_strength	multi_atlas_only	average	1	0.1	0	621	93	0.0838	0.6453	6.34e-13	0.366						
+RPE1	2	100	panel_strength	atlas_k562	K562	1	0.1	0	621	97	0.0583	0.4408	3.45e-93	0.085						
+RPE1	2	100	panel_strength	pilot_only	K562	0	0.3	0	621	97	0.0683	0.4208	8.44e-22	0.296						
+RPE1	2	100	panel_strength	k562_pilot	K562	0.5	0.1	0	621	97	0.1120	0.7625	1.14e-4	0.548	5365125	0.0803	0.3697	5365125	0.0803	0.3696
+RPE1	2	100	panel_strength	k562_pilot_rw	K562	0.5	0.1	0	621	97	0.1120	0.7625	1.14e-4	0.548						
+RPE1	2	100	panel_strength	average_pilot	average	0.7	0.1	0	621	97	0.1269	0.9045	8.95e-37	0.712						
+RPE1	2	100	panel_strength	multi	average	0.7	0.1	0	621	97	0.1269	0.9045	8.95e-37	0.712	5367427	0.0781	0.3676	5367427	0.0781	0.3676
+RPE1	2	100	panel_strength	multi_rw	average	0.7	0.1	0	621	97	0.1269	0.9045	8.95e-37	0.712						
+RPE1	2	100	panel_strength	multi_atlas_only	average	1	0.1	0	621	97	0.0838	0.6453	6.34e-13	0.366						
+RPE1	2	100	panel_diverse	atlas_k562	K562	1	0.1	0	621	98	0.0583	0.4408	3.45e-93	0.085						
+RPE1	2	100	panel_diverse	pilot_only	K562	0	0.3	0	621	98	0.1045	0.7602	8.52e-1	0.494						
+RPE1	2	100	panel_diverse	k562_pilot	K562	0.7	0.1	0	621	98	0.1190	0.8711	6.85e-26	0.654	5365547	0.0789	0.3687	5365547	0.0789	0.3686
+RPE1	2	100	panel_diverse	k562_pilot_rw	K562	0.7	0.1	0	621	98	0.1190	0.8711	6.85e-26	0.654						
+RPE1	2	100	panel_diverse	average_pilot	average	0.9	0.1	0	621	98	0.1267	0.9417	8.28e-41	0.702						
+RPE1	2	100	panel_diverse	multi	average	0.9	0.1	0	621	98	0.1267	0.9417	8.28e-41	0.702	5368949	0.0769	0.3679	5368949	0.0769	0.3679
+RPE1	2	100	panel_diverse	multi_rw	average	0.9	0.1	0	621	98	0.1267	0.9417	8.28e-41	0.702						
+RPE1	2	100	panel_diverse	multi_atlas_only	average	1	0.1	0	621	98	0.0838	0.6453	6.34e-13	0.366						
+RPE1	2	200	random	atlas_k562	K562	1	0.3	0	621	134	0.0566	0.4351	NaN	NaN						
+RPE1	2	200	random	pilot_only	K562	0	1	0	621	134	0.0959	0.7433	NaN	NaN						
+RPE1	2	200	random	k562_pilot	K562	0.7	0.3	0	621	134	0.1203	0.9025	NaN	NaN	3147765	0.0438	0.2949	3147765	0.0417	0.2924
+RPE1	2	200	random	k562_pilot_rw	K562	0.7	0.3	0	621	134	0.1203	0.9025	NaN	0.000						
+RPE1	2	200	random	average_pilot	average	0.9	0.1	0	621	134	0.1354	1.0054	5.51e-26	0.660						
+RPE1	2	200	random	multi	average	0.9	0.1	0	621	134	0.1354	1.0054	5.51e-26	0.660	3367961	0.0443	0.3038	3367961	0.0426	0.3020
+RPE1	2	200	random	multi_rw	average	0.9	0.1	0	621	134	0.1354	1.0054	5.51e-26	0.660						
+RPE1	2	200	random	multi_atlas_only	average	1	0.1	0	621	134	0.0838	0.6453	3.12e-50	0.224						
+RPE1	2	200	k562_strength	atlas_k562	K562	1	0.1	0	621	183	0.0583	0.4408	8.50e-97	0.072						
+RPE1	2	200	k562_strength	pilot_only	K562	0	0.3	0	621	183	0.1062	0.8627	3.91e-6	0.443						
+RPE1	2	200	k562_strength	k562_pilot	K562	0.5	0.3	0	621	183	0.1201	0.9569	5.14e-5	0.578	4255794	0.0625	0.3333	4255794	0.0621	0.3325
+RPE1	2	200	k562_strength	k562_pilot_rw	K562	0.7	0.3	1	621	183	0.1234	0.9627	1.92e-6	0.581						
+RPE1	2	200	k562_strength	average_pilot	average	0.7	0.1	0	621	183	0.1465	1.0794	4.05e-41	0.739						
+RPE1	2	200	k562_strength	multi	average	0.7	0.1	0	621	183	0.1465	1.0794	4.05e-41	0.739	4468162	0.0621	0.3407	4468162	0.0617	0.3402
+RPE1	2	200	k562_strength	multi_rw	average	0.7	0.1	0	621	183	0.1465	1.0794	4.05e-41	0.739						
+RPE1	2	200	k562_strength	multi_atlas_only	average	1	0.1	0	621	183	0.0838	0.6453	3.12e-50	0.224						
+RPE1	2	200	panel_strength	atlas_k562	K562	1	0.1	0	621	192	0.0583	0.4408	8.50e-97	0.072						
+RPE1	2	200	panel_strength	pilot_only	K562	0	0.3	0	621	192	0.1281	0.9542	8.77e-3	0.541						
+RPE1	2	200	panel_strength	k562_pilot	K562	0.5	0.1	0	621	192	0.1411	1.0315	1.44e-24	0.668	5367998	0.0771	0.3649	5367998	0.0771	0.3649
+RPE1	2	200	panel_strength	k562_pilot_rw	K562	0.5	0.1	0	621	192	0.1411	1.0315	1.44e-24	0.668						
+RPE1	2	200	panel_strength	average_pilot	average	0.7	0.1	0	621	192	0.1507	1.1232	2.13e-41	0.720						
+RPE1	2	200	panel_strength	multi	average	0.7	0.1	0	621	192	0.1507	1.1232	2.13e-41	0.720	5369008	0.0746	0.3638	5369008	0.0746	0.3638
+RPE1	2	200	panel_strength	multi_rw	average	0.7	0.1	0	621	192	0.1507	1.1232	2.13e-41	0.720						
+RPE1	2	200	panel_strength	multi_atlas_only	average	1	0.1	0	621	192	0.0838	0.6453	3.12e-50	0.224						
+RPE1	2	200	panel_diverse	atlas_k562	K562	1	0.1	0	621	190	0.0583	0.4408	8.50e-97	0.072						
+RPE1	2	200	panel_diverse	pilot_only	K562	0	0.3	0	621	190	0.1297	0.9793	5.90e-2	0.525						
+RPE1	2	200	panel_diverse	k562_pilot	K562	0.5	0.1	0	621	190	0.1379	1.0051	3.45e-17	0.633	5367005	0.0761	0.3660	5367005	0.0761	0.3660
+RPE1	2	200	panel_diverse	k562_pilot_rw	K562	0.5	0.1	0	621	190	0.1379	1.0051	3.45e-17	0.633						
+RPE1	2	200	panel_diverse	average_pilot	average	0.7	0.1	0	621	190	0.1490	1.0930	8.99e-35	0.688						
+RPE1	2	200	panel_diverse	multi	average	0.7	0.1	0	621	190	0.1490	1.0930	8.99e-35	0.688	5367467	0.0735	0.3647	5367467	0.0735	0.3647
+RPE1	2	200	panel_diverse	multi_rw	average	0.7	0.1	0	621	190	0.1490	1.0930	8.99e-35	0.688						
+RPE1	2	200	panel_diverse	multi_atlas_only	average	1	0.1	0	621	190	0.0838	0.6453	3.12e-50	0.224						
+RPE1	2	400	random	atlas_k562	K562	1	0.1	0	621	268	0.0583	0.4408	NaN	NaN						
+RPE1	2	400	random	pilot_only	K562	0	1	0	621	268	0.1289	0.9977	NaN	NaN						
+RPE1	2	400	random	k562_pilot	K562	0.5	0.3	0	621	268	0.1443	1.0582	NaN	NaN	3360268	0.0439	0.2993	3360268	0.0424	0.2975
+RPE1	2	400	random	k562_pilot_rw	K562	0.5	0.3	0	621	268	0.1443	1.0582	NaN	0.000						
+RPE1	2	400	random	average_pilot	average	0.7	0.1	0	621	268	0.1531	1.1291	2.66e-26	0.643						
+RPE1	2	400	random	multi	average	0.7	0.1	0	621	268	0.1531	1.1291	2.66e-26	0.643	3473227	0.0436	0.3049	3473227	0.0423	0.3036
+RPE1	2	400	random	multi_rw	average	0.7	0.1	0	621	268	0.1531	1.1291	2.66e-26	0.643						
+RPE1	2	400	random	multi_atlas_only	average	1	0.1	0	621	268	0.0838	0.6453	4.78e-74	0.145						
+RPE1	2	400	k562_strength	atlas_k562	K562	1	0.1	0	621	353	0.0583	0.4408	4.33e-98	0.064						
+RPE1	2	400	k562_strength	pilot_only	K562	0	0.3	0	621	353	0.1444	1.1248	3.14e-1	0.519						
+RPE1	2	400	k562_strength	k562_pilot	K562	0.5	0.3	0	621	353	0.1503	1.1415	1.71e-12	0.610	4472754	0.0611	0.3365	4472754	0.0606	0.3360
+RPE1	2	400	k562_strength	k562_pilot_rw	K562	0.5	0.3	0	621	353	0.1503	1.1415	1.71e-12	0.610						
+RPE1	2	400	k562_strength	average_pilot	average	0.7	0.1	0	621	353	0.1615	1.1856	2.54e-26	0.689						
+RPE1	2	400	k562_strength	multi	average	0.7	0.1	0	621	353	0.1615	1.1856	2.54e-26	0.689	4618670	0.0616	0.3426	4618670	0.0612	0.3422
+RPE1	2	400	k562_strength	multi_rw	average	0.7	0.1	0	621	353	0.1615	1.1856	2.54e-26	0.689						
+RPE1	2	400	k562_strength	multi_atlas_only	average	1	0.1	0	621	353	0.0838	0.6453	4.78e-74	0.145						
+RPE1	2	400	panel_strength	atlas_k562	K562	1	0.1	0	621	375	0.0583	0.4408	4.33e-98	0.064						
+RPE1	2	400	panel_strength	pilot_only	K562	0	0.3	0	621	375	0.1575	1.2116	3.99e-14	0.647						
+RPE1	2	400	panel_strength	k562_pilot	K562	0.3	0.3	0	621	375	0.1605	1.2538	8.12e-35	0.713	5368887	0.0745	0.3602	5368887	0.0745	0.3602
+RPE1	2	400	panel_strength	k562_pilot_rw	K562	0.3	0.3	0	621	375	0.1605	1.2538	8.12e-35	0.713						
+RPE1	2	400	panel_strength	average_pilot	average	0.5	0.1	0	621	375	0.1699	1.2743	6.33e-45	0.731						
+RPE1	2	400	panel_strength	multi	average	0.5	0.1	0	621	375	0.1699	1.2743	6.33e-45	0.731	5367813	0.0733	0.3621	5367813	0.0732	0.3621
+RPE1	2	400	panel_strength	multi_rw	average	0.5	0.1	0	621	375	0.1699	1.2743	6.33e-45	0.731						
+RPE1	2	400	panel_strength	multi_atlas_only	average	1	0.1	0	621	375	0.0838	0.6453	4.78e-74	0.145						
+RPE1	2	400	panel_diverse	atlas_k562	K562	1	0.1	0	621	360	0.0583	0.4408	4.33e-98	0.064						
+RPE1	2	400	panel_diverse	pilot_only	K562	0	0.3	0	621	360	0.1514	1.1419	2.83e-7	0.583						
+RPE1	2	400	panel_diverse	k562_pilot	K562	0.5	0.3	0	621	360	0.1539	1.1342	4.66e-15	0.633	5368086	0.0718	0.3610	5368086	0.0719	0.3610
+RPE1	2	400	panel_diverse	k562_pilot_rw	K562	0.5	0.3	0	621	360	0.1539	1.1342	4.66e-15	0.633						
+RPE1	2	400	panel_diverse	average_pilot	average	0.7	0.1	0	621	360	0.1601	1.1498	3.40e-21	0.636						
+RPE1	2	400	panel_diverse	multi	average	0.7	0.1	0	621	360	0.1601	1.1498	3.40e-21	0.636	5369116	0.0714	0.3629	5369116	0.0714	0.3629
+RPE1	2	400	panel_diverse	multi_rw	average	0.7	0.1	0	621	360	0.1601	1.1498	3.40e-21	0.636						
+RPE1	2	400	panel_diverse	multi_atlas_only	average	1	0.1	0	621	360	0.0838	0.6453	4.78e-74	0.145						

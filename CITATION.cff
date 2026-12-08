@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the manuscript below."
-title: "perturb-impute: gene panels and transcriptome-wide imputation for CRISPR perturbation screens"
+title: "perturb-impute: gene panels and prediction of transcriptome-wide perturbation responses"
 type: software
 license: MIT
-version: "0.1.0"
-date-released: "2026-11-29"
+version: "0.2.0"
+date-released: "2026-12-08"
 repository-code: "https://github.com/huulocmedvnu/perturb-impute"
 authors:
   - family-names: Tran
@@ -15,7 +15,7 @@ authors:
     orcid: "https://orcid.org/0009-0009-4255-2480"
 preferred-citation:
   type: unpublished
-  title: "Imputing transcriptome-wide CRISPR perturbation responses from small gene panels"
+  title: "Predicting transcriptome-wide responses to genetic and chemical perturbations from a small gene panel"
   authors:
     - family-names: Tran
       given-names: Thai Huu Loc
@@ -28,4 +28,5 @@ preferred-citation:
     - family-names: Duong-Tran
       given-names: Duy
   year: 2026
-  notes: "Manuscript submitted"
+  doi: "10.64898/2026.12.01.770668"
+  notes: "bioRxiv preprint"

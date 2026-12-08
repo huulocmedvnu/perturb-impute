@@ -1,0 +1,16 @@
+screen	rep	n_pilot	selection	model	base	lambda	alpha	rowweight	n_resp	pilot_resp	spec_r	ratio	p_vs_first	win_vs_first	calls	conf_opp	opp	all_calls	all_conf_opp	all_opp	de_recall	de_opp	p_vs_pub	win_vs_pub	de_conf_calls	de_conf_opp	rep_conf_opp
+drug_MCF7	0	0	none	shallow	0.05	1	0	0	53	0	0.0389	0.2773									0.2222	0.3525			2419	0.0161	0.0000
+drug_MCF7	0	0	none	shallow	0.1	1	0	0	53	0	0.0589	0.3828									0.2795	0.2906			2984	0.0067	0.0000
+drug_MCF7	0	0	none	shallow	0.2	1	0	0	53	0	0.0736	0.5155									0.3527	0.2242			3732	0.0005	0.0000
+drug_MCF7	0	0	none	shallow	0.3	1	0	0	53	0	0.1005	0.6251									0.3966	0.1853			4213	0.0000	0.0000
+drug_MCF7	0	0	none	shallow	0.5	1	0	0	53	0	0.1153	0.7632									0.4478	0.1490			4784	0.0000	0.0000
+drug_MCF7	1	0	none	shallow	0.05	1	0	0	51	0	0.0339	0.2573									0.2282	0.3361			2536	0.0177	0.0000
+drug_MCF7	1	0	none	shallow	0.1	1	0	0	51	0	0.0484	0.3676									0.2886	0.2785			3096	0.0055	0.0000
+drug_MCF7	1	0	none	shallow	0.2	1	0	0	51	0	0.0680	0.5031									0.3571	0.2167			3805	0.0005	0.0000
+drug_MCF7	1	0	none	shallow	0.3	1	0	0	51	0	0.0800	0.6041									0.4003	0.1839			4256	0.0002	0.0000
+drug_MCF7	1	0	none	shallow	0.5	1	0	0	51	0	0.1076	0.7592									0.4539	0.1411			4828	0.0000	0.0000
+drug_MCF7	2	0	none	shallow	0.05	1	0	0	43	0	0.0347	0.2547									0.2232	0.3476			2669	0.0184	0.0000
+drug_MCF7	2	0	none	shallow	0.1	1	0	0	43	0	0.0547	0.3855									0.2823	0.2840			3284	0.0082	0.0000
+drug_MCF7	2	0	none	shallow	0.2	1	0	0	43	0	0.0638	0.5162									0.3575	0.2171			4130	0.0012	0.0000
+drug_MCF7	2	0	none	shallow	0.3	1	0	0	43	0	0.0799	0.6234									0.4027	0.1741			4642	0.0000	0.0000
+drug_MCF7	2	0	none	shallow	0.5	1	0	0	43	0	0.0957	0.7592									0.4581	0.1363			5279	0.0000	0.0000
