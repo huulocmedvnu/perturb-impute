@@ -1,10 +1,10 @@
-# Calibration-set design study
+# CalPanel (calibrated panel)
 
 Code and pipeline of the manuscript "Predicting transcriptome-wide responses to genetic and
 chemical perturbations from a small gene panel": a gene panel selected on reference datasets
 of other cell types, a calibration set of about 100 perturbations selected on panel response
 and sequenced across the whole transcriptome, and ridge regression with a covariance shrunk
-from the calibration set toward a reference covariance. In the code, the calibration set is
+from the calibration set toward a reference covariance (CalPanel). In the code, the calibration set is
 called the pilot.
 
 ## Layout
@@ -30,7 +30,8 @@ with plotly 5.24 and kaleido 0.2.1 for the figures, rsvg-convert for the schemat
 and XeLaTeX for the PDFs, GNU xargs (`-P`).
 
 1. Reference datasets. Build `ref/` with the perturb-impute workflow (top-level README,
-   "Reproduce the analysis", steps 1 and 6): `gwps.all.f32`, `gwps.genes.tsv`,
+   "Full pipeline from the public atlases", steps 1 and 6, then `panelimp subset --z <screen>
+   --genes <common genes> --out ref/m_<cell type>` for the common-gene datasets): `gwps.all.f32`, `gwps.genes.tsv`,
    `gwps.meta.tsv`, `universe.txt`, `standard_500.tsv`, `l1000_landmarks.txt` and the
    common-gene reference datasets `m_rpe1`, `m_hepg2`, `m_jurkat`, `m_hct116`, `m_hek293t` (`.z.f32`,
    `.genes.tsv`, `.meta.tsv`).

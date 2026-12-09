@@ -176,7 +176,7 @@ for i, v in enumerate(st_):
     else:
         rect(x, by - h, 21, h, GREY, 0.4)
 line(bx - 6, by, bx + 24 * 30, by, INK, 2.5)
-text(bx, by + 32, "test perturbations, ranked by panel response magnitude", 23)
+text(bx, by + 32, "perturbations of the test dataset, ranked by panel response magnitude", 23)
 line(bx, y + 62, last_pick + 21, y + 62, GREEN, 3)
 line(bx, y + 56, bx, y + 68, GREEN, 3); line(last_pick + 21, y + 56, last_pick + 21, y + 68, GREEN, 3)
 text(bx, y + 50, "top n", 24, "bold", fill=GREEN)

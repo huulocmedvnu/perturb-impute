@@ -6,7 +6,7 @@
 # The work dir needs about 250 GB. Every step skips work that is already complete (.done markers).
 # Inputs not downloaded here: ref/ holds the reference atlases (z-scores of the genome-wide K562 screen,
 # RPE1, HepG2, Jurkat, HCT116 and HEK293T on a common gene set), built with the perturb-impute
-# repository (README, "Reproduce the analysis", steps 1 and 6: preprocess pb/z, orion-ingest, panelimp subset).
+# repository (README, "Full pipeline from the public atlases", steps 1 and 6: preprocess pb/z, orion-ingest, panelimp subset).
 # Parallel steps (panelsize, panels, design, control, patients, shallow, cost) run one process per dataset:
 #   JOBS          processes at a time (default 8)
 #   JOB_THREADS   threads per improve process (default 10)
