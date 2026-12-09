@@ -1,4 +1,4 @@
-"""Figure 1: the proposed method and its computation as an SVG schematic, exported to PNG (600 dpi) and PDF.
+"""Figure 1: CalPanel and its computation as an SVG schematic, exported to PNG (600 dpi) and PDF.
 One row per step: input (left), a pictogram of the computation (middle), the output (right).
 Numbers in the output plots come from numbers.json of summarize.py.
 Canvas units: 10 per mm, 180 mm wide.

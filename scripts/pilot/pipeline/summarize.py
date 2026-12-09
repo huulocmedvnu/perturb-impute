@@ -58,7 +58,7 @@ with open(f"{OUT}/screens.tsv", "w") as h:
         tab[s] = {c: mean(R[k], "ratio") if R.get(k) else float("nan") for c, k in cols}
         m100 = R[(100, *METHOD)]
         tab[s]["resp"] = mean(m100, "n_resp")
-        w.writerow([s, round(tab[s]["resp"], 1), round(mean(m100, "pilot_resp"), 1), round(mean(R[(100, "random", "multi")], "pilot_resp"), 1)] + [f"{tab[s][c]:.3f}" for c, _ in cols])
+        w.writerow([s, round(tab[s]["resp"], 1), round(mean(m100, "pilot_resp"), 1), round(mean(R[(100, "random", "multi")], "pilot_resp"), 1)] + [f"{tab[s][c]:.4f}" for c, _ in cols])
 
 
 def med(c):
@@ -137,7 +137,7 @@ with open(f"{OUT}/components.tsv", "w") as h:
     w = csv.writer(h, delimiter="\t")
     w.writerow(["screen"] + [f"{a}+{b}" for a in sels for b in mods])
     for s in screens:
-        w.writerow([s] + [f"{M[s].get((a, b), float('nan')):.3f}" for a in sels for b in mods])
+        w.writerow([s] + [f"{M[s].get((a, b), float('nan')):.4f}" for a in sels for b in mods])
 
 # leave one screen out: the combination with the best mean rank over the other screens
 keys = sorted(set.intersection(*[set(M[s]) for s in screens]))
@@ -157,7 +157,10 @@ num["loso_mean_gap"] = round(st.mean(gaps), 3)
 num["loso_within_005"] = sum(g <= 0.05 for g in gaps)
 num["n_combinations"] = len(keys)
 num["components_pilot_only_lt_method"] = sum(M[s][("panel_strength", "pilot_only")] < M[s][METHOD] for s in screens)
-num["components_k562_lt_method"] = sum(M[s][("panel_strength", "k562_pilot")] < M[s][METHOD] for s in screens)
+# the K562 reference dataset is excluded in the K562 test datasets, where the fixed reference is RPE1: counted elsewhere only
+K562SC = {"K562_CRISPRa", "drug_K562"}
+num["components_k562_n"] = sum(s not in K562SC for s in screens)
+num["components_k562_lt_method"] = sum(M[s][("panel_strength", "k562_pilot")] < M[s][METHOD] for s in screens if s not in K562SC)
 num["components_multi_rw_gain_max"] = round(max(M[s][("panel_strength", "multi_rw")] - M[s][METHOD] for s in screens), 3)
 
 # differential expression at 100 pilots (method and comparators)
@@ -379,7 +382,7 @@ if os.path.isdir(f"{RES}/design_ext"):
             et[sc] = {"n": n, "resp": mean(R[(n, *METHOD)], "n_resp"), "method": g((n, *METHOD)), "atlas_only": g((0, "none", "atlas_nopilot")),
                       "knn": g((0, "none", "knn_atlas")), "sparse": g((0, "none", "sparse_atlas")),
                       "softimpute": g((n, "panel_strength", "softimpute")), "random": g((n, "random", "multi"))}
-            w.writerow([sc, n, round(et[sc]["resp"], 1)] + [f"{et[sc][c]:.3f}" for c in ("method", "atlas_only", "knn", "sparse", "softimpute", "random")])
+            w.writerow([sc, n, round(et[sc]["resp"], 1)] + [f"{et[sc][c]:.4f}" for c in ("method", "atlas_only", "knn", "sparse", "softimpute", "random")])
     num["ext_n"] = len(et)
     num["ext_n100"] = sum(v["n"] == 100 for v in et.values())
     for c in ("method", "atlas_only", "knn", "sparse", "softimpute", "random"):

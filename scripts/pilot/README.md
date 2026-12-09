@@ -19,7 +19,7 @@ called the pilot.
 - `pipeline/*_figure.py`: one schematic per computational step (overview, profiles, panel, panel
   size, pilot, predictor, comparators, evaluation, cost model), `SUMMARY_DIR OUT_DIR`.
 - `pipeline/report.sh`: summarize, figures, schematics and manuscript in one call (runs on a laptop).
-- `../../docs/manuscript/pilot/render.py`: manuscript and Additional file 1 from the summary.
+- `pipeline/summarize.py` writes every number, table and figure input of the manuscript and its Supplementary Information to `SUMMARY_DIR`.
 - `../../source_data/pilot_design/`: result tables of the run reported in the manuscript
   (`results/`), the cohort tables (`cohorts/`).
 

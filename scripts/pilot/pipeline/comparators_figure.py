@@ -128,7 +128,7 @@ PANEL = [0.9, -0.4, 0.6, 0.2, -0.8, 0.3, 0.7, -0.5]
 OTHER = [0.5, -0.7, 0.3, 0.8, -0.2, -0.6, 0.4, 0.7, -0.3, 0.2]
 
 # ---------------------------------------------------------------- a average reference
-y = row_frame(Y, RH, 0, BLUE, "a  Reference covariance,\nno calibration set", ["Panel of the proposed method", "Covariance of the reference", "datasets of other cell types,", "averaged", "Ridge predictor, penalty 0.1"])
+y = row_frame(Y, RH, 0, BLUE, "a  Reference covariance,\nno calibration set", ["Panel of CalPanel", "Covariance of the reference", "datasets of other cell types,", "averaged", "Ridge predictor, penalty 0.1"])
 PAN = (1, 4, 7, 10)
 kx, ky = C2 + 10, y + 70
 heat(kx, ky, 7, BLUE, lambda r, c: 0.3 + 0.55 * ((r * 5 + c * 7) % 6) / 5, s=12, gap=3, m=12)
@@ -136,7 +136,7 @@ for c in PAN:
     rect(kx + c * 15 - 2, ky - 2, 16, 7 * 15 + 1, "none", 1, RED, sw=2.5)
 text(kx, y + 50, "reference datasets, averaged", 24, "bold", fill=BLUE)
 text(kx, y + 212, "panel of the", 23, fill=RED)
-text(kx, y + 240, "proposed method", 23, fill=RED)
+text(kx, y + 240, "CalPanel", 23, fill=RED)
 arrow(C2 + 210, y + 122, C2 + 270)
 rnd = random.Random(4)
 heat(C2 + 290, y + 70, 7, BLUE, lambda r, c: 1.0 if r == c else 0.12 + 0.55 * rnd.random(), s=13, gap=2)

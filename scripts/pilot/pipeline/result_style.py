@@ -15,11 +15,11 @@ METHODS = {
     "atlas_only":    ("Reference covariance, no calibration set", "#19D3F3", "diamond-open"),
     "softimpute":    ("Matrix completion", "#AB63FA", "x-thin-open"),
     "softimpute_atlas": ("Matrix completion with reference rows", "#B6E880", "cross-thin-open"),
-    "random":        ("Proposed method, random calibration set", "#00CC96", "circle-open"),
-    "method":        ("Proposed method", "#636EFA", "circle"),
+    "random":        ("CalPanel, random calibration set", "#00CC96", "circle-open"),
+    "method":        ("CalPanel", "#636EFA", "circle"),
     "shallow":       ("Shallower whole-transcriptome sequencing", GREY, "circle"),
-    "panel":         ("Proposed method, panel", "#636EFA", "circle"),
-    "panel_cost":    ("Proposed method, read-cost-weighted panel", "#EF553B", "diamond"),
+    "panel":         ("CalPanel, panel", "#636EFA", "circle"),
+    "panel_cost":    ("CalPanel, read-cost-weighted panel", "#EF553B", "diamond"),
     "replicate":     ("Split-half replicate", BLACK, "x"),
 }
 

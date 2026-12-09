@@ -1,4 +1,4 @@
-"""Cost figure: the sequencing cost of the proposed method and of the shallow comparator, as an SVG schematic exported to PNG (600 dpi)
+"""Cost figure: the sequencing cost of CalPanel and of the shallow comparator, as an SVG schematic exported to PNG (600 dpi)
 and PDF. Marks are schematic, read shares and costs from numbers.json when present.
 Canvas units: 10 per mm, 180 mm wide.
 Usage: python3 cost_figure.py SUMMARY_DIR OUT_DIR"""
@@ -142,7 +142,7 @@ text(bx + 400, cy - 36, "all reads", 24, anchor="end")
 text(bx, cy + 60, "panel read share", 23)
 
 # ---------------------------------------------------------------- b panel design
-y = row_frame(Y, RH, 1, GREEN, "b  Proposed method", ["Calibration perturbations:", "whole transcriptome", "All other perturbations:", "panel reads only", "Cost relative to whole", "transcriptome for every", "perturbation"])
+y = row_frame(Y, RH, 1, GREEN, "b  CalPanel", ["Calibration perturbations:", "whole transcriptome", "All other perturbations:", "panel reads only", "Cost relative to whole", "transcriptome for every", "perturbation"])
 NP_, NPIL = 12, 3
 x0, y0 = C2 + 10, y + 70
 text(x0, y + 44, "perturbations", 24, "bold")

@@ -7,7 +7,7 @@ import plotly.graph_objects as go
 from result_style import METHODS, DATASETS, BLACK, GREY, LIGHT, REF, FONT, rd, layout, axes, letter, save
 
 ARMS = ["shallow", "panel", "panel_cost"]
-LEGEND_NAME = {"shallow": "Shallower whole-transcriptome<br>sequencing", "panel": "Proposed method, panel", "panel_cost": "Proposed method, read-cost-<br>weighted panel"}
+LEGEND_NAME = {"shallow": "Shallower whole-transcriptome<br>sequencing", "panel": "CalPanel, panel", "panel_cost": "CalPanel, read-cost-<br>weighted panel"}
 W_MM, NCOL = 180, 3
 ML, MR, MT, MB = 58, 8, 40, 44          # margins in px
 HGAP, VGAP = 0.085, 0.2                 # gaps between panels, fraction of the plot area
